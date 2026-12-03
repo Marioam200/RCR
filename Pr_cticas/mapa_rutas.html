@@ -1,0 +1,3360 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5787f4237226765c5e0c183736d15385 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-ant-path@1.1.2/dist/leaflet-ant-path.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5787f4237226765c5e0c183736d15385" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5787f4237226765c5e0c183736d15385 = L.map(
+                "map_5787f4237226765c5e0c183736d15385",
+                {
+                    center: [39.47, -0.375],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_11191e858e9375075e2813d55fd25c83 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_11191e858e9375075e2813d55fd25c83.addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var marker_80a7f48dc71108c59ee5491971183ae8 = L.marker(
+                [39.4770122, -0.3935704],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_fb161fcb9b142a8167eeba2177e05c25 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "tree",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8896b0c2054e0274b501c022c81f32e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_359d93b5d821f87913cd5c756b3c9fa8 = $(`<div id="html_359d93b5d821f87913cd5c756b3c9fa8" style="width: 100.0%; height: 100.0%;">Jardín del Turia</div>`)[0];
+                popup_8896b0c2054e0274b501c022c81f32e9.setContent(html_359d93b5d821f87913cd5c756b3c9fa8);
+            
+        
+
+        marker_80a7f48dc71108c59ee5491971183ae8.bindPopup(popup_8896b0c2054e0274b501c022c81f32e9)
+        ;
+
+        
+    
+    
+                marker_80a7f48dc71108c59ee5491971183ae8.setIcon(icon_fb161fcb9b142a8167eeba2177e05c25);
+            
+    
+            var marker_ad1a5750b0322d21287913598f584f02 = L.marker(
+                [39.47564683948985, -0.3838626582580584],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_40fbad5bc85889c70a1fb5ff93c76fa5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_68538cc0c4e8f2a1510ff574180681e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec5764b368ddb39d577b327636b8f3a6 = $(`<div id="html_ec5764b368ddb39d577b327636b8f3a6" style="width: 100.0%; height: 100.0%;">Torres de Quart</div>`)[0];
+                popup_68538cc0c4e8f2a1510ff574180681e5.setContent(html_ec5764b368ddb39d577b327636b8f3a6);
+            
+        
+
+        marker_ad1a5750b0322d21287913598f584f02.bindPopup(popup_68538cc0c4e8f2a1510ff574180681e5)
+        ;
+
+        
+    
+    
+                marker_ad1a5750b0322d21287913598f584f02.setIcon(icon_40fbad5bc85889c70a1fb5ff93c76fa5);
+            
+    
+            var marker_da018fc115f2d31b52f4bb399e9d221d = L.marker(
+                [39.47438803499972, -0.3783212144332903],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_950b5878b158bd80621039ef7a7db51d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aca39387270016914752f6bfcc2e2b6e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0bd0dc74591063cf1db4b996fe2bb7cf = $(`<div id="html_0bd0dc74591063cf1db4b996fe2bb7cf" style="width: 100.0%; height: 100.0%;">La Lonja de la Seda</div>`)[0];
+                popup_aca39387270016914752f6bfcc2e2b6e.setContent(html_0bd0dc74591063cf1db4b996fe2bb7cf);
+            
+        
+
+        marker_da018fc115f2d31b52f4bb399e9d221d.bindPopup(popup_aca39387270016914752f6bfcc2e2b6e)
+        ;
+
+        
+    
+    
+                marker_da018fc115f2d31b52f4bb399e9d221d.setIcon(icon_950b5878b158bd80621039ef7a7db51d);
+            
+    
+            var marker_82423f34ad41713bcaeac4ac5d9c4942 = L.marker(
+                [39.4734917, -0.3789053],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_465652556bd490ddfb413588a0d11466 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_59e511bdcbaace2b320819e4a5545186 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae64937f1139f8e0e88981a8a27fb07c = $(`<div id="html_ae64937f1139f8e0e88981a8a27fb07c" style="width: 100.0%; height: 100.0%;">Mercado Central</div>`)[0];
+                popup_59e511bdcbaace2b320819e4a5545186.setContent(html_ae64937f1139f8e0e88981a8a27fb07c);
+            
+        
+
+        marker_82423f34ad41713bcaeac4ac5d9c4942.bindPopup(popup_59e511bdcbaace2b320819e4a5545186)
+        ;
+
+        
+    
+    
+                marker_82423f34ad41713bcaeac4ac5d9c4942.setIcon(icon_465652556bd490ddfb413588a0d11466);
+            
+    
+            var marker_97db46c6418cb84b3a98b336b57d9818 = L.marker(
+                [39.47166744880435, -0.3808478553253192],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_a0a4dfd727d3ed2485fa0b240e04739e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a7ff1a3f2700ca2f7ae058cedb7f0c55 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6068e62bef1507632b5ec99a3aee61ed = $(`<div id="html_6068e62bef1507632b5ec99a3aee61ed" style="width: 100.0%; height: 100.0%;">Palacio de Tamarit</div>`)[0];
+                popup_a7ff1a3f2700ca2f7ae058cedb7f0c55.setContent(html_6068e62bef1507632b5ec99a3aee61ed);
+            
+        
+
+        marker_97db46c6418cb84b3a98b336b57d9818.bindPopup(popup_a7ff1a3f2700ca2f7ae058cedb7f0c55)
+        ;
+
+        
+    
+    
+                marker_97db46c6418cb84b3a98b336b57d9818.setIcon(icon_a0a4dfd727d3ed2485fa0b240e04739e);
+            
+    
+            var marker_8b7c25374fa13287b6cfb7cb2607af3d = L.marker(
+                [39.47083924314765, -0.3809712369400042],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_542010c79b2295ae25f9789730e60bda = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4ecfd2d12bf44c131452bdffdcfea4fc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a3f02565884d53f3cf1415a3ac76986 = $(`<div id="html_4a3f02565884d53f3cf1415a3ac76986" style="width: 100.0%; height: 100.0%;">Museo del Colegio Arte Mayor de la Seda</div>`)[0];
+                popup_4ecfd2d12bf44c131452bdffdcfea4fc.setContent(html_4a3f02565884d53f3cf1415a3ac76986);
+            
+        
+
+        marker_8b7c25374fa13287b6cfb7cb2607af3d.bindPopup(popup_4ecfd2d12bf44c131452bdffdcfea4fc)
+        ;
+
+        
+    
+    
+                marker_8b7c25374fa13287b6cfb7cb2607af3d.setIcon(icon_542010c79b2295ae25f9789730e60bda);
+            
+    
+            var marker_f5f817e81d03eb0a3c6a60929470fb14 = L.marker(
+                [39.47043755985407, -0.3810141522842425],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_12b77ba269f7c77d2e48b48ef46f2a64 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_78d4b50d5524739e1b9f5ab1e1b9adb9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6d7aff69be0837266a705dc70f3b284 = $(`<div id="html_f6d7aff69be0837266a705dc70f3b284" style="width: 100.0%; height: 100.0%;">Centro de Artesanía de la Comunidad Valenciana</div>`)[0];
+                popup_78d4b50d5524739e1b9f5ab1e1b9adb9.setContent(html_f6d7aff69be0837266a705dc70f3b284);
+            
+        
+
+        marker_f5f817e81d03eb0a3c6a60929470fb14.bindPopup(popup_78d4b50d5524739e1b9f5ab1e1b9adb9)
+        ;
+
+        
+    
+    
+                marker_f5f817e81d03eb0a3c6a60929470fb14.setIcon(icon_12b77ba269f7c77d2e48b48ef46f2a64);
+            
+    
+            var marker_2bb2e7522fbc47d3f184eb692082fa0a = L.marker(
+                [39.470106272918486, -0.3772751529174822],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_faefab163c8b29af7daa1fedaef0f0a4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bda99f4670df1fcf5afb0e1087a1a190 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4027abf99376038c63cc4a257fe121a3 = $(`<div id="html_4027abf99376038c63cc4a257fe121a3" style="width: 100.0%; height: 100.0%;">Les Falles</div>`)[0];
+                popup_bda99f4670df1fcf5afb0e1087a1a190.setContent(html_4027abf99376038c63cc4a257fe121a3);
+            
+        
+
+        marker_2bb2e7522fbc47d3f184eb692082fa0a.bindPopup(popup_bda99f4670df1fcf5afb0e1087a1a190)
+        ;
+
+        
+    
+    
+                marker_2bb2e7522fbc47d3f184eb692082fa0a.setIcon(icon_faefab163c8b29af7daa1fedaef0f0a4);
+            
+    
+            var marker_e82ecc88d170d8a900c99b793ddd18a1 = L.marker(
+                [39.4669126, -0.3771908],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_bc3f7dfafad9024dedf05ddb73df4448 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8d473fe608ae6011c618e02f482baae7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_800aecf349c93130d9eb8ff6dfa8b8be = $(`<div id="html_800aecf349c93130d9eb8ff6dfa8b8be" style="width: 100.0%; height: 100.0%;">Estación del Norte</div>`)[0];
+                popup_8d473fe608ae6011c618e02f482baae7.setContent(html_800aecf349c93130d9eb8ff6dfa8b8be);
+            
+        
+
+        marker_e82ecc88d170d8a900c99b793ddd18a1.bindPopup(popup_8d473fe608ae6011c618e02f482baae7)
+        ;
+
+        
+    
+    
+                marker_e82ecc88d170d8a900c99b793ddd18a1.setIcon(icon_bc3f7dfafad9024dedf05ddb73df4448);
+            
+    
+            var marker_2a3de57678fcdab1df4450a3c4264dd6 = L.marker(
+                [39.47265093021674, -0.3746492702919024],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_6b920b3b56b94270ec1fc2f922984c10 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b31496d96ca7b99e7b4177da5e897c51 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_618ce3a0d4deab4c41e2299f682acc96 = $(`<div id="html_618ce3a0d4deab4c41e2299f682acc96" style="width: 100.0%; height: 100.0%;">Museo Nacional de Cerámica y Artes Suntuarias ubicado en el Palacio del Marqués de Dos Aguas</div>`)[0];
+                popup_b31496d96ca7b99e7b4177da5e897c51.setContent(html_618ce3a0d4deab4c41e2299f682acc96);
+            
+        
+
+        marker_2a3de57678fcdab1df4450a3c4264dd6.bindPopup(popup_b31496d96ca7b99e7b4177da5e897c51)
+        ;
+
+        
+    
+    
+                marker_2a3de57678fcdab1df4450a3c4264dd6.setIcon(icon_6b920b3b56b94270ec1fc2f922984c10);
+            
+    
+            var marker_6633b29878218087fbccd3a24c615956 = L.marker(
+                [39.472615732174525, -0.3730533559280413],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_d68db8b3158ab1e42f7cad6133eced93 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7a3ac5ea4554091a909cd320be6da2bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_73f84c206cacc987e1febb565003bfae = $(`<div id="html_73f84c206cacc987e1febb565003bfae" style="width: 100.0%; height: 100.0%;">El Patriarca y Real Colegio del Corpus Christi</div>`)[0];
+                popup_7a3ac5ea4554091a909cd320be6da2bd.setContent(html_73f84c206cacc987e1febb565003bfae);
+            
+        
+
+        marker_6633b29878218087fbccd3a24c615956.bindPopup(popup_7a3ac5ea4554091a909cd320be6da2bd)
+        ;
+
+        
+    
+    
+                marker_6633b29878218087fbccd3a24c615956.setIcon(icon_d68db8b3158ab1e42f7cad6133eced93);
+            
+    
+            var marker_ae0fd1bd386fb8b0dd7e8832dd4f0d68 = L.marker(
+                [39.475456363957136, -0.3750757415252703],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_94299be0ac94e983f509174be7c9d9ba = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ec23b58accfd47f369f180253d402000 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96071d0a22b0dcacc982675ce9837b26 = $(`<div id="html_96071d0a22b0dcacc982675ce9837b26" style="width: 100.0%; height: 100.0%;">Museo Catedralicio Diocesano</div>`)[0];
+                popup_ec23b58accfd47f369f180253d402000.setContent(html_96071d0a22b0dcacc982675ce9837b26);
+            
+        
+
+        marker_ae0fd1bd386fb8b0dd7e8832dd4f0d68.bindPopup(popup_ec23b58accfd47f369f180253d402000)
+        ;
+
+        
+    
+    
+                marker_ae0fd1bd386fb8b0dd7e8832dd4f0d68.setIcon(icon_94299be0ac94e983f509174be7c9d9ba);
+            
+    
+            var marker_98c4058c079d140076b765ab71875c68 = L.marker(
+                [39.4763873, -0.3752809],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_25d0caa31c1c0500eebad182d0786434 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dade290798467d9d1e1ce62a39df3fba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13e0ca62f20a2f5f298c149961d6023d = $(`<div id="html_13e0ca62f20a2f5f298c149961d6023d" style="width: 100.0%; height: 100.0%;">Catedral de Valencia</div>`)[0];
+                popup_dade290798467d9d1e1ce62a39df3fba.setContent(html_13e0ca62f20a2f5f298c149961d6023d);
+            
+        
+
+        marker_98c4058c079d140076b765ab71875c68.bindPopup(popup_dade290798467d9d1e1ce62a39df3fba)
+        ;
+
+        
+    
+    
+                marker_98c4058c079d140076b765ab71875c68.setIcon(icon_25d0caa31c1c0500eebad182d0786434);
+            
+    
+            var marker_ce7cae795396e5485170886c88abba64 = L.marker(
+                [39.47917882388495, -0.3760091502624529],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_6a2722d048f279c03f480d6b85cce3ea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4bbe6287a1738697169d4919caea25d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bcb9eb151a121cc9a7ed5f2c1ed4dfb9 = $(`<div id="html_bcb9eb151a121cc9a7ed5f2c1ed4dfb9" style="width: 100.0%; height: 100.0%;">Torres de Serranos</div>`)[0];
+                popup_4bbe6287a1738697169d4919caea25d2.setContent(html_bcb9eb151a121cc9a7ed5f2c1ed4dfb9);
+            
+        
+
+        marker_ce7cae795396e5485170886c88abba64.bindPopup(popup_4bbe6287a1738697169d4919caea25d2)
+        ;
+
+        
+    
+    
+                marker_ce7cae795396e5485170886c88abba64.setIcon(icon_6a2722d048f279c03f480d6b85cce3ea);
+            
+    
+            var marker_f5e61e1152e25daf44a73d8ea06ef9c5 = L.marker(
+                [39.47678554103459, -0.3781535763698596],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_ee5b271cf60c148fab476dfbea7c18d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_44eaa1e3b6fdd339464d2fafddf67115 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6ea9df49e2ee5152e6ef91e4c06408f = $(`<div id="html_b6ea9df49e2ee5152e6ef91e4c06408f" style="width: 100.0%; height: 100.0%;">Museo L'Iber de  soldaditos de plomo</div>`)[0];
+                popup_44eaa1e3b6fdd339464d2fafddf67115.setContent(html_b6ea9df49e2ee5152e6ef91e4c06408f);
+            
+        
+
+        marker_f5e61e1152e25daf44a73d8ea06ef9c5.bindPopup(popup_44eaa1e3b6fdd339464d2fafddf67115)
+        ;
+
+        
+    
+    
+                marker_f5e61e1152e25daf44a73d8ea06ef9c5.setIcon(icon_ee5b271cf60c148fab476dfbea7c18d7);
+            
+    
+            var marker_a6bb241007561df6c023a8e3cf032a8e = L.marker(
+                [39.47931546211645, -0.3707091052490252],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_40c2b24e1a88223a81d5782331de2db1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3be9ec2fd65775772175254121577edc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9da36be197d429b9ee4ed436a292567b = $(`<div id="html_9da36be197d429b9ee4ed436a292567b" style="width: 100.0%; height: 100.0%;">Museo de Bellas Artes de Valencia</div>`)[0];
+                popup_3be9ec2fd65775772175254121577edc.setContent(html_9da36be197d429b9ee4ed436a292567b);
+            
+        
+
+        marker_a6bb241007561df6c023a8e3cf032a8e.bindPopup(popup_3be9ec2fd65775772175254121577edc)
+        ;
+
+        
+    
+    
+                marker_a6bb241007561df6c023a8e3cf032a8e.setIcon(icon_40c2b24e1a88223a81d5782331de2db1);
+            
+    
+            ant_path_94ba9c3240d453e7db9a5b848c077be9 = L.polyline.antPath(
+              [[39.47742, -0.393878], [39.478039, -0.392503], [39.478147, -0.392265], [39.477976, -0.392134], [39.478072, -0.391901], [39.477991, -0.391725], [39.477913, -0.391503], [39.477899, -0.391458], [39.477889, -0.391424], [39.477833, -0.391178], [39.477754, -0.391116], [39.477536, -0.390946], [39.477476, -0.3909], [39.477459, -0.390888], [39.477417, -0.391026], [39.477341, -0.390981], [39.477327, -0.391032], [39.477288, -0.391007], [39.477454, -0.39041], [39.477411, -0.390412], [39.477344, -0.390422], [39.477292, -0.390428], [39.47726, -0.390437], [39.477219, -0.390236], [39.477138, -0.390179], [39.477164, -0.390116], [39.477186, -0.390061], [39.477232, -0.38995], [39.477278, -0.389839], [39.477292, -0.3898], [39.477316, -0.389739], [39.477325, -0.389714], [39.477357, -0.38962], [39.476826, -0.389356], [39.476754, -0.389321], [39.475935, -0.388732], [39.475291, -0.38827], [39.47526, -0.388235], [39.475234, -0.388142], [39.475202, -0.388039], [39.475204, -0.387983], [39.475344, -0.387226], [39.475337, -0.387157], [39.475326, -0.387055], [39.475364, -0.386794], [39.475426, -0.386382], [39.475398, -0.386375], [39.47537, -0.386366], [39.475448, -0.385882], [39.475546, -0.385277], [39.475624, -0.384778], [39.475697, -0.384332], [39.475705, -0.384244], [39.47571, -0.384156], [39.475773, -0.384147], [39.475745, -0.384046], [39.475745, -0.383942], [39.475763, -0.383806], [39.475772, -0.383794], [39.475647, -0.383795], [39.475525, -0.383795], [39.475523, -0.383775], [39.475512, -0.383704], [39.475476, -0.383477], [39.475404, -0.383022], [39.475343, -0.382575], [39.47529, -0.382107], [39.475132, -0.381057], [39.475124, -0.380988], [39.47512, -0.380952], [39.4751, -0.380912], [39.474978, -0.379879], [39.474971, -0.379813], [39.474962, -0.379761], [39.474933, -0.37962], [39.474889, -0.379534], [39.474886, -0.379492], [39.474928, -0.379429], [39.47492, -0.379385], [39.474767, -0.379155], [39.474566, -0.378925], [39.474499, -0.378817], [39.474737, -0.378426], [39.474744, -0.378417], [39.474631, -0.378304], [39.474488, -0.378158], [39.474367, -0.378033], [39.474347, -0.378012], [39.474325, -0.378042], [39.474321, -0.378048], [39.474101, -0.378387], [39.473934, -0.378209], [39.473877, -0.378307], [39.473854, -0.378298], [39.473807, -0.378374], [39.473798, -0.37839], [39.473749, -0.378466], [39.473525, -0.378816], [39.473478, -0.378892], [39.473321, -0.379145], [39.473593, -0.379428], [39.473621, -0.379459], [39.473629, -0.379554], [39.473458, -0.379578], [39.47315, -0.379622], [39.473048, -0.379619], [39.473072, -0.379784], [39.473047, -0.379783], [39.472919, -0.379767], [39.472843, -0.379764], [39.47271, -0.379762], [39.472448, -0.379751], [39.472397, -0.379749], [39.472157, -0.379738], [39.472026, -0.379732], [39.471963, -0.379729], [39.471963, -0.379829], [39.471954, -0.379929], [39.471909, -0.380098], [39.471773, -0.380573], [39.471745, -0.380773], [39.471718, -0.380871], [39.471665, -0.381067], [39.470919, -0.380921], [39.470899, -0.380998], [39.470852, -0.381176], [39.470877, -0.381466], [39.470878, -0.381515], [39.470798, -0.381547], [39.470749, -0.381566], [39.470677, -0.381594], [39.470656, -0.381508], [39.470619, -0.381524], [39.470564, -0.381173], [39.470439, -0.381175], [39.470345, -0.381176], [39.470346, -0.381218], [39.470217, -0.381277], [39.470136, -0.380951], [39.470063, -0.380626], [39.469973, -0.380286], [39.46996, -0.38025], [39.469949, -0.380203], [39.469995, -0.380169], [39.469831, -0.379782], [39.46981, -0.379733], [39.469774, -0.379649], [39.469724, -0.379529], [39.469486, -0.378953], [39.469462, -0.378897], [39.469536, -0.378841], [39.469707, -0.378714], [39.469682, -0.378649], [39.469718, -0.378602], [39.469762, -0.378571], [39.469812, -0.378533], [39.46983, -0.378521], [39.470167, -0.37828], [39.470192, -0.378262], [39.470495, -0.378045], [39.470547, -0.378008], [39.470612, -0.377959], [39.470472, -0.377588], [39.470387, -0.37736], [39.470307, -0.377148], [39.470243, -0.376979], [39.46993, -0.376985], [39.469912, -0.376961], [39.469844, -0.376962], [39.469791, -0.376964], [39.469741, -0.376965], [39.469668, -0.376967], [39.469643, -0.376997], [39.469359, -0.377011], [39.469357, -0.37694], [39.469275, -0.376952], [39.46922, -0.376959], [39.469033, -0.376981], [39.468443, -0.377077], [39.468393, -0.377087], [39.46838, -0.377088], [39.468344, -0.377093], [39.468316, -0.377097], [39.468278, -0.3771], [39.467916, -0.377154], [39.46773, -0.377271], [39.467706, -0.377282], [39.467651, -0.377307], [39.467556, -0.377349], [39.467547, -0.377353], [39.467506, -0.377368], [39.467398, -0.377109], [39.46733, -0.376855], [39.467307, -0.376758], [39.46728, -0.376741], [39.467252, -0.376725], [39.467227, -0.376717], [39.467203, -0.376692], [39.467185, -0.376679], [39.467172, -0.37671], [39.467142, -0.376689], [39.466988, -0.37674], [39.46701, -0.376841], [39.466932, -0.376872], [39.466983, -0.377115], [39.466932, -0.376872], [39.46701, -0.376841], [39.466988, -0.37674], [39.467142, -0.376689], [39.467172, -0.37671], [39.467185, -0.376679], [39.467162, -0.376666], [39.467168, -0.376641], [39.467159, -0.376602], [39.467152, -0.376566], [39.467158, -0.37654], [39.46719, -0.37647], [39.467217, -0.376409], [39.46719, -0.376287], [39.467127, -0.376005], [39.467188, -0.37598], [39.467196, -0.375977], [39.467386, -0.3759], [39.467394, -0.375924], [39.467498, -0.375905], [39.467641, -0.375955], [39.468299, -0.375883], [39.468569, -0.375852], [39.469077, -0.375776], [39.469095, -0.375773], [39.469221, -0.375765], [39.469273, -0.375876], [39.469315, -0.375973], [39.469396, -0.375877], [39.469442, -0.375856], [39.469601, -0.375843], [39.469745, -0.375863], [39.470184, -0.376], [39.470225, -0.376023], [39.470345, -0.376099], [39.470368, -0.376073], [39.470415, -0.37604], [39.470418, -0.375962], [39.470436, -0.375606], [39.470447, -0.37557], [39.470454, -0.375545], [39.470454, -0.375436], [39.470834, -0.375166], [39.471031, -0.375161], [39.471241, -0.375185], [39.471279, -0.375213], [39.471308, -0.375193], [39.471334, -0.375274], [39.471413, -0.375149], [39.471789, -0.374605], [39.47181, -0.374567], [39.471827, -0.374412], [39.471851, -0.374324], [39.471919, -0.374337], [39.472337, -0.374411], [39.472579, -0.374459], [39.472751, -0.374451], [39.472788, -0.374585], [39.472751, -0.374451], [39.472714, -0.374021], [39.472682, -0.373787], [39.472753, -0.373774], [39.472676, -0.373406], [39.472969, -0.373322], [39.473052, -0.373279], [39.472926, -0.372714], [39.472603, -0.372735], [39.472926, -0.372714], [39.473169, -0.372701], [39.473272, -0.37321], [39.473347, -0.373581], [39.473399, -0.373837], [39.473442, -0.373826], [39.473494, -0.373815], [39.473561, -0.374141], [39.473585, -0.374259], [39.473933, -0.374265], [39.473981, -0.374452], [39.474008, -0.374564], [39.474038, -0.374693], [39.474105, -0.374964], [39.47413, -0.375062], [39.474152, -0.37514], [39.474357, -0.375113], [39.474767, -0.375062], [39.475047, -0.375025], [39.475189, -0.374899], [39.475406, -0.374825], [39.475411, -0.374823], [39.475521, -0.374719], [39.475539, -0.374751], [39.475749, -0.374525], [39.47588, -0.374493], [39.475951, -0.374598], [39.47601, -0.374733], [39.476061, -0.374716], [39.476088, -0.374977], [39.47609, -0.375044], [39.476093, -0.375106], [39.475982, -0.375259], [39.476135, -0.375495], [39.476135, -0.375548], [39.476336, -0.37554], [39.476396, -0.375537], [39.476679, -0.37552], [39.476666, -0.375161], [39.476755, -0.375139], [39.476818, -0.375485], [39.476869, -0.375538], [39.47688, -0.37556], [39.477495, -0.375549], [39.477512, -0.37554], [39.477767, -0.375407], [39.477785, -0.375398], [39.477844, -0.375706], [39.477849, -0.375736], [39.477934, -0.376029], [39.478036, -0.375977], [39.478051, -0.375977], [39.478223, -0.375982], [39.47836, -0.376012], [39.478746, -0.376034], [39.478758, -0.376276], [39.478925, -0.376177], [39.479044, -0.376116], [39.479136, -0.376073], [39.47919, -0.376044], [39.479136, -0.376073], [39.479044, -0.376116], [39.478925, -0.376177], [39.478758, -0.376276], [39.478848, -0.376547], [39.478634, -0.376876], [39.478368, -0.377287], [39.478224, -0.37726], [39.478222, -0.3773], [39.478172, -0.37738], [39.478078, -0.377451], [39.478095, -0.377573], [39.478101, -0.377619], [39.478002, -0.377694], [39.477974, -0.377713], [39.477956, -0.377727], [39.477916, -0.37776], [39.477932, -0.377887], [39.477749, -0.377933], [39.477435, -0.377988], [39.477473, -0.378256], [39.477513, -0.378558], [39.476782, -0.378442], [39.476785, -0.378242], [39.476782, -0.378442], [39.477513, -0.378558], [39.477473, -0.378256], [39.477435, -0.377988], [39.477416, -0.377813], [39.47741, -0.377388], [39.477402, -0.377324], [39.477218, -0.377235], [39.477275, -0.376894], [39.477392, -0.376877], [39.47739, -0.376711], [39.477295, -0.376388], [39.477294, -0.376304], [39.477623, -0.37613], [39.477495, -0.375549], [39.477338, -0.374982], [39.477617, -0.374915], [39.477538, -0.374376], [39.477503, -0.373944], [39.477783, -0.373882], [39.477844, -0.373813], [39.478203, -0.373401], [39.478337, -0.373259], [39.478371, -0.373222], [39.478409, -0.373182], [39.478422, -0.373172], [39.478402, -0.373132], [39.478733, -0.372864], [39.479355, -0.372364], [39.479584, -0.372181], [39.479598, -0.372169], [39.479595, -0.372142], [39.479549, -0.372093], [39.479591, -0.372009], [39.479668, -0.371852], [39.479235, -0.37155], [39.479, -0.37125], [39.478933, -0.371149], [39.478884, -0.371046]],
+              {
+  "stroke": true,
+  "color": "red",
+  "weight": 5,
+  "opacity": 0.5,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "red",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 400,
+  "pulseColor": "#FFFFFF",
+}
+        ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var marker_2abf266250ac92dac7f25fc5cc99bb86 = L.marker(
+                [39.47564683948985, -0.3838626582580584],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_1169b48505ba02af11fa30d46fc119e4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c8b9ebdc9e31ac5d2ea3f30a11497d90 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c43ad24b27b7f6c4b9fb86f927af355e = $(`<div id="html_c43ad24b27b7f6c4b9fb86f927af355e" style="width: 100.0%; height: 100.0%;">Torres de Quart</div>`)[0];
+                popup_c8b9ebdc9e31ac5d2ea3f30a11497d90.setContent(html_c43ad24b27b7f6c4b9fb86f927af355e);
+            
+        
+
+        marker_2abf266250ac92dac7f25fc5cc99bb86.bindPopup(popup_c8b9ebdc9e31ac5d2ea3f30a11497d90)
+        ;
+
+        
+    
+    
+                marker_2abf266250ac92dac7f25fc5cc99bb86.setIcon(icon_1169b48505ba02af11fa30d46fc119e4);
+            
+    
+            var marker_4028e77cb533e0f9b08bd4d18030c737 = L.marker(
+                [39.47438803499972, -0.3783212144332903],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_c8cca70c08f16cbd65f57ab1ce15918e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6caf0478fa5e2db744944b7e7359bff8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0a0dd7f1ff8ef8e9a1a29edae3030c7 = $(`<div id="html_b0a0dd7f1ff8ef8e9a1a29edae3030c7" style="width: 100.0%; height: 100.0%;">La Lonja de la Seda</div>`)[0];
+                popup_6caf0478fa5e2db744944b7e7359bff8.setContent(html_b0a0dd7f1ff8ef8e9a1a29edae3030c7);
+            
+        
+
+        marker_4028e77cb533e0f9b08bd4d18030c737.bindPopup(popup_6caf0478fa5e2db744944b7e7359bff8)
+        ;
+
+        
+    
+    
+                marker_4028e77cb533e0f9b08bd4d18030c737.setIcon(icon_c8cca70c08f16cbd65f57ab1ce15918e);
+            
+    
+            var marker_43bf6e14468f40453a3d3d2914331ae1 = L.marker(
+                [39.4734917, -0.3789053],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_e13b887cbb5b420edee4d809ffaacebc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1ab1b90f76a6fb7794d10ef502457da3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af8d72bd13c4d21f2bf770f0ea619db7 = $(`<div id="html_af8d72bd13c4d21f2bf770f0ea619db7" style="width: 100.0%; height: 100.0%;">Mercado Central</div>`)[0];
+                popup_1ab1b90f76a6fb7794d10ef502457da3.setContent(html_af8d72bd13c4d21f2bf770f0ea619db7);
+            
+        
+
+        marker_43bf6e14468f40453a3d3d2914331ae1.bindPopup(popup_1ab1b90f76a6fb7794d10ef502457da3)
+        ;
+
+        
+    
+    
+                marker_43bf6e14468f40453a3d3d2914331ae1.setIcon(icon_e13b887cbb5b420edee4d809ffaacebc);
+            
+    
+            var marker_e99375a9c90561c1614505d6c42d8cb7 = L.marker(
+                [39.47166744880435, -0.3808478553253192],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_80699cd11501d7491378af2e560d7d6f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a958462a36af5ad960095a211417ec19 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_635310c2352195bedbee728aa3282612 = $(`<div id="html_635310c2352195bedbee728aa3282612" style="width: 100.0%; height: 100.0%;">Palacio de Tamarit</div>`)[0];
+                popup_a958462a36af5ad960095a211417ec19.setContent(html_635310c2352195bedbee728aa3282612);
+            
+        
+
+        marker_e99375a9c90561c1614505d6c42d8cb7.bindPopup(popup_a958462a36af5ad960095a211417ec19)
+        ;
+
+        
+    
+    
+                marker_e99375a9c90561c1614505d6c42d8cb7.setIcon(icon_80699cd11501d7491378af2e560d7d6f);
+            
+    
+            var marker_fe2cf05a19b739389f32bc7147ec28fb = L.marker(
+                [39.47083924314765, -0.3809712369400042],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_e556c2e92a957d156cf2caebbfad533a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_db76c09ca177d50889a003ad5d38d64f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e129b83b57955d8d2fbcad38e4ecb3a = $(`<div id="html_3e129b83b57955d8d2fbcad38e4ecb3a" style="width: 100.0%; height: 100.0%;">Museo del Colegio Arte Mayor de la Seda</div>`)[0];
+                popup_db76c09ca177d50889a003ad5d38d64f.setContent(html_3e129b83b57955d8d2fbcad38e4ecb3a);
+            
+        
+
+        marker_fe2cf05a19b739389f32bc7147ec28fb.bindPopup(popup_db76c09ca177d50889a003ad5d38d64f)
+        ;
+
+        
+    
+    
+                marker_fe2cf05a19b739389f32bc7147ec28fb.setIcon(icon_e556c2e92a957d156cf2caebbfad533a);
+            
+    
+            var marker_9c67283c51fbf0d17c89dc935872be74 = L.marker(
+                [39.47043755985407, -0.3810141522842425],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_f404b37112444b8a71506b5841aa66ce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_948e0d816e6faf19d3aa85a620b9be1f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7949fc573605d26d97b6489f630d66cd = $(`<div id="html_7949fc573605d26d97b6489f630d66cd" style="width: 100.0%; height: 100.0%;">Centro de Artesanía de la Comunidad Valenciana</div>`)[0];
+                popup_948e0d816e6faf19d3aa85a620b9be1f.setContent(html_7949fc573605d26d97b6489f630d66cd);
+            
+        
+
+        marker_9c67283c51fbf0d17c89dc935872be74.bindPopup(popup_948e0d816e6faf19d3aa85a620b9be1f)
+        ;
+
+        
+    
+    
+                marker_9c67283c51fbf0d17c89dc935872be74.setIcon(icon_f404b37112444b8a71506b5841aa66ce);
+            
+    
+            var marker_29bd583e111ceea79c837b8d8a88d760 = L.marker(
+                [39.470106272918486, -0.3772751529174822],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_dacb6377f1cfb8aeb16a29a26e372a23 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ce5da53b8a2ffcd658608068a1dd3ff4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_788c028c73ecc41f39babc72ac8da37d = $(`<div id="html_788c028c73ecc41f39babc72ac8da37d" style="width: 100.0%; height: 100.0%;">Les Falles</div>`)[0];
+                popup_ce5da53b8a2ffcd658608068a1dd3ff4.setContent(html_788c028c73ecc41f39babc72ac8da37d);
+            
+        
+
+        marker_29bd583e111ceea79c837b8d8a88d760.bindPopup(popup_ce5da53b8a2ffcd658608068a1dd3ff4)
+        ;
+
+        
+    
+    
+                marker_29bd583e111ceea79c837b8d8a88d760.setIcon(icon_dacb6377f1cfb8aeb16a29a26e372a23);
+            
+    
+            var marker_0fb0f1cda9e372203c332be3b11926f7 = L.marker(
+                [39.4669126, -0.3771908],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_18c5c5fa550d9fcc9cab1450bda0bbe0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5eda11c83bd948bea871838067a7dd06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f93e7e411e40ebc5c7d9d3d6883d2598 = $(`<div id="html_f93e7e411e40ebc5c7d9d3d6883d2598" style="width: 100.0%; height: 100.0%;">Estación del Norte</div>`)[0];
+                popup_5eda11c83bd948bea871838067a7dd06.setContent(html_f93e7e411e40ebc5c7d9d3d6883d2598);
+            
+        
+
+        marker_0fb0f1cda9e372203c332be3b11926f7.bindPopup(popup_5eda11c83bd948bea871838067a7dd06)
+        ;
+
+        
+    
+    
+                marker_0fb0f1cda9e372203c332be3b11926f7.setIcon(icon_18c5c5fa550d9fcc9cab1450bda0bbe0);
+            
+    
+            var marker_ad36e9bdb72ef96863e964048a6ce766 = L.marker(
+                [39.47265093021674, -0.3746492702919024],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_b34f2cde99b2722b1e60b239ca8d181a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1e46c51ffbfd715761759777755e5135 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4172fddb3e461d02165b1d4f186a50f0 = $(`<div id="html_4172fddb3e461d02165b1d4f186a50f0" style="width: 100.0%; height: 100.0%;">Museo Nacional de Cerámica y Artes Suntuarias ubicado en el Palacio del Marqués de Dos Aguas</div>`)[0];
+                popup_1e46c51ffbfd715761759777755e5135.setContent(html_4172fddb3e461d02165b1d4f186a50f0);
+            
+        
+
+        marker_ad36e9bdb72ef96863e964048a6ce766.bindPopup(popup_1e46c51ffbfd715761759777755e5135)
+        ;
+
+        
+    
+    
+                marker_ad36e9bdb72ef96863e964048a6ce766.setIcon(icon_b34f2cde99b2722b1e60b239ca8d181a);
+            
+    
+            var marker_1514ff70460849d634ac94faf4447a13 = L.marker(
+                [39.472615732174525, -0.3730533559280413],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_f8758a2320c8aec6386e174ba172179b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7e6add5194fae3550d5171b0342e55e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a18dea86a67e2e245b19964906d7cbd6 = $(`<div id="html_a18dea86a67e2e245b19964906d7cbd6" style="width: 100.0%; height: 100.0%;">El Patriarca y Real Colegio del Corpus Christi</div>`)[0];
+                popup_7e6add5194fae3550d5171b0342e55e7.setContent(html_a18dea86a67e2e245b19964906d7cbd6);
+            
+        
+
+        marker_1514ff70460849d634ac94faf4447a13.bindPopup(popup_7e6add5194fae3550d5171b0342e55e7)
+        ;
+
+        
+    
+    
+                marker_1514ff70460849d634ac94faf4447a13.setIcon(icon_f8758a2320c8aec6386e174ba172179b);
+            
+    
+            var marker_6c4ec632d874b89955e9738d2af5bebd = L.marker(
+                [39.475456363957136, -0.3750757415252703],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_5e640e47b9d63309c13e8c77dfef4698 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_be8ef27fe2e8b2bdd001a8d2015cf334 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9cde3648dd767827dc33d7bcbf666bdd = $(`<div id="html_9cde3648dd767827dc33d7bcbf666bdd" style="width: 100.0%; height: 100.0%;">Museo Catedralicio Diocesano</div>`)[0];
+                popup_be8ef27fe2e8b2bdd001a8d2015cf334.setContent(html_9cde3648dd767827dc33d7bcbf666bdd);
+            
+        
+
+        marker_6c4ec632d874b89955e9738d2af5bebd.bindPopup(popup_be8ef27fe2e8b2bdd001a8d2015cf334)
+        ;
+
+        
+    
+    
+                marker_6c4ec632d874b89955e9738d2af5bebd.setIcon(icon_5e640e47b9d63309c13e8c77dfef4698);
+            
+    
+            var marker_83b9279a8300bd17642000b898cfaa1d = L.marker(
+                [39.4763873, -0.3752809],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_0edf8b0b5d62dac8c3ebe4c56dc8dd09 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_93d40bc8cff6f8812bf83b8d6a9a6223 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f15dab60c08698b49ff635e5cabe9c90 = $(`<div id="html_f15dab60c08698b49ff635e5cabe9c90" style="width: 100.0%; height: 100.0%;">Catedral de Valencia</div>`)[0];
+                popup_93d40bc8cff6f8812bf83b8d6a9a6223.setContent(html_f15dab60c08698b49ff635e5cabe9c90);
+            
+        
+
+        marker_83b9279a8300bd17642000b898cfaa1d.bindPopup(popup_93d40bc8cff6f8812bf83b8d6a9a6223)
+        ;
+
+        
+    
+    
+                marker_83b9279a8300bd17642000b898cfaa1d.setIcon(icon_0edf8b0b5d62dac8c3ebe4c56dc8dd09);
+            
+    
+            var marker_253073e979645372c8c4e4401acccce9 = L.marker(
+                [39.47917882388495, -0.3760091502624529],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_8ebd22af51eae154fa39a03b33cf899e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cd540dd4ca10502cce522b2fdbf9dfe8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d16568566828d206cce6fe7d525d671 = $(`<div id="html_0d16568566828d206cce6fe7d525d671" style="width: 100.0%; height: 100.0%;">Torres de Serranos</div>`)[0];
+                popup_cd540dd4ca10502cce522b2fdbf9dfe8.setContent(html_0d16568566828d206cce6fe7d525d671);
+            
+        
+
+        marker_253073e979645372c8c4e4401acccce9.bindPopup(popup_cd540dd4ca10502cce522b2fdbf9dfe8)
+        ;
+
+        
+    
+    
+                marker_253073e979645372c8c4e4401acccce9.setIcon(icon_8ebd22af51eae154fa39a03b33cf899e);
+            
+    
+            var marker_30b2ac2586444e78bb4a209d5f354f8a = L.marker(
+                [39.47678554103459, -0.3781535763698596],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_efa03abf734cd9d105069e501cf11db2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a592196c1835a45d818459b10a7dfff9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8ec5fde3679161c8e2666319733bf13 = $(`<div id="html_b8ec5fde3679161c8e2666319733bf13" style="width: 100.0%; height: 100.0%;">Museo L'Iber de  soldaditos de plomo</div>`)[0];
+                popup_a592196c1835a45d818459b10a7dfff9.setContent(html_b8ec5fde3679161c8e2666319733bf13);
+            
+        
+
+        marker_30b2ac2586444e78bb4a209d5f354f8a.bindPopup(popup_a592196c1835a45d818459b10a7dfff9)
+        ;
+
+        
+    
+    
+                marker_30b2ac2586444e78bb4a209d5f354f8a.setIcon(icon_efa03abf734cd9d105069e501cf11db2);
+            
+    
+            var marker_9f7f178b9b9422709fe3316db315e5c7 = L.marker(
+                [39.47931546211645, -0.3707091052490252],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_cefb9f545789f59d81a211f5956edbed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_14cf41043dd2edf8f4840503990210cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1782c08880a790dad14a7a353ba732da = $(`<div id="html_1782c08880a790dad14a7a353ba732da" style="width: 100.0%; height: 100.0%;">Museo de Bellas Artes de Valencia</div>`)[0];
+                popup_14cf41043dd2edf8f4840503990210cf.setContent(html_1782c08880a790dad14a7a353ba732da);
+            
+        
+
+        marker_9f7f178b9b9422709fe3316db315e5c7.bindPopup(popup_14cf41043dd2edf8f4840503990210cf)
+        ;
+
+        
+    
+    
+                marker_9f7f178b9b9422709fe3316db315e5c7.setIcon(icon_cefb9f545789f59d81a211f5956edbed);
+            
+    
+            var marker_4b8db6b9b6ea1608a18a557ad00faee0 = L.marker(
+                [39.4689513, -0.3683554],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_0e33be0bd298323612777c45d7c99e6b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c900fb59c02a841499f37f20af0d546d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a0acd9660411eab51fb89c612ef35af = $(`<div id="html_0a0acd9660411eab51fb89c612ef35af" style="width: 100.0%; height: 100.0%;">Mercado de Colón</div>`)[0];
+                popup_c900fb59c02a841499f37f20af0d546d.setContent(html_0a0acd9660411eab51fb89c612ef35af);
+            
+        
+
+        marker_4b8db6b9b6ea1608a18a557ad00faee0.bindPopup(popup_c900fb59c02a841499f37f20af0d546d)
+        ;
+
+        
+    
+    
+                marker_4b8db6b9b6ea1608a18a557ad00faee0.setIcon(icon_0e33be0bd298323612777c45d7c99e6b);
+            
+    
+            ant_path_e8cc5326f31cb0dde9a79c34133ee99d = L.polyline.antPath(
+              [[39.475647, -0.383795], [39.475525, -0.383795], [39.475523, -0.383775], [39.475512, -0.383704], [39.475476, -0.383477], [39.475404, -0.383022], [39.475343, -0.382575], [39.47529, -0.382107], [39.475132, -0.381057], [39.475124, -0.380988], [39.47512, -0.380952], [39.4751, -0.380912], [39.474978, -0.379879], [39.474971, -0.379813], [39.474962, -0.379761], [39.474933, -0.37962], [39.474889, -0.379534], [39.474886, -0.379492], [39.474928, -0.379429], [39.47492, -0.379385], [39.474767, -0.379155], [39.474566, -0.378925], [39.474499, -0.378817], [39.474737, -0.378426], [39.474744, -0.378417], [39.474631, -0.378304], [39.474488, -0.378158], [39.474367, -0.378033], [39.474347, -0.378012], [39.474325, -0.378042], [39.474321, -0.378048], [39.474101, -0.378387], [39.473934, -0.378209], [39.473877, -0.378307], [39.473854, -0.378298], [39.473807, -0.378374], [39.473798, -0.37839], [39.473749, -0.378466], [39.473525, -0.378816], [39.473478, -0.378892], [39.473321, -0.379145], [39.473593, -0.379428], [39.473621, -0.379459], [39.473629, -0.379554], [39.473458, -0.379578], [39.47315, -0.379622], [39.473048, -0.379619], [39.473072, -0.379784], [39.473047, -0.379783], [39.472919, -0.379767], [39.472843, -0.379764], [39.47271, -0.379762], [39.472448, -0.379751], [39.472397, -0.379749], [39.472157, -0.379738], [39.472026, -0.379732], [39.471963, -0.379729], [39.471963, -0.379829], [39.471954, -0.379929], [39.471909, -0.380098], [39.471773, -0.380573], [39.471745, -0.380773], [39.471718, -0.380871], [39.471665, -0.381067], [39.470919, -0.380921], [39.470899, -0.380998], [39.470852, -0.381176], [39.470877, -0.381466], [39.470878, -0.381515], [39.470798, -0.381547], [39.470749, -0.381566], [39.470677, -0.381594], [39.470656, -0.381508], [39.470619, -0.381524], [39.470564, -0.381173], [39.470439, -0.381175], [39.470345, -0.381176], [39.470346, -0.381218], [39.470217, -0.381277], [39.470136, -0.380951], [39.470063, -0.380626], [39.469973, -0.380286], [39.46996, -0.38025], [39.469949, -0.380203], [39.469995, -0.380169], [39.469831, -0.379782], [39.46981, -0.379733], [39.469774, -0.379649], [39.469724, -0.379529], [39.469486, -0.378953], [39.469462, -0.378897], [39.469536, -0.378841], [39.469707, -0.378714], [39.469682, -0.378649], [39.469718, -0.378602], [39.469762, -0.378571], [39.469812, -0.378533], [39.46983, -0.378521], [39.470167, -0.37828], [39.470192, -0.378262], [39.470495, -0.378045], [39.470547, -0.378008], [39.470612, -0.377959], [39.470472, -0.377588], [39.470387, -0.37736], [39.470307, -0.377148], [39.470243, -0.376979], [39.46993, -0.376985], [39.469912, -0.376961], [39.469844, -0.376962], [39.469791, -0.376964], [39.469741, -0.376965], [39.469668, -0.376967], [39.469643, -0.376997], [39.469359, -0.377011], [39.469357, -0.37694], [39.469275, -0.376952], [39.46922, -0.376959], [39.469033, -0.376981], [39.468443, -0.377077], [39.468393, -0.377087], [39.46838, -0.377088], [39.468344, -0.377093], [39.468316, -0.377097], [39.468278, -0.3771], [39.467916, -0.377154], [39.46773, -0.377271], [39.467706, -0.377282], [39.467651, -0.377307], [39.467556, -0.377349], [39.467547, -0.377353], [39.467506, -0.377368], [39.467398, -0.377109], [39.46733, -0.376855], [39.467307, -0.376758], [39.46728, -0.376741], [39.467252, -0.376725], [39.467227, -0.376717], [39.467203, -0.376692], [39.467185, -0.376679], [39.467172, -0.37671], [39.467142, -0.376689], [39.466988, -0.37674], [39.46701, -0.376841], [39.466932, -0.376872], [39.466983, -0.377115], [39.466932, -0.376872], [39.46701, -0.376841], [39.466988, -0.37674], [39.467142, -0.376689], [39.467172, -0.37671], [39.467185, -0.376679], [39.467162, -0.376666], [39.467168, -0.376641], [39.467159, -0.376602], [39.467152, -0.376566], [39.467158, -0.37654], [39.46719, -0.37647], [39.467217, -0.376409], [39.46719, -0.376287], [39.467127, -0.376005], [39.467188, -0.37598], [39.467196, -0.375977], [39.467386, -0.3759], [39.467394, -0.375924], [39.467498, -0.375905], [39.467641, -0.375955], [39.468299, -0.375883], [39.468569, -0.375852], [39.469077, -0.375776], [39.469095, -0.375773], [39.469221, -0.375765], [39.469273, -0.375876], [39.469315, -0.375973], [39.469396, -0.375877], [39.469442, -0.375856], [39.469601, -0.375843], [39.469745, -0.375863], [39.470184, -0.376], [39.470225, -0.376023], [39.470345, -0.376099], [39.470368, -0.376073], [39.470415, -0.37604], [39.470418, -0.375962], [39.470436, -0.375606], [39.470447, -0.37557], [39.470454, -0.375545], [39.470454, -0.375436], [39.470834, -0.375166], [39.471031, -0.375161], [39.471241, -0.375185], [39.471279, -0.375213], [39.471308, -0.375193], [39.471334, -0.375274], [39.471413, -0.375149], [39.471789, -0.374605], [39.47181, -0.374567], [39.471827, -0.374412], [39.471851, -0.374324], [39.471919, -0.374337], [39.472337, -0.374411], [39.472579, -0.374459], [39.472751, -0.374451], [39.472788, -0.374585], [39.472751, -0.374451], [39.472714, -0.374021], [39.472682, -0.373787], [39.472753, -0.373774], [39.472676, -0.373406], [39.472969, -0.373322], [39.473052, -0.373279], [39.472926, -0.372714], [39.472603, -0.372735], [39.472926, -0.372714], [39.473169, -0.372701], [39.473272, -0.37321], [39.473347, -0.373581], [39.473399, -0.373837], [39.473442, -0.373826], [39.473494, -0.373815], [39.473561, -0.374141], [39.473585, -0.374259], [39.473933, -0.374265], [39.473981, -0.374452], [39.474008, -0.374564], [39.474038, -0.374693], [39.474105, -0.374964], [39.47413, -0.375062], [39.474152, -0.37514], [39.474357, -0.375113], [39.474767, -0.375062], [39.475047, -0.375025], [39.475189, -0.374899], [39.475406, -0.374825], [39.475411, -0.374823], [39.475521, -0.374719], [39.475539, -0.374751], [39.475749, -0.374525], [39.47588, -0.374493], [39.475951, -0.374598], [39.47601, -0.374733], [39.476061, -0.374716], [39.476088, -0.374977], [39.47609, -0.375044], [39.476093, -0.375106], [39.475982, -0.375259], [39.476135, -0.375495], [39.476135, -0.375548], [39.476336, -0.37554], [39.476396, -0.375537], [39.476679, -0.37552], [39.476666, -0.375161], [39.476755, -0.375139], [39.476818, -0.375485], [39.476869, -0.375538], [39.47688, -0.37556], [39.477495, -0.375549], [39.477512, -0.37554], [39.477767, -0.375407], [39.477785, -0.375398], [39.477844, -0.375706], [39.477849, -0.375736], [39.477934, -0.376029], [39.478036, -0.375977], [39.478051, -0.375977], [39.478223, -0.375982], [39.47836, -0.376012], [39.478746, -0.376034], [39.478758, -0.376276], [39.478925, -0.376177], [39.479044, -0.376116], [39.479136, -0.376073], [39.47919, -0.376044], [39.479136, -0.376073], [39.479044, -0.376116], [39.478925, -0.376177], [39.478758, -0.376276], [39.478848, -0.376547], [39.478634, -0.376876], [39.478368, -0.377287], [39.478224, -0.37726], [39.478222, -0.3773], [39.478172, -0.37738], [39.478078, -0.377451], [39.478095, -0.377573], [39.478101, -0.377619], [39.478002, -0.377694], [39.477974, -0.377713], [39.477956, -0.377727], [39.477916, -0.37776], [39.477932, -0.377887], [39.477749, -0.377933], [39.477435, -0.377988], [39.477473, -0.378256], [39.477513, -0.378558], [39.476782, -0.378442], [39.476785, -0.378242], [39.476782, -0.378442], [39.477513, -0.378558], [39.477473, -0.378256], [39.477435, -0.377988], [39.477416, -0.377813], [39.47741, -0.377388], [39.477402, -0.377324], [39.477218, -0.377235], [39.477275, -0.376894], [39.477392, -0.376877], [39.47739, -0.376711], [39.477295, -0.376388], [39.477294, -0.376304], [39.477623, -0.37613], [39.477495, -0.375549], [39.477338, -0.374982], [39.477617, -0.374915], [39.477538, -0.374376], [39.477503, -0.373944], [39.477783, -0.373882], [39.477844, -0.373813], [39.478203, -0.373401], [39.478337, -0.373259], [39.478371, -0.373222], [39.478409, -0.373182], [39.478422, -0.373172], [39.478402, -0.373132], [39.478733, -0.372864], [39.479355, -0.372364], [39.479584, -0.372181], [39.479598, -0.372169], [39.479595, -0.372142], [39.479549, -0.372093], [39.479591, -0.372009], [39.479668, -0.371852], [39.479235, -0.37155], [39.479, -0.37125], [39.478933, -0.371149], [39.478884, -0.371046], [39.478613, -0.370462], [39.478495, -0.370268], [39.477852, -0.369244], [39.47741, -0.368556], [39.477409, -0.368522], [39.477453, -0.368453], [39.477445, -0.368369], [39.477389, -0.368385], [39.477274, -0.368321], [39.477145, -0.368453], [39.477093, -0.368374], [39.477084, -0.36836], [39.477111, -0.36833], [39.477034, -0.3683], [39.475867, -0.36951], [39.475855, -0.369612], [39.475858, -0.369668], [39.47583, -0.369692], [39.475807, -0.369704], [39.475724, -0.369739], [39.475644, -0.369779], [39.475537, -0.369792], [39.475529, -0.369812], [39.475516, -0.369857], [39.475496, -0.369951], [39.475491, -0.369968], [39.475204, -0.369895], [39.475003, -0.369891], [39.474891, -0.369913], [39.474356, -0.370099], [39.47433, -0.370019], [39.474306, -0.370014], [39.474294, -0.370009], [39.47428, -0.370004], [39.474195, -0.369985], [39.473929, -0.369985], [39.473764, -0.369971], [39.473759, -0.369947], [39.473753, -0.369923], [39.473749, -0.369904], [39.473737, -0.369848], [39.473725, -0.369811], [39.473696, -0.369711], [39.473645, -0.369688], [39.473593, -0.369665], [39.473563, -0.369652], [39.473518, -0.369634], [39.473459, -0.369627], [39.473398, -0.369622], [39.473127, -0.369404], [39.473007, -0.369306], [39.472855, -0.369225], [39.472742, -0.369105], [39.472594, -0.368938], [39.472529, -0.3689], [39.472455, -0.368879], [39.472356, -0.368936], [39.472293, -0.369024], [39.472208, -0.369077], [39.47212, -0.369088], [39.472046, -0.369034], [39.471966, -0.369044], [39.471938, -0.369048], [39.471911, -0.369051], [39.471865, -0.369057], [39.471857, -0.369058], [39.471833, -0.369061], [39.471821, -0.369019], [39.471797, -0.368966], [39.471769, -0.368946], [39.471725, -0.36896], [39.47158, -0.36912], [39.471427, -0.369286], [39.471413, -0.369274], [39.471369, -0.369238], [39.471315, -0.369195], [39.471302, -0.369185], [39.471242, -0.369208], [39.471196, -0.369257], [39.470257, -0.368581], [39.469416, -0.367986], [39.469342, -0.36816], [39.469185, -0.368525]],
+              {
+  "stroke": true,
+  "color": "blue",
+  "weight": 5,
+  "opacity": 0.5,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "blue",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 400,
+  "pulseColor": "#FFFFFF",
+}
+        ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var marker_d4055ff540dd8e1b56e6bb8b62feb14f = L.marker(
+                [39.47043755985407, -0.3810141522842425],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_6ab71049f3794c4e1b27f3fc1433e577 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d528bef0c27774cca5ff4c1bd6cfb819 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_802d279968400785af2d2221a1ba3aad = $(`<div id="html_802d279968400785af2d2221a1ba3aad" style="width: 100.0%; height: 100.0%;">Centro de Artesanía de la Comunidad Valenciana</div>`)[0];
+                popup_d528bef0c27774cca5ff4c1bd6cfb819.setContent(html_802d279968400785af2d2221a1ba3aad);
+            
+        
+
+        marker_d4055ff540dd8e1b56e6bb8b62feb14f.bindPopup(popup_d528bef0c27774cca5ff4c1bd6cfb819)
+        ;
+
+        
+    
+    
+                marker_d4055ff540dd8e1b56e6bb8b62feb14f.setIcon(icon_6ab71049f3794c4e1b27f3fc1433e577);
+            
+    
+            var marker_c9cbda74b874ce921e6319281b81802f = L.marker(
+                [39.47083924314765, -0.3809712369400042],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_48f2ff69e9e57d78c0df4bf8ce7c58b3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7715dc21e47b984471289e57b9b69b58 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8248d92219689e25d2ff2954b1d1eba8 = $(`<div id="html_8248d92219689e25d2ff2954b1d1eba8" style="width: 100.0%; height: 100.0%;">Museo del Colegio Arte Mayor de la Seda</div>`)[0];
+                popup_7715dc21e47b984471289e57b9b69b58.setContent(html_8248d92219689e25d2ff2954b1d1eba8);
+            
+        
+
+        marker_c9cbda74b874ce921e6319281b81802f.bindPopup(popup_7715dc21e47b984471289e57b9b69b58)
+        ;
+
+        
+    
+    
+                marker_c9cbda74b874ce921e6319281b81802f.setIcon(icon_48f2ff69e9e57d78c0df4bf8ce7c58b3);
+            
+    
+            var marker_12df8641c0dba16dd9ec0f9812aa2cc7 = L.marker(
+                [39.47166744880435, -0.3808478553253192],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_eec55dbef3f28c6f62b828d4c96b86cc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6e2b73b7d979d9549eb8f327ed647003 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7c039720da2bcc16c606c38675ef69ec = $(`<div id="html_7c039720da2bcc16c606c38675ef69ec" style="width: 100.0%; height: 100.0%;">Palacio de Tamarit</div>`)[0];
+                popup_6e2b73b7d979d9549eb8f327ed647003.setContent(html_7c039720da2bcc16c606c38675ef69ec);
+            
+        
+
+        marker_12df8641c0dba16dd9ec0f9812aa2cc7.bindPopup(popup_6e2b73b7d979d9549eb8f327ed647003)
+        ;
+
+        
+    
+    
+                marker_12df8641c0dba16dd9ec0f9812aa2cc7.setIcon(icon_eec55dbef3f28c6f62b828d4c96b86cc);
+            
+    
+            var marker_3122515ac30e9ccef440adc69e79db3f = L.marker(
+                [39.4734917, -0.3789053],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_2d9b077c2259975f6cf47fbaab9b7e01 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4bbc5364722b58a80fa661fc238373ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db00c924f9133aeffd8b6abbd1a4cec7 = $(`<div id="html_db00c924f9133aeffd8b6abbd1a4cec7" style="width: 100.0%; height: 100.0%;">Mercado Central</div>`)[0];
+                popup_4bbc5364722b58a80fa661fc238373ac.setContent(html_db00c924f9133aeffd8b6abbd1a4cec7);
+            
+        
+
+        marker_3122515ac30e9ccef440adc69e79db3f.bindPopup(popup_4bbc5364722b58a80fa661fc238373ac)
+        ;
+
+        
+    
+    
+                marker_3122515ac30e9ccef440adc69e79db3f.setIcon(icon_2d9b077c2259975f6cf47fbaab9b7e01);
+            
+    
+            var marker_7d1236a4908e78b7c443e285ab1c0479 = L.marker(
+                [39.47438803499972, -0.3783212144332903],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_3f8df6530877b0197842ed564ff6379a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a8e085b7907c4b76538f53a13b854a45 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b1f7235e87a1719e1bf94f4f4f5fcc8 = $(`<div id="html_9b1f7235e87a1719e1bf94f4f4f5fcc8" style="width: 100.0%; height: 100.0%;">La Lonja de la Seda</div>`)[0];
+                popup_a8e085b7907c4b76538f53a13b854a45.setContent(html_9b1f7235e87a1719e1bf94f4f4f5fcc8);
+            
+        
+
+        marker_7d1236a4908e78b7c443e285ab1c0479.bindPopup(popup_a8e085b7907c4b76538f53a13b854a45)
+        ;
+
+        
+    
+    
+                marker_7d1236a4908e78b7c443e285ab1c0479.setIcon(icon_3f8df6530877b0197842ed564ff6379a);
+            
+    
+            var marker_5f387940d9eb27a795c28ce0a69eef47 = L.marker(
+                [39.47265093021674, -0.3746492702919024],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_4ae17c88c37187fa9f84f705011af5d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_37cfe058c0aa07d6f1b3b7171ab5aae2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_878c0d2409d139b52b3810fdacc2c42d = $(`<div id="html_878c0d2409d139b52b3810fdacc2c42d" style="width: 100.0%; height: 100.0%;">Museo Nacional de Cerámica y Artes Suntuarias ubicado en el Palacio del Marqués de Dos Aguas</div>`)[0];
+                popup_37cfe058c0aa07d6f1b3b7171ab5aae2.setContent(html_878c0d2409d139b52b3810fdacc2c42d);
+            
+        
+
+        marker_5f387940d9eb27a795c28ce0a69eef47.bindPopup(popup_37cfe058c0aa07d6f1b3b7171ab5aae2)
+        ;
+
+        
+    
+    
+                marker_5f387940d9eb27a795c28ce0a69eef47.setIcon(icon_4ae17c88c37187fa9f84f705011af5d1);
+            
+    
+            var marker_61b78a9a3d91ccbdf0548f3562339cfa = L.marker(
+                [39.472615732174525, -0.3730533559280413],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_78617d18d7eb47fb98c05cbb1063fdb4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_872888c652c06c90a9f48ee5900d219c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0fec4f5dbda3ecdac19857f916be34a0 = $(`<div id="html_0fec4f5dbda3ecdac19857f916be34a0" style="width: 100.0%; height: 100.0%;">El Patriarca y Real Colegio del Corpus Christi</div>`)[0];
+                popup_872888c652c06c90a9f48ee5900d219c.setContent(html_0fec4f5dbda3ecdac19857f916be34a0);
+            
+        
+
+        marker_61b78a9a3d91ccbdf0548f3562339cfa.bindPopup(popup_872888c652c06c90a9f48ee5900d219c)
+        ;
+
+        
+    
+    
+                marker_61b78a9a3d91ccbdf0548f3562339cfa.setIcon(icon_78617d18d7eb47fb98c05cbb1063fdb4);
+            
+    
+            var marker_3d795645004b128171815aa3a01eee13 = L.marker(
+                [39.475456363957136, -0.3750757415252703],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_7bad9ee540577e950176374695efcb2f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_230a9fcf02e85eb2ad4d5b6d2c95483c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9962fad1ea9d469f0c92f9c09c02c217 = $(`<div id="html_9962fad1ea9d469f0c92f9c09c02c217" style="width: 100.0%; height: 100.0%;">Museo Catedralicio Diocesano</div>`)[0];
+                popup_230a9fcf02e85eb2ad4d5b6d2c95483c.setContent(html_9962fad1ea9d469f0c92f9c09c02c217);
+            
+        
+
+        marker_3d795645004b128171815aa3a01eee13.bindPopup(popup_230a9fcf02e85eb2ad4d5b6d2c95483c)
+        ;
+
+        
+    
+    
+                marker_3d795645004b128171815aa3a01eee13.setIcon(icon_7bad9ee540577e950176374695efcb2f);
+            
+    
+            var marker_53643ef13abf5ade80093b34c70278de = L.marker(
+                [39.4763873, -0.3752809],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_33f1271673bacd268d22e9b856fc898d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4e7e973550c26ce348a6bbfc66fc8537 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e124d0dea7dced2831f89ccf233b9d7 = $(`<div id="html_0e124d0dea7dced2831f89ccf233b9d7" style="width: 100.0%; height: 100.0%;">Catedral de Valencia</div>`)[0];
+                popup_4e7e973550c26ce348a6bbfc66fc8537.setContent(html_0e124d0dea7dced2831f89ccf233b9d7);
+            
+        
+
+        marker_53643ef13abf5ade80093b34c70278de.bindPopup(popup_4e7e973550c26ce348a6bbfc66fc8537)
+        ;
+
+        
+    
+    
+                marker_53643ef13abf5ade80093b34c70278de.setIcon(icon_33f1271673bacd268d22e9b856fc898d);
+            
+    
+            var marker_d6b994cef23407c4e54fec9b0217d161 = L.marker(
+                [39.47917882388495, -0.3760091502624529],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_9635423dce45040105689477f579dedc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_92fb52a5065903c391961e7116618c32 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5523bea5da4db11d8c1a22ba5cc45e86 = $(`<div id="html_5523bea5da4db11d8c1a22ba5cc45e86" style="width: 100.0%; height: 100.0%;">Torres de Serranos</div>`)[0];
+                popup_92fb52a5065903c391961e7116618c32.setContent(html_5523bea5da4db11d8c1a22ba5cc45e86);
+            
+        
+
+        marker_d6b994cef23407c4e54fec9b0217d161.bindPopup(popup_92fb52a5065903c391961e7116618c32)
+        ;
+
+        
+    
+    
+                marker_d6b994cef23407c4e54fec9b0217d161.setIcon(icon_9635423dce45040105689477f579dedc);
+            
+    
+            var marker_88b7ba604a271bc41f3eae588b15ba15 = L.marker(
+                [39.47678554103459, -0.3781535763698596],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_848691001b9e2330862316adaf742745 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e26a76080f93dab8982cc463d8f44124 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a4580bd2786b6f440522167760a118b = $(`<div id="html_9a4580bd2786b6f440522167760a118b" style="width: 100.0%; height: 100.0%;">Museo L'Iber de  soldaditos de plomo</div>`)[0];
+                popup_e26a76080f93dab8982cc463d8f44124.setContent(html_9a4580bd2786b6f440522167760a118b);
+            
+        
+
+        marker_88b7ba604a271bc41f3eae588b15ba15.bindPopup(popup_e26a76080f93dab8982cc463d8f44124)
+        ;
+
+        
+    
+    
+                marker_88b7ba604a271bc41f3eae588b15ba15.setIcon(icon_848691001b9e2330862316adaf742745);
+            
+    
+            var marker_29c745e9186a55140353f89216585f7c = L.marker(
+                [39.47564683948985, -0.3838626582580584],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_266f54f360e929f807923b2081e53fd2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ae48d793a317b9ad7f067b7588bee9dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cb02d1c945c54c6144f7397a024f0042 = $(`<div id="html_cb02d1c945c54c6144f7397a024f0042" style="width: 100.0%; height: 100.0%;">Torres de Quart</div>`)[0];
+                popup_ae48d793a317b9ad7f067b7588bee9dd.setContent(html_cb02d1c945c54c6144f7397a024f0042);
+            
+        
+
+        marker_29c745e9186a55140353f89216585f7c.bindPopup(popup_ae48d793a317b9ad7f067b7588bee9dd)
+        ;
+
+        
+    
+    
+                marker_29c745e9186a55140353f89216585f7c.setIcon(icon_266f54f360e929f807923b2081e53fd2);
+            
+    
+            var marker_e3a3749338b3251241570b3739f2f0a2 = L.marker(
+                [39.470106272918486, -0.3772751529174822],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_f8951da84e41787a70f191a9fadf0e71 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b1e9cdea911fb0953dae8120ab3f84f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b92d84ab51c22271690947fe93b06076 = $(`<div id="html_b92d84ab51c22271690947fe93b06076" style="width: 100.0%; height: 100.0%;">Les Falles</div>`)[0];
+                popup_b1e9cdea911fb0953dae8120ab3f84f5.setContent(html_b92d84ab51c22271690947fe93b06076);
+            
+        
+
+        marker_e3a3749338b3251241570b3739f2f0a2.bindPopup(popup_b1e9cdea911fb0953dae8120ab3f84f5)
+        ;
+
+        
+    
+    
+                marker_e3a3749338b3251241570b3739f2f0a2.setIcon(icon_f8951da84e41787a70f191a9fadf0e71);
+            
+    
+            var marker_08d36a852f87dcd414a6ec85045e602e = L.marker(
+                [39.4669126, -0.3771908],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_d139f84f8069d46b4f057bc3fc93cc84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_641ffa0446ede4fe2cbbc9725b7527d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abd4b459c157a8985a51ec3c54a7ec8e = $(`<div id="html_abd4b459c157a8985a51ec3c54a7ec8e" style="width: 100.0%; height: 100.0%;">Estación del Norte</div>`)[0];
+                popup_641ffa0446ede4fe2cbbc9725b7527d4.setContent(html_abd4b459c157a8985a51ec3c54a7ec8e);
+            
+        
+
+        marker_08d36a852f87dcd414a6ec85045e602e.bindPopup(popup_641ffa0446ede4fe2cbbc9725b7527d4)
+        ;
+
+        
+    
+    
+                marker_08d36a852f87dcd414a6ec85045e602e.setIcon(icon_d139f84f8069d46b4f057bc3fc93cc84);
+            
+    
+            var marker_6825ba6c07e711efb41523956e38379c = L.marker(
+                [39.4689513, -0.3683554],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_5ed4a946c757b060837476e79ea8b763 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_65616645ba52f39b36262710f69fee2f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb4ca4fcd3506096f48a5a4eca910e46 = $(`<div id="html_eb4ca4fcd3506096f48a5a4eca910e46" style="width: 100.0%; height: 100.0%;">Mercado de Colón</div>`)[0];
+                popup_65616645ba52f39b36262710f69fee2f.setContent(html_eb4ca4fcd3506096f48a5a4eca910e46);
+            
+        
+
+        marker_6825ba6c07e711efb41523956e38379c.bindPopup(popup_65616645ba52f39b36262710f69fee2f)
+        ;
+
+        
+    
+    
+                marker_6825ba6c07e711efb41523956e38379c.setIcon(icon_5ed4a946c757b060837476e79ea8b763);
+            
+    
+            var marker_98256f04160be89b8c41fef599a879bf = L.marker(
+                [39.47931546211645, -0.3707091052490252],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_1f29c20fb164916f561256080c39fdeb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5794d5ef1848ed7ad13e9a8e18414532 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2db2798482097ceb4637e92798d25f5f = $(`<div id="html_2db2798482097ceb4637e92798d25f5f" style="width: 100.0%; height: 100.0%;">Museo de Bellas Artes de Valencia</div>`)[0];
+                popup_5794d5ef1848ed7ad13e9a8e18414532.setContent(html_2db2798482097ceb4637e92798d25f5f);
+            
+        
+
+        marker_98256f04160be89b8c41fef599a879bf.bindPopup(popup_5794d5ef1848ed7ad13e9a8e18414532)
+        ;
+
+        
+    
+    
+                marker_98256f04160be89b8c41fef599a879bf.setIcon(icon_1f29c20fb164916f561256080c39fdeb);
+            
+    
+            ant_path_ca62ce2887278ac154cb0652970dc395 = L.polyline.antPath(
+              [[39.470439, -0.381175], [39.470564, -0.381173], [39.470619, -0.381524], [39.470656, -0.381508], [39.470677, -0.381594], [39.470749, -0.381566], [39.470798, -0.381547], [39.470878, -0.381515], [39.470877, -0.381466], [39.470852, -0.381176], [39.470899, -0.380998], [39.470919, -0.380921], [39.471665, -0.381067], [39.471718, -0.380871], [39.471745, -0.380773], [39.471773, -0.380573], [39.471909, -0.380098], [39.471954, -0.379929], [39.471963, -0.379829], [39.471963, -0.379729], [39.472026, -0.379732], [39.472157, -0.379738], [39.472397, -0.379749], [39.472448, -0.379751], [39.47271, -0.379762], [39.472843, -0.379764], [39.472919, -0.379767], [39.473047, -0.379783], [39.473072, -0.379784], [39.473048, -0.379619], [39.47315, -0.379622], [39.473458, -0.379578], [39.473629, -0.379554], [39.473621, -0.379459], [39.473593, -0.379428], [39.473321, -0.379145], [39.473478, -0.378892], [39.473525, -0.378816], [39.473749, -0.378466], [39.473798, -0.37839], [39.473807, -0.378374], [39.473854, -0.378298], [39.473877, -0.378307], [39.473934, -0.378209], [39.474101, -0.378387], [39.474321, -0.378048], [39.474325, -0.378042], [39.474347, -0.378012], [39.474367, -0.378033], [39.474488, -0.378158], [39.474367, -0.378033], [39.474347, -0.378012], [39.474155, -0.377795], [39.47423, -0.37771], [39.474211, -0.377681], [39.473974, -0.377398], [39.473863, -0.377286], [39.473642, -0.377059], [39.473465, -0.376891], [39.47332, -0.376746], [39.473239, -0.376284], [39.473195, -0.376168], [39.473163, -0.376092], [39.473124, -0.376048], [39.473066, -0.375743], [39.473058, -0.375406], [39.473012, -0.375244], [39.472853, -0.374813], [39.472788, -0.374585], [39.472751, -0.374451], [39.472714, -0.374021], [39.472682, -0.373787], [39.472753, -0.373774], [39.472676, -0.373406], [39.472969, -0.373322], [39.473052, -0.373279], [39.472926, -0.372714], [39.472603, -0.372735], [39.472926, -0.372714], [39.473169, -0.372701], [39.473272, -0.37321], [39.473347, -0.373581], [39.473399, -0.373837], [39.473442, -0.373826], [39.473494, -0.373815], [39.473561, -0.374141], [39.473585, -0.374259], [39.473933, -0.374265], [39.473981, -0.374452], [39.474008, -0.374564], [39.474038, -0.374693], [39.474105, -0.374964], [39.47413, -0.375062], [39.474152, -0.37514], [39.474357, -0.375113], [39.474767, -0.375062], [39.475047, -0.375025], [39.475189, -0.374899], [39.475406, -0.374825], [39.475411, -0.374823], [39.475521, -0.374719], [39.475539, -0.374751], [39.475749, -0.374525], [39.47588, -0.374493], [39.475951, -0.374598], [39.47601, -0.374733], [39.476061, -0.374716], [39.476088, -0.374977], [39.47609, -0.375044], [39.476093, -0.375106], [39.475982, -0.375259], [39.476135, -0.375495], [39.476135, -0.375548], [39.476336, -0.37554], [39.476396, -0.375537], [39.476679, -0.37552], [39.476666, -0.375161], [39.476755, -0.375139], [39.476818, -0.375485], [39.476869, -0.375538], [39.47688, -0.37556], [39.477495, -0.375549], [39.477512, -0.37554], [39.477767, -0.375407], [39.477785, -0.375398], [39.477844, -0.375706], [39.477849, -0.375736], [39.477934, -0.376029], [39.478036, -0.375977], [39.478051, -0.375977], [39.478223, -0.375982], [39.47836, -0.376012], [39.478746, -0.376034], [39.478758, -0.376276], [39.478925, -0.376177], [39.479044, -0.376116], [39.479136, -0.376073], [39.47919, -0.376044], [39.479136, -0.376073], [39.479044, -0.376116], [39.478925, -0.376177], [39.478758, -0.376276], [39.478848, -0.376547], [39.478634, -0.376876], [39.478368, -0.377287], [39.478224, -0.37726], [39.478222, -0.3773], [39.478172, -0.37738], [39.478078, -0.377451], [39.478095, -0.377573], [39.478101, -0.377619], [39.478002, -0.377694], [39.477974, -0.377713], [39.477956, -0.377727], [39.477916, -0.37776], [39.477932, -0.377887], [39.477749, -0.377933], [39.477435, -0.377988], [39.477473, -0.378256], [39.477513, -0.378558], [39.476782, -0.378442], [39.476785, -0.378242], [39.476782, -0.378442], [39.477513, -0.378558], [39.477493, -0.378652], [39.477312, -0.378953], [39.476833, -0.379173], [39.476544, -0.379175], [39.47643, -0.379795], [39.476393, -0.380004], [39.476323, -0.379997], [39.476209, -0.380045], [39.476119, -0.380084], [39.47604, -0.380118], [39.476034, -0.380198], [39.476032, -0.380237], [39.476016, -0.380347], [39.475372, -0.380802], [39.475124, -0.380988], [39.475132, -0.381057], [39.47529, -0.382107], [39.475343, -0.382575], [39.475404, -0.383022], [39.475476, -0.383477], [39.475512, -0.383704], [39.475523, -0.383775], [39.475525, -0.383795], [39.475647, -0.383795], [39.475525, -0.383795], [39.475523, -0.383775], [39.475512, -0.383704], [39.475476, -0.383477], [39.475404, -0.383022], [39.475343, -0.382575], [39.475318, -0.382571], [39.475286, -0.382586], [39.475277, -0.382522], [39.475146, -0.382576], [39.475077, -0.382169], [39.47507, -0.382126], [39.474897, -0.381152], [39.474892, -0.381129], [39.474716, -0.381229], [39.474466, -0.381291], [39.474422, -0.381294], [39.474184, -0.381249], [39.474147, -0.38124], [39.474115, -0.381237], [39.473797, -0.381235], [39.473786, -0.381196], [39.473774, -0.381191], [39.473746, -0.381184], [39.473623, -0.381145], [39.473477, -0.381031], [39.473217, -0.38064], [39.47317, -0.38046], [39.473128, -0.380181], [39.473087, -0.379888], [39.473081, -0.379847], [39.473057, -0.379835], [39.472919, -0.379767], [39.472843, -0.379764], [39.47271, -0.379762], [39.472448, -0.379751], [39.472433, -0.379635], [39.472418, -0.379635], [39.472377, -0.379617], [39.472028, -0.379605], [39.47191, -0.379601], [39.471809, -0.379238], [39.47168, -0.379068], [39.471566, -0.378912], [39.471554, -0.378879], [39.471389, -0.378497], [39.470924, -0.377867], [39.470899, -0.377836], [39.47067, -0.377997], [39.470642, -0.377937], [39.470612, -0.377959], [39.470472, -0.377588], [39.470387, -0.37736], [39.470307, -0.377148], [39.470243, -0.376979], [39.46993, -0.376985], [39.469912, -0.376961], [39.469844, -0.376962], [39.469791, -0.376964], [39.469741, -0.376965], [39.469668, -0.376967], [39.469643, -0.376997], [39.469359, -0.377011], [39.469357, -0.37694], [39.469275, -0.376952], [39.46922, -0.376959], [39.469033, -0.376981], [39.468443, -0.377077], [39.468393, -0.377087], [39.46838, -0.377088], [39.468344, -0.377093], [39.468316, -0.377097], [39.468278, -0.3771], [39.467916, -0.377154], [39.46773, -0.377271], [39.467706, -0.377282], [39.467651, -0.377307], [39.467556, -0.377349], [39.467547, -0.377353], [39.467506, -0.377368], [39.467398, -0.377109], [39.46733, -0.376855], [39.467307, -0.376758], [39.46728, -0.376741], [39.467252, -0.376725], [39.467227, -0.376717], [39.467203, -0.376692], [39.467185, -0.376679], [39.467172, -0.37671], [39.467142, -0.376689], [39.466988, -0.37674], [39.46701, -0.376841], [39.466932, -0.376872], [39.466983, -0.377115], [39.466932, -0.376872], [39.46701, -0.376841], [39.466988, -0.37674], [39.467142, -0.376689], [39.467172, -0.37671], [39.467185, -0.376679], [39.467162, -0.376666], [39.467168, -0.376641], [39.467159, -0.376602], [39.467152, -0.376566], [39.467158, -0.37654], [39.46719, -0.37647], [39.467217, -0.376409], [39.46719, -0.376287], [39.467127, -0.376005], [39.466967, -0.375325], [39.466979, -0.374971], [39.466899, -0.374897], [39.466178, -0.374551], [39.46606, -0.374495], [39.466067, -0.374451], [39.46608, -0.374408], [39.466113, -0.374327], [39.466291, -0.373907], [39.466706, -0.372928], [39.46713, -0.371926], [39.467555, -0.370921], [39.467992, -0.36989], [39.468455, -0.368795], [39.468928, -0.369121], [39.469185, -0.368525], [39.469342, -0.36816], [39.469416, -0.367986], [39.470257, -0.368581], [39.471196, -0.369257], [39.471242, -0.369208], [39.471302, -0.369185], [39.471315, -0.369195], [39.471369, -0.369238], [39.471413, -0.369274], [39.471427, -0.369286], [39.47158, -0.36912], [39.471725, -0.36896], [39.471769, -0.368946], [39.471797, -0.368966], [39.471821, -0.369019], [39.471833, -0.369061], [39.471857, -0.369058], [39.471865, -0.369057], [39.471911, -0.369051], [39.471938, -0.369048], [39.471966, -0.369044], [39.472046, -0.369034], [39.47212, -0.369088], [39.472208, -0.369077], [39.472293, -0.369024], [39.472356, -0.368936], [39.472455, -0.368879], [39.472529, -0.3689], [39.472594, -0.368938], [39.472742, -0.369105], [39.472855, -0.369225], [39.473007, -0.369306], [39.473127, -0.369404], [39.473398, -0.369622], [39.473459, -0.369627], [39.473518, -0.369634], [39.473563, -0.369652], [39.473593, -0.369665], [39.473645, -0.369688], [39.473696, -0.369711], [39.473725, -0.369811], [39.473737, -0.369848], [39.473749, -0.369904], [39.473753, -0.369923], [39.473759, -0.369947], [39.473764, -0.369971], [39.473929, -0.369985], [39.474195, -0.369985], [39.47428, -0.370004], [39.474294, -0.370009], [39.474306, -0.370014], [39.47433, -0.370019], [39.474356, -0.370099], [39.474891, -0.369913], [39.475003, -0.369891], [39.475204, -0.369895], [39.475491, -0.369968], [39.475496, -0.369951], [39.475516, -0.369857], [39.475529, -0.369812], [39.475537, -0.369792], [39.475644, -0.369779], [39.475724, -0.369739], [39.475807, -0.369704], [39.47583, -0.369692], [39.475858, -0.369668], [39.475855, -0.369612], [39.475867, -0.36951], [39.477034, -0.3683], [39.477111, -0.36833], [39.477084, -0.36836], [39.477093, -0.368374], [39.477145, -0.368453], [39.477274, -0.368321], [39.477389, -0.368385], [39.477445, -0.368369], [39.477453, -0.368453], [39.477409, -0.368522], [39.47741, -0.368556], [39.477852, -0.369244], [39.478495, -0.370268], [39.478613, -0.370462], [39.478884, -0.371046]],
+              {
+  "stroke": true,
+  "color": "green",
+  "weight": 5,
+  "opacity": 0.5,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 400,
+  "pulseColor": "#FFFFFF",
+}
+        ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var marker_3b9094fe46b08f002c166951a7ec1067 = L.marker(
+                [39.47083924314765, -0.3809712369400042],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_f8822b6e943e15a4b38a0c266f741954 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_24074142f706379258a2bf76f11d1adf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0bf1e031287511b53f3abcabccaa1c88 = $(`<div id="html_0bf1e031287511b53f3abcabccaa1c88" style="width: 100.0%; height: 100.0%;">Museo del Colegio Arte Mayor de la Seda</div>`)[0];
+                popup_24074142f706379258a2bf76f11d1adf.setContent(html_0bf1e031287511b53f3abcabccaa1c88);
+            
+        
+
+        marker_3b9094fe46b08f002c166951a7ec1067.bindPopup(popup_24074142f706379258a2bf76f11d1adf)
+        ;
+
+        
+    
+    
+                marker_3b9094fe46b08f002c166951a7ec1067.setIcon(icon_f8822b6e943e15a4b38a0c266f741954);
+            
+    
+            var marker_0e6516d910eb1e7152c0d21a3b65b469 = L.marker(
+                [39.47166744880435, -0.3808478553253192],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_59ad1dc17dcb085d8ec13d65030b09fa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1f7e5b925c9ce64738d87b97f6013fbe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbdee6253466d9e19f421745c0c8f888 = $(`<div id="html_dbdee6253466d9e19f421745c0c8f888" style="width: 100.0%; height: 100.0%;">Palacio de Tamarit</div>`)[0];
+                popup_1f7e5b925c9ce64738d87b97f6013fbe.setContent(html_dbdee6253466d9e19f421745c0c8f888);
+            
+        
+
+        marker_0e6516d910eb1e7152c0d21a3b65b469.bindPopup(popup_1f7e5b925c9ce64738d87b97f6013fbe)
+        ;
+
+        
+    
+    
+                marker_0e6516d910eb1e7152c0d21a3b65b469.setIcon(icon_59ad1dc17dcb085d8ec13d65030b09fa);
+            
+    
+            var marker_c076dbac387e4e6bc25cbf9fa5c02837 = L.marker(
+                [39.47043755985407, -0.3810141522842425],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_a851701782ad57d441a582b8300709a4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4029a1e5fc7f0ca371df9525937aa5ef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb02acdd603f92b551e49d0ea6e9452a = $(`<div id="html_fb02acdd603f92b551e49d0ea6e9452a" style="width: 100.0%; height: 100.0%;">Centro de Artesanía de la Comunidad Valenciana</div>`)[0];
+                popup_4029a1e5fc7f0ca371df9525937aa5ef.setContent(html_fb02acdd603f92b551e49d0ea6e9452a);
+            
+        
+
+        marker_c076dbac387e4e6bc25cbf9fa5c02837.bindPopup(popup_4029a1e5fc7f0ca371df9525937aa5ef)
+        ;
+
+        
+    
+    
+                marker_c076dbac387e4e6bc25cbf9fa5c02837.setIcon(icon_a851701782ad57d441a582b8300709a4);
+            
+    
+            var marker_cdf72aaea3ab04944acd0a8136bbd313 = L.marker(
+                [39.470106272918486, -0.3772751529174822],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_5ecd81eb38554a90f86a0e5add7321d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea40a70b6f1c37adf49c5be1f6362123 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41017e5aaed27866d5a42fa70796292e = $(`<div id="html_41017e5aaed27866d5a42fa70796292e" style="width: 100.0%; height: 100.0%;">Les Falles</div>`)[0];
+                popup_ea40a70b6f1c37adf49c5be1f6362123.setContent(html_41017e5aaed27866d5a42fa70796292e);
+            
+        
+
+        marker_cdf72aaea3ab04944acd0a8136bbd313.bindPopup(popup_ea40a70b6f1c37adf49c5be1f6362123)
+        ;
+
+        
+    
+    
+                marker_cdf72aaea3ab04944acd0a8136bbd313.setIcon(icon_5ecd81eb38554a90f86a0e5add7321d8);
+            
+    
+            var marker_30c775703bf7b69399da537e69f6980f = L.marker(
+                [39.4669126, -0.3771908],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_d6133a9ced46c65c453e2d7e4ca6f24b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8dea515c6a32d6c85b0e1a7107634d16 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0040af558c34dda2de28985668e7f1f8 = $(`<div id="html_0040af558c34dda2de28985668e7f1f8" style="width: 100.0%; height: 100.0%;">Estación del Norte</div>`)[0];
+                popup_8dea515c6a32d6c85b0e1a7107634d16.setContent(html_0040af558c34dda2de28985668e7f1f8);
+            
+        
+
+        marker_30c775703bf7b69399da537e69f6980f.bindPopup(popup_8dea515c6a32d6c85b0e1a7107634d16)
+        ;
+
+        
+    
+    
+                marker_30c775703bf7b69399da537e69f6980f.setIcon(icon_d6133a9ced46c65c453e2d7e4ca6f24b);
+            
+    
+            var marker_fbe67f9bb939d5872236e8f2a211c847 = L.marker(
+                [39.47265093021674, -0.3746492702919024],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_b366ad08c394ec9ce3b41631e7905653 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e79d643515e9543fc7de2534bcb6e409 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_883124410a0fdc6b5d1d8ec2a9cc9456 = $(`<div id="html_883124410a0fdc6b5d1d8ec2a9cc9456" style="width: 100.0%; height: 100.0%;">Museo Nacional de Cerámica y Artes Suntuarias ubicado en el Palacio del Marqués de Dos Aguas</div>`)[0];
+                popup_e79d643515e9543fc7de2534bcb6e409.setContent(html_883124410a0fdc6b5d1d8ec2a9cc9456);
+            
+        
+
+        marker_fbe67f9bb939d5872236e8f2a211c847.bindPopup(popup_e79d643515e9543fc7de2534bcb6e409)
+        ;
+
+        
+    
+    
+                marker_fbe67f9bb939d5872236e8f2a211c847.setIcon(icon_b366ad08c394ec9ce3b41631e7905653);
+            
+    
+            var marker_cd126425023ac2508aea4cc6b674e573 = L.marker(
+                [39.472615732174525, -0.3730533559280413],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_cbda4614a352cccfa9b606c09c1d2348 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f2063dd7d68a3f7cd3afb3747b6fabc6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d76dd6c23127627cd0dd97880f7ac41f = $(`<div id="html_d76dd6c23127627cd0dd97880f7ac41f" style="width: 100.0%; height: 100.0%;">El Patriarca y Real Colegio del Corpus Christi</div>`)[0];
+                popup_f2063dd7d68a3f7cd3afb3747b6fabc6.setContent(html_d76dd6c23127627cd0dd97880f7ac41f);
+            
+        
+
+        marker_cd126425023ac2508aea4cc6b674e573.bindPopup(popup_f2063dd7d68a3f7cd3afb3747b6fabc6)
+        ;
+
+        
+    
+    
+                marker_cd126425023ac2508aea4cc6b674e573.setIcon(icon_cbda4614a352cccfa9b606c09c1d2348);
+            
+    
+            var marker_57e18bf0254c488e82101077b12cbe87 = L.marker(
+                [39.475456363957136, -0.3750757415252703],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_606a34f83f66fc565e4a5c9e18826705 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1fb3b084dee5ab307473c7060795a11e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2926d287fd608ea5223a25ceb3712f83 = $(`<div id="html_2926d287fd608ea5223a25ceb3712f83" style="width: 100.0%; height: 100.0%;">Museo Catedralicio Diocesano</div>`)[0];
+                popup_1fb3b084dee5ab307473c7060795a11e.setContent(html_2926d287fd608ea5223a25ceb3712f83);
+            
+        
+
+        marker_57e18bf0254c488e82101077b12cbe87.bindPopup(popup_1fb3b084dee5ab307473c7060795a11e)
+        ;
+
+        
+    
+    
+                marker_57e18bf0254c488e82101077b12cbe87.setIcon(icon_606a34f83f66fc565e4a5c9e18826705);
+            
+    
+            var marker_110524d7be27767d1d10a85ca10d4705 = L.marker(
+                [39.4763873, -0.3752809],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_981a7e7fe6ee88c4112d1bb21608efb8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_73e8bbffca463b6ac65b2f059332d09a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc9379a0e1b4327e8152f00d88e866c8 = $(`<div id="html_fc9379a0e1b4327e8152f00d88e866c8" style="width: 100.0%; height: 100.0%;">Catedral de Valencia</div>`)[0];
+                popup_73e8bbffca463b6ac65b2f059332d09a.setContent(html_fc9379a0e1b4327e8152f00d88e866c8);
+            
+        
+
+        marker_110524d7be27767d1d10a85ca10d4705.bindPopup(popup_73e8bbffca463b6ac65b2f059332d09a)
+        ;
+
+        
+    
+    
+                marker_110524d7be27767d1d10a85ca10d4705.setIcon(icon_981a7e7fe6ee88c4112d1bb21608efb8);
+            
+    
+            var marker_ec8fd8bfbbfc2087ea84f0b07615d3a9 = L.marker(
+                [39.47917882388495, -0.3760091502624529],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_6bd90a0e295329f7555ad9e1408179a0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eb1c43dfd317afeb10fb5b8d79de19bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_409b76744bc4bceac9f0580f3ce18510 = $(`<div id="html_409b76744bc4bceac9f0580f3ce18510" style="width: 100.0%; height: 100.0%;">Torres de Serranos</div>`)[0];
+                popup_eb1c43dfd317afeb10fb5b8d79de19bf.setContent(html_409b76744bc4bceac9f0580f3ce18510);
+            
+        
+
+        marker_ec8fd8bfbbfc2087ea84f0b07615d3a9.bindPopup(popup_eb1c43dfd317afeb10fb5b8d79de19bf)
+        ;
+
+        
+    
+    
+                marker_ec8fd8bfbbfc2087ea84f0b07615d3a9.setIcon(icon_6bd90a0e295329f7555ad9e1408179a0);
+            
+    
+            var marker_f7e260a074a6e994f6186d4e1d575770 = L.marker(
+                [39.47678554103459, -0.3781535763698596],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_72e9aef7f6b179e800f424df42136909 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ae0f8fb7d931e96221ca197cb1e7bb41 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fe563b8e8ddb7272b91d47427fc9af40 = $(`<div id="html_fe563b8e8ddb7272b91d47427fc9af40" style="width: 100.0%; height: 100.0%;">Museo L'Iber de  soldaditos de plomo</div>`)[0];
+                popup_ae0f8fb7d931e96221ca197cb1e7bb41.setContent(html_fe563b8e8ddb7272b91d47427fc9af40);
+            
+        
+
+        marker_f7e260a074a6e994f6186d4e1d575770.bindPopup(popup_ae0f8fb7d931e96221ca197cb1e7bb41)
+        ;
+
+        
+    
+    
+                marker_f7e260a074a6e994f6186d4e1d575770.setIcon(icon_72e9aef7f6b179e800f424df42136909);
+            
+    
+            var marker_68a0ac6140dd89a11b3d725849734ff4 = L.marker(
+                [39.47438803499972, -0.3783212144332903],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_1cad1ca49849002bddfef6fd067022b0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_86908c0ed0317a7cd0828617da276760 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5cd060ccfed9e09d9d3fe83a00d3826e = $(`<div id="html_5cd060ccfed9e09d9d3fe83a00d3826e" style="width: 100.0%; height: 100.0%;">La Lonja de la Seda</div>`)[0];
+                popup_86908c0ed0317a7cd0828617da276760.setContent(html_5cd060ccfed9e09d9d3fe83a00d3826e);
+            
+        
+
+        marker_68a0ac6140dd89a11b3d725849734ff4.bindPopup(popup_86908c0ed0317a7cd0828617da276760)
+        ;
+
+        
+    
+    
+                marker_68a0ac6140dd89a11b3d725849734ff4.setIcon(icon_1cad1ca49849002bddfef6fd067022b0);
+            
+    
+            var marker_683fa973fa740fafba49cc7c476f7055 = L.marker(
+                [39.4734917, -0.3789053],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_ff08f8d03ffb59fbd957cfa6b527d4bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9da63deeebe003cc008882c7158cdf1a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_667446c56d7c2facce78b91c7f60f75d = $(`<div id="html_667446c56d7c2facce78b91c7f60f75d" style="width: 100.0%; height: 100.0%;">Mercado Central</div>`)[0];
+                popup_9da63deeebe003cc008882c7158cdf1a.setContent(html_667446c56d7c2facce78b91c7f60f75d);
+            
+        
+
+        marker_683fa973fa740fafba49cc7c476f7055.bindPopup(popup_9da63deeebe003cc008882c7158cdf1a)
+        ;
+
+        
+    
+    
+                marker_683fa973fa740fafba49cc7c476f7055.setIcon(icon_ff08f8d03ffb59fbd957cfa6b527d4bb);
+            
+    
+            var marker_46611cdd133bc9fc14424f69eb961d59 = L.marker(
+                [39.47564683948985, -0.3838626582580584],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_8d3c56694218a84517c6099ea6f217a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_052ba2dc39afe97b9b301950cb18493f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6c962d58c4808c6f74a427a7a36e830 = $(`<div id="html_f6c962d58c4808c6f74a427a7a36e830" style="width: 100.0%; height: 100.0%;">Torres de Quart</div>`)[0];
+                popup_052ba2dc39afe97b9b301950cb18493f.setContent(html_f6c962d58c4808c6f74a427a7a36e830);
+            
+        
+
+        marker_46611cdd133bc9fc14424f69eb961d59.bindPopup(popup_052ba2dc39afe97b9b301950cb18493f)
+        ;
+
+        
+    
+    
+                marker_46611cdd133bc9fc14424f69eb961d59.setIcon(icon_8d3c56694218a84517c6099ea6f217a9);
+            
+    
+            var marker_82e86c506f436f690ab1b9746b7cc57a = L.marker(
+                [39.4770122, -0.3935704],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_73eb372985965b9b17a85243c1fc8e62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "tree",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_327706bc33bba45a2ba1be9e9b63a612 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c44d8df8879b30f1296cf80c744d73a7 = $(`<div id="html_c44d8df8879b30f1296cf80c744d73a7" style="width: 100.0%; height: 100.0%;">Jardín del Turia</div>`)[0];
+                popup_327706bc33bba45a2ba1be9e9b63a612.setContent(html_c44d8df8879b30f1296cf80c744d73a7);
+            
+        
+
+        marker_82e86c506f436f690ab1b9746b7cc57a.bindPopup(popup_327706bc33bba45a2ba1be9e9b63a612)
+        ;
+
+        
+    
+    
+                marker_82e86c506f436f690ab1b9746b7cc57a.setIcon(icon_73eb372985965b9b17a85243c1fc8e62);
+            
+    
+            ant_path_ce7f58c1cc03315ded12313b0ddccb2f = L.polyline.antPath(
+              [[39.470899, -0.380998], [39.470919, -0.380921], [39.471665, -0.381067], [39.471718, -0.380871], [39.471665, -0.381067], [39.47162, -0.381224], [39.471559, -0.381576], [39.470975, -0.381481], [39.470954, -0.381478], [39.470877, -0.381466], [39.470878, -0.381515], [39.470798, -0.381547], [39.470749, -0.381566], [39.470677, -0.381594], [39.470656, -0.381508], [39.470619, -0.381524], [39.470564, -0.381173], [39.470439, -0.381175], [39.470345, -0.381176], [39.470346, -0.381218], [39.470217, -0.381277], [39.470136, -0.380951], [39.470063, -0.380626], [39.469973, -0.380286], [39.46996, -0.38025], [39.469949, -0.380203], [39.469995, -0.380169], [39.469831, -0.379782], [39.46981, -0.379733], [39.469774, -0.379649], [39.469724, -0.379529], [39.469486, -0.378953], [39.469462, -0.378897], [39.469536, -0.378841], [39.469707, -0.378714], [39.469682, -0.378649], [39.469718, -0.378602], [39.469762, -0.378571], [39.469812, -0.378533], [39.46983, -0.378521], [39.470167, -0.37828], [39.470192, -0.378262], [39.470495, -0.378045], [39.470547, -0.378008], [39.470612, -0.377959], [39.470472, -0.377588], [39.470387, -0.37736], [39.470307, -0.377148], [39.470243, -0.376979], [39.46993, -0.376985], [39.469912, -0.376961], [39.469844, -0.376962], [39.469791, -0.376964], [39.469741, -0.376965], [39.469668, -0.376967], [39.469643, -0.376997], [39.469359, -0.377011], [39.469357, -0.37694], [39.469275, -0.376952], [39.46922, -0.376959], [39.469033, -0.376981], [39.468443, -0.377077], [39.468393, -0.377087], [39.46838, -0.377088], [39.468344, -0.377093], [39.468316, -0.377097], [39.468278, -0.3771], [39.467916, -0.377154], [39.46773, -0.377271], [39.467706, -0.377282], [39.467651, -0.377307], [39.467556, -0.377349], [39.467547, -0.377353], [39.467506, -0.377368], [39.467398, -0.377109], [39.46733, -0.376855], [39.467307, -0.376758], [39.46728, -0.376741], [39.467252, -0.376725], [39.467227, -0.376717], [39.467203, -0.376692], [39.467185, -0.376679], [39.467172, -0.37671], [39.467142, -0.376689], [39.466988, -0.37674], [39.46701, -0.376841], [39.466932, -0.376872], [39.466983, -0.377115], [39.466932, -0.376872], [39.46701, -0.376841], [39.466988, -0.37674], [39.467142, -0.376689], [39.467172, -0.37671], [39.467185, -0.376679], [39.467162, -0.376666], [39.467168, -0.376641], [39.467159, -0.376602], [39.467152, -0.376566], [39.467158, -0.37654], [39.46719, -0.37647], [39.467217, -0.376409], [39.46719, -0.376287], [39.467127, -0.376005], [39.467188, -0.37598], [39.467196, -0.375977], [39.467386, -0.3759], [39.467394, -0.375924], [39.467498, -0.375905], [39.467641, -0.375955], [39.468299, -0.375883], [39.468569, -0.375852], [39.469077, -0.375776], [39.469095, -0.375773], [39.469221, -0.375765], [39.469273, -0.375876], [39.469315, -0.375973], [39.469396, -0.375877], [39.469442, -0.375856], [39.469601, -0.375843], [39.469745, -0.375863], [39.470184, -0.376], [39.470225, -0.376023], [39.470345, -0.376099], [39.470368, -0.376073], [39.470415, -0.37604], [39.470418, -0.375962], [39.470436, -0.375606], [39.470447, -0.37557], [39.470454, -0.375545], [39.470454, -0.375436], [39.470834, -0.375166], [39.471031, -0.375161], [39.471241, -0.375185], [39.471279, -0.375213], [39.471308, -0.375193], [39.471334, -0.375274], [39.471413, -0.375149], [39.471789, -0.374605], [39.47181, -0.374567], [39.471827, -0.374412], [39.471851, -0.374324], [39.471919, -0.374337], [39.472337, -0.374411], [39.472579, -0.374459], [39.472751, -0.374451], [39.472788, -0.374585], [39.472751, -0.374451], [39.472714, -0.374021], [39.472682, -0.373787], [39.472753, -0.373774], [39.472676, -0.373406], [39.472969, -0.373322], [39.473052, -0.373279], [39.472926, -0.372714], [39.472603, -0.372735], [39.472926, -0.372714], [39.473169, -0.372701], [39.473272, -0.37321], [39.473347, -0.373581], [39.473399, -0.373837], [39.473442, -0.373826], [39.473494, -0.373815], [39.473561, -0.374141], [39.473585, -0.374259], [39.473933, -0.374265], [39.473981, -0.374452], [39.474008, -0.374564], [39.474038, -0.374693], [39.474105, -0.374964], [39.47413, -0.375062], [39.474152, -0.37514], [39.474357, -0.375113], [39.474767, -0.375062], [39.475047, -0.375025], [39.475189, -0.374899], [39.475406, -0.374825], [39.475411, -0.374823], [39.475521, -0.374719], [39.475539, -0.374751], [39.475749, -0.374525], [39.47588, -0.374493], [39.475951, -0.374598], [39.47601, -0.374733], [39.476061, -0.374716], [39.476088, -0.374977], [39.47609, -0.375044], [39.476093, -0.375106], [39.475982, -0.375259], [39.476135, -0.375495], [39.476135, -0.375548], [39.476336, -0.37554], [39.476396, -0.375537], [39.476679, -0.37552], [39.476666, -0.375161], [39.476755, -0.375139], [39.476818, -0.375485], [39.476869, -0.375538], [39.47688, -0.37556], [39.477495, -0.375549], [39.477512, -0.37554], [39.477767, -0.375407], [39.477785, -0.375398], [39.477844, -0.375706], [39.477849, -0.375736], [39.477934, -0.376029], [39.478036, -0.375977], [39.478051, -0.375977], [39.478223, -0.375982], [39.47836, -0.376012], [39.478746, -0.376034], [39.478758, -0.376276], [39.478925, -0.376177], [39.479044, -0.376116], [39.479136, -0.376073], [39.47919, -0.376044], [39.479136, -0.376073], [39.479044, -0.376116], [39.478925, -0.376177], [39.478758, -0.376276], [39.478848, -0.376547], [39.478634, -0.376876], [39.478368, -0.377287], [39.478224, -0.37726], [39.478222, -0.3773], [39.478172, -0.37738], [39.478078, -0.377451], [39.478095, -0.377573], [39.478101, -0.377619], [39.478002, -0.377694], [39.477974, -0.377713], [39.477956, -0.377727], [39.477916, -0.37776], [39.477932, -0.377887], [39.477749, -0.377933], [39.477435, -0.377988], [39.477473, -0.378256], [39.477513, -0.378558], [39.476782, -0.378442], [39.476785, -0.378242], [39.476782, -0.378442], [39.477513, -0.378558], [39.477493, -0.378652], [39.477312, -0.378953], [39.476833, -0.379173], [39.476544, -0.379175], [39.47623, -0.37917], [39.476075, -0.379185], [39.475906, -0.379214], [39.475826, -0.379308], [39.475658, -0.379287], [39.475634, -0.379229], [39.475631, -0.379121], [39.475281, -0.379032], [39.47524, -0.378876], [39.475134, -0.378771], [39.475047, -0.378701], [39.474829, -0.378495], [39.474744, -0.378417], [39.474631, -0.378304], [39.474488, -0.378158], [39.474367, -0.378033], [39.474347, -0.378012], [39.474325, -0.378042], [39.474321, -0.378048], [39.474101, -0.378387], [39.473934, -0.378209], [39.473877, -0.378307], [39.473854, -0.378298], [39.473807, -0.378374], [39.473798, -0.37839], [39.473749, -0.378466], [39.473525, -0.378816], [39.473478, -0.378892], [39.473321, -0.379145], [39.473593, -0.379428], [39.473621, -0.379459], [39.473629, -0.379554], [39.473849, -0.379537], [39.47401, -0.379555], [39.47401, -0.37957], [39.474186, -0.3796], [39.474246, -0.379613], [39.474444, -0.379657], [39.474675, -0.379727], [39.474902, -0.379817], [39.474971, -0.379813], [39.474978, -0.379879], [39.4751, -0.380912], [39.47512, -0.380952], [39.475124, -0.380988], [39.475132, -0.381057], [39.47529, -0.382107], [39.475343, -0.382575], [39.475404, -0.383022], [39.475476, -0.383477], [39.475512, -0.383704], [39.475523, -0.383775], [39.475525, -0.383795], [39.475647, -0.383795], [39.475772, -0.383794], [39.475763, -0.383806], [39.475745, -0.383942], [39.475745, -0.384046], [39.475773, -0.384147], [39.47571, -0.384156], [39.475705, -0.384244], [39.475697, -0.384332], [39.475624, -0.384778], [39.475546, -0.385277], [39.475448, -0.385882], [39.47537, -0.386366], [39.475398, -0.386375], [39.475426, -0.386382], [39.475364, -0.386794], [39.475326, -0.387055], [39.475337, -0.387157], [39.475344, -0.387226], [39.475204, -0.387983], [39.475202, -0.388039], [39.475234, -0.388142], [39.47526, -0.388235], [39.475291, -0.38827], [39.475935, -0.388732], [39.476754, -0.389321], [39.476826, -0.389356], [39.477357, -0.38962], [39.477325, -0.389714], [39.477316, -0.389739], [39.477292, -0.3898], [39.477278, -0.389839], [39.477232, -0.38995], [39.477186, -0.390061], [39.477164, -0.390116], [39.477138, -0.390179], [39.477219, -0.390236], [39.47726, -0.390437], [39.477292, -0.390428], [39.477344, -0.390422], [39.477411, -0.390412], [39.477454, -0.39041], [39.477288, -0.391007], [39.477327, -0.391032], [39.477341, -0.390981], [39.477417, -0.391026], [39.477459, -0.390888], [39.477476, -0.3909], [39.477536, -0.390946], [39.477754, -0.391116], [39.477833, -0.391178], [39.477889, -0.391424], [39.477899, -0.391458], [39.477913, -0.391503], [39.477991, -0.391725], [39.478072, -0.391901], [39.477976, -0.392134], [39.478147, -0.392265], [39.478039, -0.392503], [39.47742, -0.393878]],
+              {
+  "stroke": true,
+  "color": "purple",
+  "weight": 5,
+  "opacity": 0.5,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "purple",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 400,
+  "pulseColor": "#FFFFFF",
+}
+        ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var marker_fa0e42c53448c07e4dc278382ad4797d = L.marker(
+                [39.47166744880435, -0.3808478553253192],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_6c2b4880da96121c147eb106a99a7cea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e0bc4d10d6b0bddefcc9872f368eeb00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_32b1e621cf6f434abb510635a3bcd120 = $(`<div id="html_32b1e621cf6f434abb510635a3bcd120" style="width: 100.0%; height: 100.0%;">Palacio de Tamarit</div>`)[0];
+                popup_e0bc4d10d6b0bddefcc9872f368eeb00.setContent(html_32b1e621cf6f434abb510635a3bcd120);
+            
+        
+
+        marker_fa0e42c53448c07e4dc278382ad4797d.bindPopup(popup_e0bc4d10d6b0bddefcc9872f368eeb00)
+        ;
+
+        
+    
+    
+                marker_fa0e42c53448c07e4dc278382ad4797d.setIcon(icon_6c2b4880da96121c147eb106a99a7cea);
+            
+    
+            var marker_dca5daac6dc50a28facfa0b8c7c9451f = L.marker(
+                [39.47083924314765, -0.3809712369400042],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_e4222df374cde98f85177c912259b9d9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d95ee7fd5797618824390865aadfdd0f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14905df0d6de0a89dede3e03b3a9bd6b = $(`<div id="html_14905df0d6de0a89dede3e03b3a9bd6b" style="width: 100.0%; height: 100.0%;">Museo del Colegio Arte Mayor de la Seda</div>`)[0];
+                popup_d95ee7fd5797618824390865aadfdd0f.setContent(html_14905df0d6de0a89dede3e03b3a9bd6b);
+            
+        
+
+        marker_dca5daac6dc50a28facfa0b8c7c9451f.bindPopup(popup_d95ee7fd5797618824390865aadfdd0f)
+        ;
+
+        
+    
+    
+                marker_dca5daac6dc50a28facfa0b8c7c9451f.setIcon(icon_e4222df374cde98f85177c912259b9d9);
+            
+    
+            var marker_0206110954c2c639311db8d220c3df1e = L.marker(
+                [39.47043755985407, -0.3810141522842425],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_d7c13fa54e0e85ef9c2d1a9aac4e4576 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0e731097a37b7f86537d4f86a8d89c26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_454b90a3c007f619fdbd6e902b7c8457 = $(`<div id="html_454b90a3c007f619fdbd6e902b7c8457" style="width: 100.0%; height: 100.0%;">Centro de Artesanía de la Comunidad Valenciana</div>`)[0];
+                popup_0e731097a37b7f86537d4f86a8d89c26.setContent(html_454b90a3c007f619fdbd6e902b7c8457);
+            
+        
+
+        marker_0206110954c2c639311db8d220c3df1e.bindPopup(popup_0e731097a37b7f86537d4f86a8d89c26)
+        ;
+
+        
+    
+    
+                marker_0206110954c2c639311db8d220c3df1e.setIcon(icon_d7c13fa54e0e85ef9c2d1a9aac4e4576);
+            
+    
+            var marker_f2541646727832b775a7efd0a72771ea = L.marker(
+                [39.470106272918486, -0.3772751529174822],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_40e37a050709806a981ceb1b2588dd96 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3db81fbc247461d87338fd73ea5453c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_841b6c95384f2262b5810cc4ace9837a = $(`<div id="html_841b6c95384f2262b5810cc4ace9837a" style="width: 100.0%; height: 100.0%;">Les Falles</div>`)[0];
+                popup_3db81fbc247461d87338fd73ea5453c1.setContent(html_841b6c95384f2262b5810cc4ace9837a);
+            
+        
+
+        marker_f2541646727832b775a7efd0a72771ea.bindPopup(popup_3db81fbc247461d87338fd73ea5453c1)
+        ;
+
+        
+    
+    
+                marker_f2541646727832b775a7efd0a72771ea.setIcon(icon_40e37a050709806a981ceb1b2588dd96);
+            
+    
+            var marker_844e0a44ab1fd49f8fc2fdfa757d03a4 = L.marker(
+                [39.4669126, -0.3771908],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_67914c99bd7373c949f6851d3a6e23f9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_26dfbaa867222b80b7d4080e449e587d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97fc195e465a53ed1d47a0a19c011bab = $(`<div id="html_97fc195e465a53ed1d47a0a19c011bab" style="width: 100.0%; height: 100.0%;">Estación del Norte</div>`)[0];
+                popup_26dfbaa867222b80b7d4080e449e587d.setContent(html_97fc195e465a53ed1d47a0a19c011bab);
+            
+        
+
+        marker_844e0a44ab1fd49f8fc2fdfa757d03a4.bindPopup(popup_26dfbaa867222b80b7d4080e449e587d)
+        ;
+
+        
+    
+    
+                marker_844e0a44ab1fd49f8fc2fdfa757d03a4.setIcon(icon_67914c99bd7373c949f6851d3a6e23f9);
+            
+    
+            var marker_d84bb5da20ef7f626861a4e49b593bde = L.marker(
+                [39.47265093021674, -0.3746492702919024],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_95ec58dd0e24b6cd06f433c44e1b6b71 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c8cd03dbf64cffc0e1ea567febd50025 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a322b24bd64f4264d93c39a765df9495 = $(`<div id="html_a322b24bd64f4264d93c39a765df9495" style="width: 100.0%; height: 100.0%;">Museo Nacional de Cerámica y Artes Suntuarias ubicado en el Palacio del Marqués de Dos Aguas</div>`)[0];
+                popup_c8cd03dbf64cffc0e1ea567febd50025.setContent(html_a322b24bd64f4264d93c39a765df9495);
+            
+        
+
+        marker_d84bb5da20ef7f626861a4e49b593bde.bindPopup(popup_c8cd03dbf64cffc0e1ea567febd50025)
+        ;
+
+        
+    
+    
+                marker_d84bb5da20ef7f626861a4e49b593bde.setIcon(icon_95ec58dd0e24b6cd06f433c44e1b6b71);
+            
+    
+            var marker_22a4015c88221931a185fb4c6733bfd9 = L.marker(
+                [39.472615732174525, -0.3730533559280413],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_731ef21923108d012f56ad76f85e460f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1cedb723d2807aaba9213725aba54e54 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ff8a52ade78616e4020fbdb15f3e1b5 = $(`<div id="html_6ff8a52ade78616e4020fbdb15f3e1b5" style="width: 100.0%; height: 100.0%;">El Patriarca y Real Colegio del Corpus Christi</div>`)[0];
+                popup_1cedb723d2807aaba9213725aba54e54.setContent(html_6ff8a52ade78616e4020fbdb15f3e1b5);
+            
+        
+
+        marker_22a4015c88221931a185fb4c6733bfd9.bindPopup(popup_1cedb723d2807aaba9213725aba54e54)
+        ;
+
+        
+    
+    
+                marker_22a4015c88221931a185fb4c6733bfd9.setIcon(icon_731ef21923108d012f56ad76f85e460f);
+            
+    
+            var marker_f746302ce555ba8c2f8c88f6c6ac2ec6 = L.marker(
+                [39.475456363957136, -0.3750757415252703],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_33853d14eb5f17928f56c68e7b65561f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ae16f28845ca7c13a4f54fe64b9c8da0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dcb24c124842f18a0467f6817981f670 = $(`<div id="html_dcb24c124842f18a0467f6817981f670" style="width: 100.0%; height: 100.0%;">Museo Catedralicio Diocesano</div>`)[0];
+                popup_ae16f28845ca7c13a4f54fe64b9c8da0.setContent(html_dcb24c124842f18a0467f6817981f670);
+            
+        
+
+        marker_f746302ce555ba8c2f8c88f6c6ac2ec6.bindPopup(popup_ae16f28845ca7c13a4f54fe64b9c8da0)
+        ;
+
+        
+    
+    
+                marker_f746302ce555ba8c2f8c88f6c6ac2ec6.setIcon(icon_33853d14eb5f17928f56c68e7b65561f);
+            
+    
+            var marker_5410d547b6a2624e17831a13c8480298 = L.marker(
+                [39.4763873, -0.3752809],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_4fc37cac54b486f0c21d591becc5e784 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7995b0815bce5403944a260a5db69a8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0572eae10d3efe5430391d22bb3e1819 = $(`<div id="html_0572eae10d3efe5430391d22bb3e1819" style="width: 100.0%; height: 100.0%;">Catedral de Valencia</div>`)[0];
+                popup_7995b0815bce5403944a260a5db69a8d.setContent(html_0572eae10d3efe5430391d22bb3e1819);
+            
+        
+
+        marker_5410d547b6a2624e17831a13c8480298.bindPopup(popup_7995b0815bce5403944a260a5db69a8d)
+        ;
+
+        
+    
+    
+                marker_5410d547b6a2624e17831a13c8480298.setIcon(icon_4fc37cac54b486f0c21d591becc5e784);
+            
+    
+            var marker_9bcd374d99b0a1ea817235c95d471cf1 = L.marker(
+                [39.47917882388495, -0.3760091502624529],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_37bcc7c4da8d8c3e03a86fa67e8adbb3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_94a9c94e5e61e501ab611f831b837dfc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5cb4ac450a15accc4717aea150e89b5 = $(`<div id="html_e5cb4ac450a15accc4717aea150e89b5" style="width: 100.0%; height: 100.0%;">Torres de Serranos</div>`)[0];
+                popup_94a9c94e5e61e501ab611f831b837dfc.setContent(html_e5cb4ac450a15accc4717aea150e89b5);
+            
+        
+
+        marker_9bcd374d99b0a1ea817235c95d471cf1.bindPopup(popup_94a9c94e5e61e501ab611f831b837dfc)
+        ;
+
+        
+    
+    
+                marker_9bcd374d99b0a1ea817235c95d471cf1.setIcon(icon_37bcc7c4da8d8c3e03a86fa67e8adbb3);
+            
+    
+            var marker_519e7d1f016874982f8a1cd9df12ae1e = L.marker(
+                [39.47678554103459, -0.3781535763698596],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_9816b73f42e2612e896495e818383b87 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_09dffe40adc74f2e4eefb29ec7bf33b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_26e04f0bc01315269dee9887a0b7dc31 = $(`<div id="html_26e04f0bc01315269dee9887a0b7dc31" style="width: 100.0%; height: 100.0%;">Museo L'Iber de  soldaditos de plomo</div>`)[0];
+                popup_09dffe40adc74f2e4eefb29ec7bf33b3.setContent(html_26e04f0bc01315269dee9887a0b7dc31);
+            
+        
+
+        marker_519e7d1f016874982f8a1cd9df12ae1e.bindPopup(popup_09dffe40adc74f2e4eefb29ec7bf33b3)
+        ;
+
+        
+    
+    
+                marker_519e7d1f016874982f8a1cd9df12ae1e.setIcon(icon_9816b73f42e2612e896495e818383b87);
+            
+    
+            var marker_9d2bb9ea1fabb1b3fd18dc563ee86a1c = L.marker(
+                [39.47438803499972, -0.3783212144332903],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_13e1ee012ea0abeea7731865fb14aba7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_88f4c72b9fb5a57c7f6291d3949805c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f57d9e116fa8e1e92e868ba6e177b244 = $(`<div id="html_f57d9e116fa8e1e92e868ba6e177b244" style="width: 100.0%; height: 100.0%;">La Lonja de la Seda</div>`)[0];
+                popup_88f4c72b9fb5a57c7f6291d3949805c1.setContent(html_f57d9e116fa8e1e92e868ba6e177b244);
+            
+        
+
+        marker_9d2bb9ea1fabb1b3fd18dc563ee86a1c.bindPopup(popup_88f4c72b9fb5a57c7f6291d3949805c1)
+        ;
+
+        
+    
+    
+                marker_9d2bb9ea1fabb1b3fd18dc563ee86a1c.setIcon(icon_13e1ee012ea0abeea7731865fb14aba7);
+            
+    
+            var marker_e0f971116e754ba592fba6b0a2b4e651 = L.marker(
+                [39.4734917, -0.3789053],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_f83f5a44f3b14c06eb84ee88536e0ac2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_336ad782b1209b0758ff5531185466db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19bd8c3e5303c3abc4bd7e76f47118f6 = $(`<div id="html_19bd8c3e5303c3abc4bd7e76f47118f6" style="width: 100.0%; height: 100.0%;">Mercado Central</div>`)[0];
+                popup_336ad782b1209b0758ff5531185466db.setContent(html_19bd8c3e5303c3abc4bd7e76f47118f6);
+            
+        
+
+        marker_e0f971116e754ba592fba6b0a2b4e651.bindPopup(popup_336ad782b1209b0758ff5531185466db)
+        ;
+
+        
+    
+    
+                marker_e0f971116e754ba592fba6b0a2b4e651.setIcon(icon_f83f5a44f3b14c06eb84ee88536e0ac2);
+            
+    
+            var marker_6dd558b5f800e171dc319755304d0284 = L.marker(
+                [39.47564683948985, -0.3838626582580584],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_75386ac4f477a20d3ee3939f417891f4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e97d114bb1fc3250a302375e2ceab97f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_754302682ef4457c1186224d3d1f7253 = $(`<div id="html_754302682ef4457c1186224d3d1f7253" style="width: 100.0%; height: 100.0%;">Torres de Quart</div>`)[0];
+                popup_e97d114bb1fc3250a302375e2ceab97f.setContent(html_754302682ef4457c1186224d3d1f7253);
+            
+        
+
+        marker_6dd558b5f800e171dc319755304d0284.bindPopup(popup_e97d114bb1fc3250a302375e2ceab97f)
+        ;
+
+        
+    
+    
+                marker_6dd558b5f800e171dc319755304d0284.setIcon(icon_75386ac4f477a20d3ee3939f417891f4);
+            
+    
+            var marker_9aa6805ab2c9ee048078e9e4ed51c6b1 = L.marker(
+                [39.4770122, -0.3935704],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_586230abf15ae269d447e38b0087c691 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "tree",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8edf55b909e5a3387e0a5140632c2c76 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0096504b19ba221b8661e1f99e57d3fb = $(`<div id="html_0096504b19ba221b8661e1f99e57d3fb" style="width: 100.0%; height: 100.0%;">Jardín del Turia</div>`)[0];
+                popup_8edf55b909e5a3387e0a5140632c2c76.setContent(html_0096504b19ba221b8661e1f99e57d3fb);
+            
+        
+
+        marker_9aa6805ab2c9ee048078e9e4ed51c6b1.bindPopup(popup_8edf55b909e5a3387e0a5140632c2c76)
+        ;
+
+        
+    
+    
+                marker_9aa6805ab2c9ee048078e9e4ed51c6b1.setIcon(icon_586230abf15ae269d447e38b0087c691);
+            
+    
+            ant_path_35a6e827a51ad80bfe0e820e9266db5c = L.polyline.antPath(
+              [[39.471718, -0.380871], [39.471665, -0.381067], [39.470919, -0.380921], [39.470899, -0.380998], [39.470852, -0.381176], [39.470877, -0.381466], [39.470878, -0.381515], [39.470798, -0.381547], [39.470749, -0.381566], [39.470677, -0.381594], [39.470656, -0.381508], [39.470619, -0.381524], [39.470564, -0.381173], [39.470439, -0.381175], [39.470345, -0.381176], [39.470346, -0.381218], [39.470217, -0.381277], [39.470136, -0.380951], [39.470063, -0.380626], [39.469973, -0.380286], [39.46996, -0.38025], [39.469949, -0.380203], [39.469995, -0.380169], [39.469831, -0.379782], [39.46981, -0.379733], [39.469774, -0.379649], [39.469724, -0.379529], [39.469486, -0.378953], [39.469462, -0.378897], [39.469536, -0.378841], [39.469707, -0.378714], [39.469682, -0.378649], [39.469718, -0.378602], [39.469762, -0.378571], [39.469812, -0.378533], [39.46983, -0.378521], [39.470167, -0.37828], [39.470192, -0.378262], [39.470495, -0.378045], [39.470547, -0.378008], [39.470612, -0.377959], [39.470472, -0.377588], [39.470387, -0.37736], [39.470307, -0.377148], [39.470243, -0.376979], [39.46993, -0.376985], [39.469912, -0.376961], [39.469844, -0.376962], [39.469791, -0.376964], [39.469741, -0.376965], [39.469668, -0.376967], [39.469643, -0.376997], [39.469359, -0.377011], [39.469357, -0.37694], [39.469275, -0.376952], [39.46922, -0.376959], [39.469033, -0.376981], [39.468443, -0.377077], [39.468393, -0.377087], [39.46838, -0.377088], [39.468344, -0.377093], [39.468316, -0.377097], [39.468278, -0.3771], [39.467916, -0.377154], [39.46773, -0.377271], [39.467706, -0.377282], [39.467651, -0.377307], [39.467556, -0.377349], [39.467547, -0.377353], [39.467506, -0.377368], [39.467398, -0.377109], [39.46733, -0.376855], [39.467307, -0.376758], [39.46728, -0.376741], [39.467252, -0.376725], [39.467227, -0.376717], [39.467203, -0.376692], [39.467185, -0.376679], [39.467172, -0.37671], [39.467142, -0.376689], [39.466988, -0.37674], [39.46701, -0.376841], [39.466932, -0.376872], [39.466983, -0.377115], [39.466932, -0.376872], [39.46701, -0.376841], [39.466988, -0.37674], [39.467142, -0.376689], [39.467172, -0.37671], [39.467185, -0.376679], [39.467162, -0.376666], [39.467168, -0.376641], [39.467159, -0.376602], [39.467152, -0.376566], [39.467158, -0.37654], [39.46719, -0.37647], [39.467217, -0.376409], [39.46719, -0.376287], [39.467127, -0.376005], [39.467188, -0.37598], [39.467196, -0.375977], [39.467386, -0.3759], [39.467394, -0.375924], [39.467498, -0.375905], [39.467641, -0.375955], [39.468299, -0.375883], [39.468569, -0.375852], [39.469077, -0.375776], [39.469095, -0.375773], [39.469221, -0.375765], [39.469273, -0.375876], [39.469315, -0.375973], [39.469396, -0.375877], [39.469442, -0.375856], [39.469601, -0.375843], [39.469745, -0.375863], [39.470184, -0.376], [39.470225, -0.376023], [39.470345, -0.376099], [39.470368, -0.376073], [39.470415, -0.37604], [39.470418, -0.375962], [39.470436, -0.375606], [39.470447, -0.37557], [39.470454, -0.375545], [39.470454, -0.375436], [39.470834, -0.375166], [39.471031, -0.375161], [39.471241, -0.375185], [39.471279, -0.375213], [39.471308, -0.375193], [39.471334, -0.375274], [39.471413, -0.375149], [39.471789, -0.374605], [39.47181, -0.374567], [39.471827, -0.374412], [39.471851, -0.374324], [39.471919, -0.374337], [39.472337, -0.374411], [39.472579, -0.374459], [39.472751, -0.374451], [39.472788, -0.374585], [39.472751, -0.374451], [39.472714, -0.374021], [39.472682, -0.373787], [39.472753, -0.373774], [39.472676, -0.373406], [39.472969, -0.373322], [39.473052, -0.373279], [39.472926, -0.372714], [39.472603, -0.372735], [39.472926, -0.372714], [39.473169, -0.372701], [39.473272, -0.37321], [39.473347, -0.373581], [39.473399, -0.373837], [39.473442, -0.373826], [39.473494, -0.373815], [39.473561, -0.374141], [39.473585, -0.374259], [39.473933, -0.374265], [39.473981, -0.374452], [39.474008, -0.374564], [39.474038, -0.374693], [39.474105, -0.374964], [39.47413, -0.375062], [39.474152, -0.37514], [39.474357, -0.375113], [39.474767, -0.375062], [39.475047, -0.375025], [39.475189, -0.374899], [39.475406, -0.374825], [39.475411, -0.374823], [39.475521, -0.374719], [39.475539, -0.374751], [39.475749, -0.374525], [39.47588, -0.374493], [39.475951, -0.374598], [39.47601, -0.374733], [39.476061, -0.374716], [39.476088, -0.374977], [39.47609, -0.375044], [39.476093, -0.375106], [39.475982, -0.375259], [39.476135, -0.375495], [39.476135, -0.375548], [39.476336, -0.37554], [39.476396, -0.375537], [39.476679, -0.37552], [39.476666, -0.375161], [39.476755, -0.375139], [39.476818, -0.375485], [39.476869, -0.375538], [39.47688, -0.37556], [39.477495, -0.375549], [39.477512, -0.37554], [39.477767, -0.375407], [39.477785, -0.375398], [39.477844, -0.375706], [39.477849, -0.375736], [39.477934, -0.376029], [39.478036, -0.375977], [39.478051, -0.375977], [39.478223, -0.375982], [39.47836, -0.376012], [39.478746, -0.376034], [39.478758, -0.376276], [39.478925, -0.376177], [39.479044, -0.376116], [39.479136, -0.376073], [39.47919, -0.376044], [39.479136, -0.376073], [39.479044, -0.376116], [39.478925, -0.376177], [39.478758, -0.376276], [39.478848, -0.376547], [39.478634, -0.376876], [39.478368, -0.377287], [39.478224, -0.37726], [39.478222, -0.3773], [39.478172, -0.37738], [39.478078, -0.377451], [39.478095, -0.377573], [39.478101, -0.377619], [39.478002, -0.377694], [39.477974, -0.377713], [39.477956, -0.377727], [39.477916, -0.37776], [39.477932, -0.377887], [39.477749, -0.377933], [39.477435, -0.377988], [39.477473, -0.378256], [39.477513, -0.378558], [39.476782, -0.378442], [39.476785, -0.378242], [39.476782, -0.378442], [39.477513, -0.378558], [39.477493, -0.378652], [39.477312, -0.378953], [39.476833, -0.379173], [39.476544, -0.379175], [39.47623, -0.37917], [39.476075, -0.379185], [39.475906, -0.379214], [39.475826, -0.379308], [39.475658, -0.379287], [39.475634, -0.379229], [39.475631, -0.379121], [39.475281, -0.379032], [39.47524, -0.378876], [39.475134, -0.378771], [39.475047, -0.378701], [39.474829, -0.378495], [39.474744, -0.378417], [39.474631, -0.378304], [39.474488, -0.378158], [39.474367, -0.378033], [39.474347, -0.378012], [39.474325, -0.378042], [39.474321, -0.378048], [39.474101, -0.378387], [39.473934, -0.378209], [39.473877, -0.378307], [39.473854, -0.378298], [39.473807, -0.378374], [39.473798, -0.37839], [39.473749, -0.378466], [39.473525, -0.378816], [39.473478, -0.378892], [39.473321, -0.379145], [39.473593, -0.379428], [39.473621, -0.379459], [39.473629, -0.379554], [39.473849, -0.379537], [39.47401, -0.379555], [39.47401, -0.37957], [39.474186, -0.3796], [39.474246, -0.379613], [39.474444, -0.379657], [39.474675, -0.379727], [39.474902, -0.379817], [39.474971, -0.379813], [39.474978, -0.379879], [39.4751, -0.380912], [39.47512, -0.380952], [39.475124, -0.380988], [39.475132, -0.381057], [39.47529, -0.382107], [39.475343, -0.382575], [39.475404, -0.383022], [39.475476, -0.383477], [39.475512, -0.383704], [39.475523, -0.383775], [39.475525, -0.383795], [39.475647, -0.383795], [39.475772, -0.383794], [39.475763, -0.383806], [39.475745, -0.383942], [39.475745, -0.384046], [39.475773, -0.384147], [39.47571, -0.384156], [39.475705, -0.384244], [39.475697, -0.384332], [39.475624, -0.384778], [39.475546, -0.385277], [39.475448, -0.385882], [39.47537, -0.386366], [39.475398, -0.386375], [39.475426, -0.386382], [39.475364, -0.386794], [39.475326, -0.387055], [39.475337, -0.387157], [39.475344, -0.387226], [39.475204, -0.387983], [39.475202, -0.388039], [39.475234, -0.388142], [39.47526, -0.388235], [39.475291, -0.38827], [39.475935, -0.388732], [39.476754, -0.389321], [39.476826, -0.389356], [39.477357, -0.38962], [39.477325, -0.389714], [39.477316, -0.389739], [39.477292, -0.3898], [39.477278, -0.389839], [39.477232, -0.38995], [39.477186, -0.390061], [39.477164, -0.390116], [39.477138, -0.390179], [39.477219, -0.390236], [39.47726, -0.390437], [39.477292, -0.390428], [39.477344, -0.390422], [39.477411, -0.390412], [39.477454, -0.39041], [39.477288, -0.391007], [39.477327, -0.391032], [39.477341, -0.390981], [39.477417, -0.391026], [39.477459, -0.390888], [39.477476, -0.3909], [39.477536, -0.390946], [39.477754, -0.391116], [39.477833, -0.391178], [39.477889, -0.391424], [39.477899, -0.391458], [39.477913, -0.391503], [39.477991, -0.391725], [39.478072, -0.391901], [39.477976, -0.392134], [39.478147, -0.392265], [39.478039, -0.392503], [39.47742, -0.393878]],
+              {
+  "stroke": true,
+  "color": "orange",
+  "weight": 5,
+  "opacity": 0.5,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "orange",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 400,
+  "pulseColor": "#FFFFFF",
+}
+        ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var marker_24549931ece9fc3d428398e5523c17fa = L.marker(
+                [39.4952565, -0.3645338],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_005dc4ca70e60d86e9698b3e709ed737 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fae174b49f7f0ebc478b52ff56481f22 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_99eb1fde6d46fe5c1a22d39b198fabdf = $(`<div id="html_99eb1fde6d46fe5c1a22d39b198fabdf" style="width: 100.0%; height: 100.0%;">Estadio Ciutat de València</div>`)[0];
+                popup_fae174b49f7f0ebc478b52ff56481f22.setContent(html_99eb1fde6d46fe5c1a22d39b198fabdf);
+            
+        
+
+        marker_24549931ece9fc3d428398e5523c17fa.bindPopup(popup_fae174b49f7f0ebc478b52ff56481f22)
+        ;
+
+        
+    
+    
+                marker_24549931ece9fc3d428398e5523c17fa.setIcon(icon_005dc4ca70e60d86e9698b3e709ed737);
+            
+    
+            var marker_07808bba8312e74b289870e5254fa526 = L.marker(
+                [39.4762902, -0.3584783],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_6e3bc9f70f7d2c60b7955f147a68786d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_df436be1b6a0821fc19ce012919b8a8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6cb2d84b32a69005ceadd7f18e7f8a5 = $(`<div id="html_b6cb2d84b32a69005ceadd7f18e7f8a5" style="width: 100.0%; height: 100.0%;">Estadio de Mestalla</div>`)[0];
+                popup_df436be1b6a0821fc19ce012919b8a8e.setContent(html_b6cb2d84b32a69005ceadd7f18e7f8a5);
+            
+        
+
+        marker_07808bba8312e74b289870e5254fa526.bindPopup(popup_df436be1b6a0821fc19ce012919b8a8e)
+        ;
+
+        
+    
+    
+                marker_07808bba8312e74b289870e5254fa526.setIcon(icon_6e3bc9f70f7d2c60b7955f147a68786d);
+            
+    
+            var marker_6d3b8096a5ec1dc9c87956ae8af42bac = L.marker(
+                [39.4527466, -0.3654164],
+                {
+}
+            ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+    
+            var icon_a9fccafd52bed72b4e16d22e61df344d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_60b0626fc6d98456c3454358e6224af3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_98e2c0f7d4c31814e3ab60a6fde114ad = $(`<div id="html_98e2c0f7d4c31814e3ab60a6fde114ad" style="width: 100.0%; height: 100.0%;">Pabellón Fuente de San Luis</div>`)[0];
+                popup_60b0626fc6d98456c3454358e6224af3.setContent(html_98e2c0f7d4c31814e3ab60a6fde114ad);
+            
+        
+
+        marker_6d3b8096a5ec1dc9c87956ae8af42bac.bindPopup(popup_60b0626fc6d98456c3454358e6224af3)
+        ;
+
+        
+    
+    
+                marker_6d3b8096a5ec1dc9c87956ae8af42bac.setIcon(icon_a9fccafd52bed72b4e16d22e61df344d);
+            
+    
+            ant_path_71b4baf763ade651b845f623571c0c78 = L.polyline.antPath(
+              [[39.49531, -0.364603], [39.495217, -0.364722], [39.494836, -0.365187], [39.494679, -0.365381], [39.494315, -0.364893], [39.494238, -0.364985], [39.494172, -0.365066], [39.4938, -0.36457], [39.493373, -0.363994], [39.493042, -0.363552], [39.49295, -0.363431], [39.492892, -0.363355], [39.492877, -0.363336], [39.491965, -0.362144], [39.491883, -0.362288], [39.491853, -0.362259], [39.491822, -0.362228], [39.491785, -0.362192], [39.491748, -0.362158], [39.491647, -0.362062], [39.491622, -0.362038], [39.491597, -0.362014], [39.491483, -0.361905], [39.49146, -0.361883], [39.491413, -0.361838], [39.491391, -0.361818], [39.491368, -0.361796], [39.490853, -0.362694], [39.490825, -0.362742], [39.490526, -0.361739], [39.489604, -0.362196], [39.489537, -0.362225], [39.489308, -0.361482], [39.489264, -0.361385], [39.488984, -0.360444], [39.48895, -0.360275], [39.488511, -0.360491], [39.488461, -0.360096], [39.487988, -0.360234], [39.487608, -0.360231], [39.487288, -0.360227], [39.486704, -0.360226], [39.486328, -0.360218], [39.485973, -0.360279], [39.485486, -0.360377], [39.485441, -0.360406], [39.484931, -0.360571], [39.48459, -0.360722], [39.484412, -0.360821], [39.484307, -0.360879], [39.484109, -0.360925], [39.483913, -0.360918], [39.48379, -0.360899], [39.482931, -0.36075], [39.482785, -0.360929], [39.482673, -0.361019], [39.482591, -0.361054], [39.482515, -0.361046], [39.482238, -0.360684], [39.482158, -0.360675], [39.482109, -0.360701], [39.482084, -0.360713], [39.48205, -0.360668], [39.482044, -0.360659], [39.482017, -0.360622], [39.481863, -0.360416], [39.48178, -0.360305], [39.481713, -0.360215], [39.48165, -0.360131], [39.48153, -0.359969], [39.481514, -0.359948], [39.481429, -0.359834], [39.481395, -0.359789], [39.481349, -0.359796], [39.481337, -0.35978], [39.481285, -0.359709], [39.481247, -0.359657], [39.481228, -0.359632], [39.481201, -0.359595], [39.48123, -0.359558], [39.481179, -0.359491], [39.480913, -0.359134], [39.480587, -0.358697], [39.480441, -0.358503], [39.479787, -0.357626], [39.479538, -0.357294], [39.479442, -0.357165], [39.479412, -0.357124], [39.479314, -0.357172], [39.478485, -0.357579], [39.478471, -0.357532], [39.478379, -0.35756], [39.478304, -0.357582], [39.478293, -0.357543], [39.477408, -0.357976], [39.477401, -0.357951], [39.477376, -0.357964], [39.477282, -0.358071], [39.477206, -0.358136], [39.476837, -0.358329], [39.476805, -0.358216], [39.476712, -0.358268], [39.47661, -0.358306], [39.476585, -0.358319], [39.47629, -0.358478], [39.476283, -0.358482], [39.476237, -0.358341], [39.476036, -0.358439], [39.475825, -0.358543], [39.47571, -0.358599], [39.475276, -0.357137], [39.475204, -0.357172], [39.47507, -0.356717], [39.474985, -0.356744], [39.473548, -0.357435], [39.473518, -0.357449], [39.47342, -0.357503], [39.472977, -0.357702], [39.472786, -0.357787], [39.472616, -0.357864], [39.472519, -0.357908], [39.472262, -0.358035], [39.471461, -0.358433], [39.471371, -0.358479], [39.470657, -0.35885], [39.470555, -0.358903], [39.470505, -0.358955], [39.470466, -0.358997], [39.470253, -0.359238], [39.470237, -0.359219], [39.47017, -0.35914], [39.47011, -0.359066], [39.470091, -0.359088], [39.470023, -0.359161], [39.469924, -0.359276], [39.469822, -0.359388], [39.46972, -0.359504], [39.469684, -0.359547], [39.469538, -0.359693], [39.469167, -0.360191], [39.46915, -0.360214], [39.469063, -0.360127], [39.468781, -0.360004], [39.468741, -0.359953], [39.468664, -0.359857], [39.468655, -0.359845], [39.468506, -0.360078], [39.468413, -0.360133], [39.468267, -0.360144], [39.468229, -0.36016], [39.468144, -0.360201], [39.468041, -0.36025], [39.468001, -0.360269], [39.467451, -0.360001], [39.467402, -0.359974], [39.467352, -0.359948], [39.467291, -0.359915], [39.467269, -0.359904], [39.467249, -0.359972], [39.467239, -0.360005], [39.467223, -0.360061], [39.467192, -0.360168], [39.467132, -0.360371], [39.467102, -0.360474], [39.467084, -0.360493], [39.466965, -0.360706], [39.466698, -0.360921], [39.466428, -0.361009], [39.466236, -0.360913], [39.465866, -0.360726], [39.465846, -0.360788], [39.465823, -0.360777], [39.465652, -0.360692], [39.465626, -0.360679], [39.465605, -0.360747], [39.465583, -0.360815], [39.465402, -0.360696], [39.465138, -0.360531], [39.465053, -0.360802], [39.464776, -0.360651], [39.46467, -0.360971], [39.464624, -0.361101], [39.464191, -0.360859], [39.463699, -0.360644], [39.463671, -0.36063], [39.463479, -0.360545], [39.463451, -0.360506], [39.463067, -0.360363], [39.462814, -0.360273], [39.461818, -0.359957], [39.461646, -0.359897], [39.461559, -0.359844], [39.460664, -0.359168], [39.460402, -0.358966], [39.45983, -0.358513], [39.459807, -0.358563], [39.459773, -0.358569], [39.459591, -0.358416], [39.459535, -0.358442], [39.459518, -0.358422], [39.459486, -0.358385], [39.459242, -0.358157], [39.459196, -0.358092], [39.459166, -0.358112], [39.459121, -0.358166], [39.459066, -0.358242], [39.459036, -0.358302], [39.459016, -0.358352], [39.458987, -0.358415], [39.458959, -0.358475], [39.458792, -0.35853], [39.458773, -0.358515], [39.458727, -0.358492], [39.458601, -0.358455], [39.458533, -0.358438], [39.458505, -0.358391], [39.458364, -0.358263], [39.458225, -0.358381], [39.458069, -0.358513], [39.457933, -0.358628], [39.457728, -0.358801], [39.457634, -0.358885], [39.45762, -0.358896], [39.457499, -0.358997], [39.457223, -0.359229], [39.45709, -0.35934], [39.457064, -0.359365], [39.45708, -0.359383], [39.457005, -0.359441], [39.456929, -0.3595], [39.456901, -0.359522], [39.456802, -0.359599], [39.456747, -0.359642], [39.456616, -0.359745], [39.456583, -0.359771], [39.456473, -0.35986], [39.456376, -0.359938], [39.456254, -0.360036], [39.455869, -0.360359], [39.455763, -0.360447], [39.455252, -0.360877], [39.454649, -0.361401], [39.454601, -0.361467], [39.454595, -0.361518], [39.454611, -0.361596], [39.454591, -0.361657], [39.454574, -0.3617], [39.454507, -0.361879], [39.454482, -0.361946], [39.454474, -0.361968], [39.454357, -0.361955], [39.454282, -0.361976], [39.452815, -0.365399], [39.452808, -0.365413], [39.45279, -0.365458], [39.452771, -0.365438], [39.452747, -0.365416]],
+              {
+  "stroke": true,
+  "color": "darkred",
+  "weight": 5,
+  "opacity": 0.5,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "darkred",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 400,
+  "pulseColor": "#FFFFFF",
+}
+        ).addTo(map_5787f4237226765c5e0c183736d15385);
+        
+</script>
+</html>

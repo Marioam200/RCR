@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6b6126cb2ed41fa4b9f302890b849a38 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6b6126cb2ed41fa4b9f302890b849a38" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6b6126cb2ed41fa4b9f302890b849a38 = L.map(
+                "map_6b6126cb2ed41fa4b9f302890b849a38",
+                {
+                    center: [39.47181134001824, -0.37647092585820774],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_1ddfb3c3454bcd4af59d340b5c205468 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_1ddfb3c3454bcd4af59d340b5c205468.addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            map_6b6126cb2ed41fa4b9f302890b849a38.fitBounds(
+                [[39.45525471605306, -0.3935704], [39.47931546211645, -0.35071055483398617]],
+                {}
+            );
+        
+    
+            var marker_acb27a31ce9a5109f0ea4e99244a9af9 = L.marker(
+                [39.47438803499972, -0.37832121443329036],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_c18af280a107b8b0f85627449e1c574c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "black",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b348dd0aed7a022853fd5bb59c10660f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d8dfb4a673405a23c009304335ba549f = $(`<div id="html_d8dfb4a673405a23c009304335ba549f" style="width: 100.0%; height: 100.0%;">La Lonja de la Seda </div>`)[0];
+                popup_b348dd0aed7a022853fd5bb59c10660f.setContent(html_d8dfb4a673405a23c009304335ba549f);
+            
+        
+
+        marker_acb27a31ce9a5109f0ea4e99244a9af9.bindPopup(popup_b348dd0aed7a022853fd5bb59c10660f)
+        ;
+
+        
+    
+    
+                marker_acb27a31ce9a5109f0ea4e99244a9af9.setIcon(icon_c18af280a107b8b0f85627449e1c574c);
+            
+    
+            var marker_5f39af1b98ed2672d594ce4289aabe41 = L.marker(
+                [39.47083924314765, -0.38097123694000423],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_ef51274f5b607e1a5ce92fd772a965d5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "black",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a1e8dff8d877ccd9c52cdacc687e6ea9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34cad4bc8c5ad51e1c81689a67ca739f = $(`<div id="html_34cad4bc8c5ad51e1c81689a67ca739f" style="width: 100.0%; height: 100.0%;">Museo del Colegio Arte Mayor de la Seda</div>`)[0];
+                popup_a1e8dff8d877ccd9c52cdacc687e6ea9.setContent(html_34cad4bc8c5ad51e1c81689a67ca739f);
+            
+        
+
+        marker_5f39af1b98ed2672d594ce4289aabe41.bindPopup(popup_a1e8dff8d877ccd9c52cdacc687e6ea9)
+        ;
+
+        
+    
+    
+                marker_5f39af1b98ed2672d594ce4289aabe41.setIcon(icon_ef51274f5b607e1a5ce92fd772a965d5);
+            
+    
+            var marker_e1f87eb783919b32c31618f0b06b4c91 = L.marker(
+                [39.47166744880435, -0.3808478553253192],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_ddca014fee032dd284cd514faa19e5e1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2d02a4fde64d86a37a6e65e97d244c15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8ba34c8a7f249ad1cf39c660d2fe5be = $(`<div id="html_b8ba34c8a7f249ad1cf39c660d2fe5be" style="width: 100.0%; height: 100.0%;">Palacio de Tamarit  </div>`)[0];
+                popup_2d02a4fde64d86a37a6e65e97d244c15.setContent(html_b8ba34c8a7f249ad1cf39c660d2fe5be);
+            
+        
+
+        marker_e1f87eb783919b32c31618f0b06b4c91.bindPopup(popup_2d02a4fde64d86a37a6e65e97d244c15)
+        ;
+
+        
+    
+    
+                marker_e1f87eb783919b32c31618f0b06b4c91.setIcon(icon_ddca014fee032dd284cd514faa19e5e1);
+            
+    
+            var marker_20007bdcc8f176680b5bf5c126f93309 = L.marker(
+                [39.47043755985407, -0.3810141522842425],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_ea54c2bfbb9a084ae0db876b3a7f4f8f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_abfb74a3365d85ee0e79d1fa0c848ea3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d945bd82f13d10b495dfd526f67223e1 = $(`<div id="html_d945bd82f13d10b495dfd526f67223e1" style="width: 100.0%; height: 100.0%;">Centro de Artesanía de la Comunidad Valenciana  </div>`)[0];
+                popup_abfb74a3365d85ee0e79d1fa0c848ea3.setContent(html_d945bd82f13d10b495dfd526f67223e1);
+            
+        
+
+        marker_20007bdcc8f176680b5bf5c126f93309.bindPopup(popup_abfb74a3365d85ee0e79d1fa0c848ea3)
+        ;
+
+        
+    
+    
+                marker_20007bdcc8f176680b5bf5c126f93309.setIcon(icon_ea54c2bfbb9a084ae0db876b3a7f4f8f);
+            
+    
+            var marker_619c3d8b88c3430dc676de12319162e1 = L.marker(
+                [39.47265093021674, -0.3746492702919024],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_eb9dffb5e6bf70147e04c4bcff4c073e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "black",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98adb7400c05f5a0c460cf1167bf0906 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0367410675c414ac42a794f5f6b8fd31 = $(`<div id="html_0367410675c414ac42a794f5f6b8fd31" style="width: 100.0%; height: 100.0%;"> Museo Nacional de Cerámica y Artes Suntuarias ubicado en el Palacio del Marqués de Dos Aguas </div>`)[0];
+                popup_98adb7400c05f5a0c460cf1167bf0906.setContent(html_0367410675c414ac42a794f5f6b8fd31);
+            
+        
+
+        marker_619c3d8b88c3430dc676de12319162e1.bindPopup(popup_98adb7400c05f5a0c460cf1167bf0906)
+        ;
+
+        
+    
+    
+                marker_619c3d8b88c3430dc676de12319162e1.setIcon(icon_eb9dffb5e6bf70147e04c4bcff4c073e);
+            
+    
+            var marker_2ec94cb538cbb9cce830694efb8b631b = L.marker(
+                [39.47678554103459, -0.3781535763698596],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_c054fa7734c824d96fdf45d02c0eefa0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d63a5b1b1c2c0ee72826da7a753e591c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94d084c88897f6eed6df66cb8f93aa45 = $(`<div id="html_94d084c88897f6eed6df66cb8f93aa45" style="width: 100.0%; height: 100.0%;">Museo L'Iber de  soldaditos de plomo</div>`)[0];
+                popup_d63a5b1b1c2c0ee72826da7a753e591c.setContent(html_94d084c88897f6eed6df66cb8f93aa45);
+            
+        
+
+        marker_2ec94cb538cbb9cce830694efb8b631b.bindPopup(popup_d63a5b1b1c2c0ee72826da7a753e591c)
+        ;
+
+        
+    
+    
+                marker_2ec94cb538cbb9cce830694efb8b631b.setIcon(icon_c054fa7734c824d96fdf45d02c0eefa0);
+            
+    
+            var marker_9dcc2bc33334f8693ea8377a42da3c95 = L.marker(
+                [39.47931546211645, -0.37070910524902523],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_13459dcff4c3801b855debda54f33590 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_301b02a691e9a8ff462d36097c007964 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_077f352e4f9e1982bbcf063dcf02fe49 = $(`<div id="html_077f352e4f9e1982bbcf063dcf02fe49" style="width: 100.0%; height: 100.0%;">Museo de Bellas Artes de Valencia</div>`)[0];
+                popup_301b02a691e9a8ff462d36097c007964.setContent(html_077f352e4f9e1982bbcf063dcf02fe49);
+            
+        
+
+        marker_9dcc2bc33334f8693ea8377a42da3c95.bindPopup(popup_301b02a691e9a8ff462d36097c007964)
+        ;
+
+        
+    
+    
+                marker_9dcc2bc33334f8693ea8377a42da3c95.setIcon(icon_13459dcff4c3801b855debda54f33590);
+            
+    
+            var marker_f893e564ede2576d487868375dd1db5d = L.marker(
+                [39.472615732174525, -0.37305335592804134],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_7719a3ea047b7b3b65a4f1a5499b0ee6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "black",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_406a52a3fbde326e1ea4a34758f8fec8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_741cbdc4f99f1673fa17ea6d83a3f72e = $(`<div id="html_741cbdc4f99f1673fa17ea6d83a3f72e" style="width: 100.0%; height: 100.0%;">El Patriarca y Real Colegio del Corpus Christi</div>`)[0];
+                popup_406a52a3fbde326e1ea4a34758f8fec8.setContent(html_741cbdc4f99f1673fa17ea6d83a3f72e);
+            
+        
+
+        marker_f893e564ede2576d487868375dd1db5d.bindPopup(popup_406a52a3fbde326e1ea4a34758f8fec8)
+        ;
+
+        
+    
+    
+                marker_f893e564ede2576d487868375dd1db5d.setIcon(icon_7719a3ea047b7b3b65a4f1a5499b0ee6);
+            
+    
+            var marker_beccd38e7e782e9eca63e8998465ba75 = L.marker(
+                [39.475456363957136, -0.37507574152527035],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_49f24001ecfc50695efbae64730060a0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "black",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aa4d2b559ddd6b7b14036b420e7630de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04ce1281dea726e9003de42c671ea025 = $(`<div id="html_04ce1281dea726e9003de42c671ea025" style="width: 100.0%; height: 100.0%;">Museo Catedralicio Diocesano  </div>`)[0];
+                popup_aa4d2b559ddd6b7b14036b420e7630de.setContent(html_04ce1281dea726e9003de42c671ea025);
+            
+        
+
+        marker_beccd38e7e782e9eca63e8998465ba75.bindPopup(popup_aa4d2b559ddd6b7b14036b420e7630de)
+        ;
+
+        
+    
+    
+                marker_beccd38e7e782e9eca63e8998465ba75.setIcon(icon_49f24001ecfc50695efbae64730060a0);
+            
+    
+            var marker_f8e725747f161c9112e602bd222f70c8 = L.marker(
+                [39.470106272918486, -0.37727515291748226],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_a6947d8b3938126ec2043e5aa0df0c3d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_68b2de2e83de85a97ce2466c1d791aa2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2d9484715c4b092518730f3e18003d2a = $(`<div id="html_2d9484715c4b092518730f3e18003d2a" style="width: 100.0%; height: 100.0%;">Les Falles  </div>`)[0];
+                popup_68b2de2e83de85a97ce2466c1d791aa2.setContent(html_2d9484715c4b092518730f3e18003d2a);
+            
+        
+
+        marker_f8e725747f161c9112e602bd222f70c8.bindPopup(popup_68b2de2e83de85a97ce2466c1d791aa2)
+        ;
+
+        
+    
+    
+                marker_f8e725747f161c9112e602bd222f70c8.setIcon(icon_a6947d8b3938126ec2043e5aa0df0c3d);
+            
+    
+            var marker_fe8872f5075d7e37df46c13f4bd1aede = L.marker(
+                [39.45731739169497, -0.3789917666870135],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_5d4caa7b5ded31972549cc826453460b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "tree",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2a7291f757eba5d41944d9feea321c0a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2588d67a219822fef49bd3cab9760dfd = $(`<div id="html_2588d67a219822fef49bd3cab9760dfd" style="width: 100.0%; height: 100.0%;">Parque Central </div>`)[0];
+                popup_2a7291f757eba5d41944d9feea321c0a.setContent(html_2588d67a219822fef49bd3cab9760dfd);
+            
+        
+
+        marker_fe8872f5075d7e37df46c13f4bd1aede.bindPopup(popup_2a7291f757eba5d41944d9feea321c0a)
+        ;
+
+        
+    
+    
+                marker_fe8872f5075d7e37df46c13f4bd1aede.setIcon(icon_5d4caa7b5ded31972549cc826453460b);
+            
+    
+            var marker_26a53e2e4a791bab8a711c1d5117d78d = L.marker(
+                [39.45525471605306, -0.35071055483398617],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_61835e87266735c62592fcd4457d668f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_834f246e1dc8add36cbe30a07aa5bd28 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a15326627407ae28485b3c6cf27f18c9 = $(`<div id="html_a15326627407ae28485b3c6cf27f18c9" style="width: 100.0%; height: 100.0%;">Ciudad de las Artes y las Ciencias</div>`)[0];
+                popup_834f246e1dc8add36cbe30a07aa5bd28.setContent(html_a15326627407ae28485b3c6cf27f18c9);
+            
+        
+
+        marker_26a53e2e4a791bab8a711c1d5117d78d.bindPopup(popup_834f246e1dc8add36cbe30a07aa5bd28)
+        ;
+
+        
+    
+    
+                marker_26a53e2e4a791bab8a711c1d5117d78d.setIcon(icon_61835e87266735c62592fcd4457d668f);
+            
+    
+            var marker_debc1ec4496aa469b3d7d38fd6d60aea = L.marker(
+                [39.47564683948985, -0.38386265825805843],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_506188603b62f9ac6ed86754c01adde1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_27755f9a5a652f0d9b213a06480b3ad3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92e69678e0de4c38768708d1697e2e41 = $(`<div id="html_92e69678e0de4c38768708d1697e2e41" style="width: 100.0%; height: 100.0%;">Torres de Quart</div>`)[0];
+                popup_27755f9a5a652f0d9b213a06480b3ad3.setContent(html_92e69678e0de4c38768708d1697e2e41);
+            
+        
+
+        marker_debc1ec4496aa469b3d7d38fd6d60aea.bindPopup(popup_27755f9a5a652f0d9b213a06480b3ad3)
+        ;
+
+        
+    
+    
+                marker_debc1ec4496aa469b3d7d38fd6d60aea.setIcon(icon_506188603b62f9ac6ed86754c01adde1);
+            
+    
+            var marker_9379cc1dd63c44e54587f0108839b039 = L.marker(
+                [39.47917882388495, -0.37600915026245296],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_c3e3836ad0a724bdab839d157a61fb27 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "chess-rook",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2419b138cdfa66bfe98828aee8b18b13 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84716eda902af454340a01301059fa22 = $(`<div id="html_84716eda902af454340a01301059fa22" style="width: 100.0%; height: 100.0%;">Torres de Serranos</div>`)[0];
+                popup_2419b138cdfa66bfe98828aee8b18b13.setContent(html_84716eda902af454340a01301059fa22);
+            
+        
+
+        marker_9379cc1dd63c44e54587f0108839b039.bindPopup(popup_2419b138cdfa66bfe98828aee8b18b13)
+        ;
+
+        
+    
+    
+                marker_9379cc1dd63c44e54587f0108839b039.setIcon(icon_c3e3836ad0a724bdab839d157a61fb27);
+            
+    
+            var marker_1770d000938315899e3ef179d8e3bbec = L.marker(
+                [39.4763873, -0.3752809],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_1472735dd46237b3ee6f01f926346ea1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "black",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_82d57eb07dcd99e74f7ea19139e9f6f4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_73a3b54b21b37df11af4350200b8c2f2 = $(`<div id="html_73a3b54b21b37df11af4350200b8c2f2" style="width: 100.0%; height: 100.0%;">Catedral de Valencia</div>`)[0];
+                popup_82d57eb07dcd99e74f7ea19139e9f6f4.setContent(html_73a3b54b21b37df11af4350200b8c2f2);
+            
+        
+
+        marker_1770d000938315899e3ef179d8e3bbec.bindPopup(popup_82d57eb07dcd99e74f7ea19139e9f6f4)
+        ;
+
+        
+    
+    
+                marker_1770d000938315899e3ef179d8e3bbec.setIcon(icon_1472735dd46237b3ee6f01f926346ea1);
+            
+    
+            var marker_636ef28b6d4f31b69ba53c4207376114 = L.marker(
+                [39.4734917, -0.3789053],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_ab39abf1ad6bf489769921ce7c9a41a8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3fd27dd4b84e94d2a0cc701509be9992 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4757d732644a4b33881ac64850802def = $(`<div id="html_4757d732644a4b33881ac64850802def" style="width: 100.0%; height: 100.0%;">Mercado Central</div>`)[0];
+                popup_3fd27dd4b84e94d2a0cc701509be9992.setContent(html_4757d732644a4b33881ac64850802def);
+            
+        
+
+        marker_636ef28b6d4f31b69ba53c4207376114.bindPopup(popup_3fd27dd4b84e94d2a0cc701509be9992)
+        ;
+
+        
+    
+    
+                marker_636ef28b6d4f31b69ba53c4207376114.setIcon(icon_ab39abf1ad6bf489769921ce7c9a41a8);
+            
+    
+            var marker_26427d99acbabf999aab6e50b39cbea7 = L.marker(
+                [39.4669126, -0.3771908],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_a59d5d21a7bb32b2baa69a9e419c3c5b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98406c8fbef73917cffd8b8afdc23d84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e6c0bf9619e66a4e6b588c40e0d8dff5 = $(`<div id="html_e6c0bf9619e66a4e6b588c40e0d8dff5" style="width: 100.0%; height: 100.0%;">Estación del Norte</div>`)[0];
+                popup_98406c8fbef73917cffd8b8afdc23d84.setContent(html_e6c0bf9619e66a4e6b588c40e0d8dff5);
+            
+        
+
+        marker_26427d99acbabf999aab6e50b39cbea7.bindPopup(popup_98406c8fbef73917cffd8b8afdc23d84)
+        ;
+
+        
+    
+    
+                marker_26427d99acbabf999aab6e50b39cbea7.setIcon(icon_a59d5d21a7bb32b2baa69a9e419c3c5b);
+            
+    
+            var marker_a1b081e31c7ca3a4fefaf3ca170f2380 = L.marker(
+                [39.4689513, -0.3683554],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_8d0892c36abcd71cf498767541c4e879 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90cfb29581f0b268039f56f194918f27 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad91db7e05d12d5d320c65270e0a617d = $(`<div id="html_ad91db7e05d12d5d320c65270e0a617d" style="width: 100.0%; height: 100.0%;">Mercado de Colón</div>`)[0];
+                popup_90cfb29581f0b268039f56f194918f27.setContent(html_ad91db7e05d12d5d320c65270e0a617d);
+            
+        
+
+        marker_a1b081e31c7ca3a4fefaf3ca170f2380.bindPopup(popup_90cfb29581f0b268039f56f194918f27)
+        ;
+
+        
+    
+    
+                marker_a1b081e31c7ca3a4fefaf3ca170f2380.setIcon(icon_8d0892c36abcd71cf498767541c4e879);
+            
+    
+            var marker_bb54229fe2de5bb75f148818a472f95a = L.marker(
+                [39.4770122, -0.3935704],
+                {
+}
+            ).addTo(map_6b6126cb2ed41fa4b9f302890b849a38);
+        
+    
+            var icon_00eea263ae91e7f5c7efd3dcfd154bbc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "tree",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5106da84b26e5739be74a70079e2f97f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ff697c7b2e8e499c85493b7f7db96100 = $(`<div id="html_ff697c7b2e8e499c85493b7f7db96100" style="width: 100.0%; height: 100.0%;">Jardín del Turia</div>`)[0];
+                popup_5106da84b26e5739be74a70079e2f97f.setContent(html_ff697c7b2e8e499c85493b7f7db96100);
+            
+        
+
+        marker_bb54229fe2de5bb75f148818a472f95a.bindPopup(popup_5106da84b26e5739be74a70079e2f97f)
+        ;
+
+        
+    
+    
+                marker_bb54229fe2de5bb75f148818a472f95a.setIcon(icon_00eea263ae91e7f5c7efd3dcfd154bbc);
+            
+</script>
+</html>

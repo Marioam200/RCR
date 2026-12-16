@@ -1,0 +1,1926 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://personales.upv.es/ccarrasc/ocity.owl"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://personales.upv.es/ccarrasc/ocity.owl"
+     versionIRI="urn:absolute:1.0.0">
+    <Prefix name="" IRI="http://www.upv.es/etsinf/gcd/rcr/ocity.owl"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#AdministrativeArchives"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AeolianLandforms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Amphibians"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AntiquesHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AntropologicalHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AquaticPlantFormations"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ArchaeologicalArea"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ArchaeologicalSite"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ArcheologicalHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ArcheologicalSitesHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ArtHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ArtInstallations"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Artefacts"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ArtisticAndPerforming"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Astronomic"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AstropnomyTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Atmospheric"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Audio-VisualProductions"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BeachAndSunTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BehaviouralPattern"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Belief"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Biosphere"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BirdingTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Birds"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BodyOfWater"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Books"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BuildingAndMonumentHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cave"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Celebration"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cementery"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ChildrensGame"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#City"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CivilBuilding"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ClosedForests"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CommemorativeWorks"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CookingMethod"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Craftwork"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CulturalTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CurturalHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CustomaryLegalSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Dance"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DecoratedBones"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DecorativeArts"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DefenseBuilding"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Desert"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DesertsAndSparselyVegetatedAreas"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Dialect"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DietaryHabit"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DigitalObjects"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DismemberedHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DistrictHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DocumentaryHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Drawings"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DwarShrub"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EcoTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ElectronicResources"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EngineeringWorks"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Engravings"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ErosionLandforms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Event"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EventsAndFestivalsTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EverydayLifeElements"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FamilyTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Festival"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FilmTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Fish"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FloraAndFauna"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Flower"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Flowering"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FluvialLandforms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FoodTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Fourres"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FunctionalElements"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FuneraryBuilding"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FuneraryElements"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GeolocicalTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Geological"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Geopark"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GovernanceSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GraphicalSerieWorks"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Heritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HieritageTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HistoricPlacesHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ImpactLandforms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#IndustrialHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#IndustrialTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InmovableHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Insect"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Insects"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Instruments"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#IntangibleHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#KarstLandforms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#KnowledgeConcerningNature"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#KnowledgeOfIndigenousPeople"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#KnowledgeTraditionalTechniques"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LacustrineLandforms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Landform"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LandmarksOrHistoricalBuildings"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Language"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Literature"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LocalMemory"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LudicAndCelebreation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Machines"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Mammals"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MapsAndCartographic"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MemorialTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Metamorphosis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Migration"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MilitaryBuildings"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MilitaryObjects"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MineralsAndGemstones"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MixedHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ModernArchitecture"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Molluscs"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Mountain"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MountainAndGlacialLandforms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MovableHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MovieTheater"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Mummies"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Music"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MusicEvent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MusicalInstruments"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MusicalPiece"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MusicalScores"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NaturaPark"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NaturalElementHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NaturalHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NaturalMonument"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NaturalPhenomenon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NaturalReserve"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NaturalSite"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Naturalpark"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NatureTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NumismaticElements"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OralExpression"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OralTradirion"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OrnamentalElements"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OtherHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Oviposition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Paintings"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Paleontological"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Park"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Photographs"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PlaceOfWorship"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PopularAnonymSong"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PopularTradition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PublicCivilBuilding"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ReligionEvent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ReligiousBuilding"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ReligiousTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RemainsOfStructures"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Reptiles"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ResidentialBuilding"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RitualAndReligiousPractice"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RitualObjects"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RockyPaintings"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RuralTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Sculptures"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SerialPublications"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SettlementPatternTechnique"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Shipwrecks"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SlopeLandforms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SocialUse"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SocialValueSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SoundMaterial"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Sport"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SportEvent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SportsTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Statues"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TechAndScienceHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TechnologicalEquipment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TectonicLandforms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TehcnologicalCenter"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TerrestrialHerbaceousCommunities"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TextileElements"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Theatre"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ToolsAndDomestic"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Toponym"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TouristAtraction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TouristAttraction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TouristType"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalCraftsmanshipTechnique"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalEcologicalKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalFestival"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalInstitution"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalMedicinePractices"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalOccupation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalPractice"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalProductiveTechnique"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalRules"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalRuralBuilding"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalScientificAndHumanisticKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TraditionalSocialOrganization"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Tree"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#UNESCOType"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#UrbanHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#UrbanLandmarkHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#UrbanLayoutHeritage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#UrbanTourism"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Utensils"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Vehicles"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VolcanicLandforms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Volcano"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#WeatheringLandforms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Wetland"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Woodlands"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#WorkTools"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Worship"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ZealAndAniomalReprodcution"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#marineArea"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasPreferenceFor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasUNEType"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isAppropriateFor"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#about"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#addressCountry"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#addressLocality"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#description"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#extras"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#id"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#image"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#latitude"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#longitude"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#name"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#url"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#AdministrativeArchives"/>
+        <Class IRI="#DocumentaryHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AeolianLandforms"/>
+        <Class IRI="#NaturalMonument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Amphibians"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AntiquesHeritage"/>
+        <Class IRI="#MovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AntropologicalHeritage"/>
+        <Class IRI="#MovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AquaticPlantFormations"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ArchaeologicalArea"/>
+        <Class IRI="#ArcheologicalSitesHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ArchaeologicalSite"/>
+        <Class IRI="#ArcheologicalSitesHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ArcheologicalHeritage"/>
+        <Class IRI="#MovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ArcheologicalSitesHeritage"/>
+        <Class IRI="#InmovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ArtHeritage"/>
+        <Class IRI="#MovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ArtInstallations"/>
+        <Class IRI="#ArtHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Artefacts"/>
+        <Class IRI="#ArcheologicalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ArtisticAndPerforming"/>
+        <Class IRI="#IntangibleHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Astronomic"/>
+        <Class IRI="#NaturalPhenomenon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AstropnomyTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Atmospheric"/>
+        <Class IRI="#NaturalPhenomenon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Audio-VisualProductions"/>
+        <Class IRI="#DocumentaryHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BeachAndSunTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BehaviouralPattern"/>
+        <Class IRI="#SocialUse"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Belief"/>
+        <Class IRI="#SocialUse"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Biosphere"/>
+        <Class IRI="#NaturalSite"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BirdingTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Birds"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BodyOfWater"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Books"/>
+        <Class IRI="#DocumentaryHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BuildingAndMonumentHeritage"/>
+        <Class IRI="#InmovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cave"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Celebration"/>
+        <Class IRI="#LudicAndCelebreation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cementery"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ChildrensGame"/>
+        <Class IRI="#LudicAndCelebreation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#City"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CivilBuilding"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ClosedForests"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommemorativeWorks"/>
+        <Class IRI="#AntiquesHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CookingMethod"/>
+        <Class IRI="#SocialUse"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Craftwork"/>
+        <Class IRI="#AntropologicalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CulturalTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CurturalHeritage"/>
+        <Class IRI="#Heritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CustomaryLegalSystem"/>
+        <Class IRI="#GovernanceSystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Dance"/>
+        <Class IRI="#ArtisticAndPerforming"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DecoratedBones"/>
+        <Class IRI="#ArcheologicalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DecorativeArts"/>
+        <Class IRI="#ArtHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DefenseBuilding"/>
+        <Class IRI="#BuildingAndMonumentHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Desert"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DesertsAndSparselyVegetatedAreas"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Dialect"/>
+        <Class IRI="#OralTradirion"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DietaryHabit"/>
+        <Class IRI="#SocialUse"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DigitalObjects"/>
+        <Class IRI="#DocumentaryHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DismemberedHeritage"/>
+        <Class IRI="#MovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DistrictHeritage"/>
+        <Class IRI="#UrbanHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DocumentaryHeritage"/>
+        <Class IRI="#MovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Drawings"/>
+        <Class IRI="#ArtHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DwarShrub"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EcoTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ElectronicResources"/>
+        <Class IRI="#DocumentaryHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EngineeringWorks"/>
+        <Class IRI="#OtherHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Engravings"/>
+        <Class IRI="#ArtHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ErosionLandforms"/>
+        <Class IRI="#NaturalMonument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Event"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EventsAndFestivalsTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EverydayLifeElements"/>
+        <Class IRI="#AntiquesHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FamilyTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Festival"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FilmTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Fish"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Fish"/>
+        <Class IRI="#NaturalPhenomenon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FloraAndFauna"/>
+        <Class IRI="#NaturalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Flower"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Flowering"/>
+        <Class IRI="#NaturalPhenomenon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FluvialLandforms"/>
+        <Class IRI="#NaturalMonument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FoodTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Fourres"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FunctionalElements"/>
+        <Class IRI="#DismemberedHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FuneraryBuilding"/>
+        <Class IRI="#BuildingAndMonumentHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FuneraryElements"/>
+        <Class IRI="#AntiquesHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GeolocicalTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Geological"/>
+        <Class IRI="#NaturalPhenomenon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Geopark"/>
+        <Class IRI="#Park"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GovernanceSystem"/>
+        <Class IRI="#IntangibleHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GraphicalSerieWorks"/>
+        <Class IRI="#ArtHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HieritageTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HistoricPlacesHeritage"/>
+        <Class IRI="#BuildingAndMonumentHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ImpactLandforms"/>
+        <Class IRI="#NaturalMonument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#IndustrialHeritage"/>
+        <Class IRI="#BuildingAndMonumentHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#IndustrialTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InmovableHeritage"/>
+        <Class IRI="#CurturalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Insect"/>
+        <Class IRI="#NaturalPhenomenon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Insects"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Instruments"/>
+        <Class IRI="#TechAndScienceHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#IntangibleHeritage"/>
+        <Class IRI="#CurturalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#KarstLandforms"/>
+        <Class IRI="#NaturalMonument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#KnowledgeConcerningNature"/>
+        <Class IRI="#IntangibleHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#KnowledgeOfIndigenousPeople"/>
+        <Class IRI="#KnowledgeConcerningNature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#KnowledgeTraditionalTechniques"/>
+        <Class IRI="#IntangibleHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LacustrineLandforms"/>
+        <Class IRI="#NaturalMonument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Landform"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LandmarksOrHistoricalBuildings"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Language"/>
+        <Class IRI="#OralTradirion"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Literature"/>
+        <Class IRI="#ArtisticAndPerforming"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LocalMemory"/>
+        <Class IRI="#OralTradirion"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LudicAndCelebreation"/>
+        <Class IRI="#IntangibleHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Machines"/>
+        <Class IRI="#TechAndScienceHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Mammals"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MapsAndCartographic"/>
+        <Class IRI="#DocumentaryHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MemorialTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Metamorphosis"/>
+        <Class IRI="#NaturalPhenomenon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Migration"/>
+        <Class IRI="#NaturalPhenomenon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MilitaryBuildings"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MilitaryObjects"/>
+        <Class IRI="#AntiquesHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MineralsAndGemstones"/>
+        <Class IRI="#NaturalElementHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MixedHeritage"/>
+        <Class IRI="#Heritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ModernArchitecture"/>
+        <Class IRI="#OtherHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Molluscs"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Mountain"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MountainAndGlacialLandforms"/>
+        <Class IRI="#NaturalMonument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MovableHeritage"/>
+        <Class IRI="#CurturalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MovieTheater"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Mummies"/>
+        <Class IRI="#ArcheologicalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Music"/>
+        <Class IRI="#ArtisticAndPerforming"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MusicEvent"/>
+        <Class IRI="#Event"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MusicalInstruments"/>
+        <Class IRI="#AntiquesHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MusicalPiece"/>
+        <Class IRI="#OralTradirion"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MusicalScores"/>
+        <Class IRI="#DocumentaryHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NaturaPark"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NaturalElementHeritage"/>
+        <Class IRI="#MovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NaturalHeritage"/>
+        <Class IRI="#Heritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NaturalMonument"/>
+        <Class IRI="#NaturalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NaturalPhenomenon"/>
+        <Class IRI="#NaturalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NaturalReserve"/>
+        <Class IRI="#NaturalSite"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NaturalSite"/>
+        <Class IRI="#NaturalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Naturalpark"/>
+        <Class IRI="#Park"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NatureTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NumismaticElements"/>
+        <Class IRI="#AntiquesHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OralExpression"/>
+        <Class IRI="#OralTradirion"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OralTradirion"/>
+        <Class IRI="#IntangibleHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OrnamentalElements"/>
+        <Class IRI="#DismemberedHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OtherHeritage"/>
+        <Class IRI="#InmovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Oviposition"/>
+        <Class IRI="#NaturalPhenomenon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Paintings"/>
+        <Class IRI="#ArtHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Paleontological"/>
+        <Class IRI="#NaturalElementHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Park"/>
+        <Class IRI="#NaturalSite"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Photographs"/>
+        <Class IRI="#DocumentaryHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PlaceOfWorship"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PopularAnonymSong"/>
+        <Class IRI="#OralTradirion"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PopularTradition"/>
+        <Class IRI="#SocialUse"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PublicCivilBuilding"/>
+        <Class IRI="#BuildingAndMonumentHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReligionEvent"/>
+        <Class IRI="#Event"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReligionEvent"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReligiousBuilding"/>
+        <Class IRI="#BuildingAndMonumentHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReligiousTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RemainsOfStructures"/>
+        <Class IRI="#DismemberedHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Reptiles"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ResidentialBuilding"/>
+        <Class IRI="#BuildingAndMonumentHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RitualAndReligiousPractice"/>
+        <Class IRI="#SocialUse"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RitualObjects"/>
+        <Class IRI="#AntropologicalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RockyPaintings"/>
+        <Class IRI="#ArcheologicalSitesHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RuralTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Sculptures"/>
+        <Class IRI="#ArtHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SerialPublications"/>
+        <Class IRI="#DocumentaryHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SettlementPatternTechnique"/>
+        <Class IRI="#KnowledgeTraditionalTechniques"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Shipwrecks"/>
+        <Class IRI="#ArcheologicalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SlopeLandforms"/>
+        <Class IRI="#NaturalMonument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SocialUse"/>
+        <Class IRI="#IntangibleHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SocialValueSystem"/>
+        <Class IRI="#GovernanceSystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SoundMaterial"/>
+        <Class IRI="#DocumentaryHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Sport"/>
+        <Class IRI="#LudicAndCelebreation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SportEvent"/>
+        <Class IRI="#Event"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SportsTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Statues"/>
+        <Class IRI="#ArcheologicalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TechAndScienceHeritage"/>
+        <Class IRI="#MovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TechnologicalEquipment"/>
+        <Class IRI="#TechAndScienceHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TectonicLandforms"/>
+        <Class IRI="#NaturalMonument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TehcnologicalCenter"/>
+        <Class IRI="#OtherHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TerrestrialHerbaceousCommunities"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TextileElements"/>
+        <Class IRI="#ArcheologicalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Theatre"/>
+        <Class IRI="#ArtisticAndPerforming"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ToolsAndDomestic"/>
+        <Class IRI="#AntropologicalHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Toponym"/>
+        <Class IRI="#OralTradirion"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TouristAtraction"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TouristAttraction"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalCraftsmanshipTechnique"/>
+        <Class IRI="#KnowledgeTraditionalTechniques"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalEcologicalKnowledge"/>
+        <Class IRI="#KnowledgeConcerningNature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalFestival"/>
+        <Class IRI="#Festival"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalInstitution"/>
+        <Class IRI="#GovernanceSystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalMedicinePractices"/>
+        <Class IRI="#KnowledgeConcerningNature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalOccupation"/>
+        <Class IRI="#KnowledgeTraditionalTechniques"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalPractice"/>
+        <Class IRI="#SocialUse"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalProductiveTechnique"/>
+        <Class IRI="#KnowledgeTraditionalTechniques"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalRules"/>
+        <Class IRI="#GovernanceSystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalRuralBuilding"/>
+        <Class IRI="#BuildingAndMonumentHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalScientificAndHumanisticKnowledge"/>
+        <Class IRI="#KnowledgeConcerningNature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TraditionalSocialOrganization"/>
+        <Class IRI="#GovernanceSystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Tree"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Tree"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#UrbanHeritage"/>
+        <Class IRI="#InmovableHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#UrbanLandmarkHeritage"/>
+        <Class IRI="#UrbanHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#UrbanLayoutHeritage"/>
+        <Class IRI="#UrbanHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#UrbanTourism"/>
+        <Class IRI="#TouristType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Utensils"/>
+        <Class IRI="#TechAndScienceHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Vehicles"/>
+        <Class IRI="#TechAndScienceHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VolcanicLandforms"/>
+        <Class IRI="#NaturalMonument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Volcano"/>
+        <Class IRI="#UNESCOType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WeatheringLandforms"/>
+        <Class IRI="#NaturalMonument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Wetland"/>
+        <Class IRI="#NaturalSite"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Woodlands"/>
+        <Class IRI="#FloraAndFauna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WorkTools"/>
+        <Class IRI="#TechAndScienceHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Worship"/>
+        <Class IRI="#AntiquesHeritage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ZealAndAniomalReprodcution"/>
+        <Class IRI="#NaturalPhenomenon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#marineArea"/>
+        <Class IRI="#NaturalSite"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#AdministrativeArchives"/>
+        <Class IRI="#Audio-VisualProductions"/>
+        <Class IRI="#Books"/>
+        <Class IRI="#DigitalObjects"/>
+        <Class IRI="#ElectronicResources"/>
+        <Class IRI="#MapsAndCartographic"/>
+        <Class IRI="#MusicalScores"/>
+        <Class IRI="#Photographs"/>
+        <Class IRI="#SerialPublications"/>
+        <Class IRI="#SoundMaterial"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AeolianLandforms"/>
+        <Class IRI="#ErosionLandforms"/>
+        <Class IRI="#FluvialLandforms"/>
+        <Class IRI="#ImpactLandforms"/>
+        <Class IRI="#KarstLandforms"/>
+        <Class IRI="#LacustrineLandforms"/>
+        <Class IRI="#MountainAndGlacialLandforms"/>
+        <Class IRI="#SlopeLandforms"/>
+        <Class IRI="#TectonicLandforms"/>
+        <Class IRI="#VolcanicLandforms"/>
+        <Class IRI="#WeatheringLandforms"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Amphibians"/>
+        <Class IRI="#AquaticPlantFormations"/>
+        <Class IRI="#Birds"/>
+        <Class IRI="#ClosedForests"/>
+        <Class IRI="#DesertsAndSparselyVegetatedAreas"/>
+        <Class IRI="#DwarShrub"/>
+        <Class IRI="#Fish"/>
+        <Class IRI="#Flower"/>
+        <Class IRI="#Fourres"/>
+        <Class IRI="#Insects"/>
+        <Class IRI="#Mammals"/>
+        <Class IRI="#Molluscs"/>
+        <Class IRI="#Reptiles"/>
+        <Class IRI="#TerrestrialHerbaceousCommunities"/>
+        <Class IRI="#Tree"/>
+        <Class IRI="#Woodlands"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AntiquesHeritage"/>
+        <Class IRI="#AntropologicalHeritage"/>
+        <Class IRI="#ArcheologicalHeritage"/>
+        <Class IRI="#ArtHeritage"/>
+        <Class IRI="#DismemberedHeritage"/>
+        <Class IRI="#DocumentaryHeritage"/>
+        <Class IRI="#NaturalElementHeritage"/>
+        <Class IRI="#TechAndScienceHeritage"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ArchaeologicalArea"/>
+        <Class IRI="#ArchaeologicalSite"/>
+        <Class IRI="#RockyPaintings"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ArtInstallations"/>
+        <Class IRI="#DecorativeArts"/>
+        <Class IRI="#Drawings"/>
+        <Class IRI="#Engravings"/>
+        <Class IRI="#GraphicalSerieWorks"/>
+        <Class IRI="#Paintings"/>
+        <Class IRI="#Sculptures"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Artefacts"/>
+        <Class IRI="#DecoratedBones"/>
+        <Class IRI="#Mummies"/>
+        <Class IRI="#Shipwrecks"/>
+        <Class IRI="#Statues"/>
+        <Class IRI="#TextileElements"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ArtisticAndPerforming"/>
+        <Class IRI="#GovernanceSystem"/>
+        <Class IRI="#KnowledgeConcerningNature"/>
+        <Class IRI="#KnowledgeTraditionalTechniques"/>
+        <Class IRI="#LudicAndCelebreation"/>
+        <Class IRI="#OralTradirion"/>
+        <Class IRI="#SocialUse"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Astronomic"/>
+        <Class IRI="#Atmospheric"/>
+        <Class IRI="#Fish"/>
+        <Class IRI="#Flowering"/>
+        <Class IRI="#Geological"/>
+        <Class IRI="#Insect"/>
+        <Class IRI="#Metamorphosis"/>
+        <Class IRI="#Migration"/>
+        <Class IRI="#Oviposition"/>
+        <Class IRI="#ZealAndAniomalReprodcution"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AstropnomyTourism"/>
+        <Class IRI="#BeachAndSunTourism"/>
+        <Class IRI="#BirdingTourism"/>
+        <Class IRI="#CulturalTourism"/>
+        <Class IRI="#EcoTourism"/>
+        <Class IRI="#EventsAndFestivalsTourism"/>
+        <Class IRI="#FamilyTourism"/>
+        <Class IRI="#FilmTourism"/>
+        <Class IRI="#FoodTourism"/>
+        <Class IRI="#GeolocicalTourism"/>
+        <Class IRI="#HieritageTourism"/>
+        <Class IRI="#IndustrialTourism"/>
+        <Class IRI="#MemorialTourism"/>
+        <Class IRI="#NatureTourism"/>
+        <Class IRI="#ReligiousTourism"/>
+        <Class IRI="#RuralTourism"/>
+        <Class IRI="#SportsTourism"/>
+        <Class IRI="#UrbanTourism"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#BehaviouralPattern"/>
+        <Class IRI="#Belief"/>
+        <Class IRI="#CookingMethod"/>
+        <Class IRI="#DietaryHabit"/>
+        <Class IRI="#PopularTradition"/>
+        <Class IRI="#RitualAndReligiousPractice"/>
+        <Class IRI="#TraditionalPractice"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Biosphere"/>
+        <Class IRI="#NaturalReserve"/>
+        <Class IRI="#Park"/>
+        <Class IRI="#Wetland"/>
+        <Class IRI="#marineArea"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#BodyOfWater"/>
+        <Class IRI="#Cave"/>
+        <Class IRI="#Cementery"/>
+        <Class IRI="#City"/>
+        <Class IRI="#CivilBuilding"/>
+        <Class IRI="#Desert"/>
+        <Class IRI="#Event"/>
+        <Class IRI="#Festival"/>
+        <Class IRI="#Landform"/>
+        <Class IRI="#LandmarksOrHistoricalBuildings"/>
+        <Class IRI="#MilitaryBuildings"/>
+        <Class IRI="#Mountain"/>
+        <Class IRI="#MovieTheater"/>
+        <Class IRI="#NaturaPark"/>
+        <Class IRI="#PlaceOfWorship"/>
+        <Class IRI="#ReligionEvent"/>
+        <Class IRI="#TouristAtraction"/>
+        <Class IRI="#TouristAttraction"/>
+        <Class IRI="#Tree"/>
+        <Class IRI="#Volcano"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Cave"/>
+        <Class IRI="#Cementery"/>
+        <Class IRI="#City"/>
+        <Class IRI="#CivilBuilding"/>
+        <Class IRI="#LandmarksOrHistoricalBuildings"/>
+        <Class IRI="#MilitaryBuildings"/>
+        <Class IRI="#PlaceOfWorship"/>
+        <Class IRI="#ReligionEvent"/>
+        <Class IRI="#TouristAttraction"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Celebration"/>
+        <Class IRI="#ChildrensGame"/>
+        <Class IRI="#Sport"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CommemorativeWorks"/>
+        <Class IRI="#EverydayLifeElements"/>
+        <Class IRI="#FuneraryElements"/>
+        <Class IRI="#MilitaryObjects"/>
+        <Class IRI="#MusicalInstruments"/>
+        <Class IRI="#NumismaticElements"/>
+        <Class IRI="#Worship"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Craftwork"/>
+        <Class IRI="#RitualObjects"/>
+        <Class IRI="#ToolsAndDomestic"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CustomaryLegalSystem"/>
+        <Class IRI="#SocialValueSystem"/>
+        <Class IRI="#TraditionalInstitution"/>
+        <Class IRI="#TraditionalRules"/>
+        <Class IRI="#TraditionalSocialOrganization"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Dance"/>
+        <Class IRI="#Literature"/>
+        <Class IRI="#Music"/>
+        <Class IRI="#Theatre"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#DefenseBuilding"/>
+        <Class IRI="#FuneraryBuilding"/>
+        <Class IRI="#PublicCivilBuilding"/>
+        <Class IRI="#ReligiousBuilding"/>
+        <Class IRI="#ResidentialBuilding"/>
+        <Class IRI="#TraditionalRuralBuilding"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Dialect"/>
+        <Class IRI="#Language"/>
+        <Class IRI="#LocalMemory"/>
+        <Class IRI="#MusicalPiece"/>
+        <Class IRI="#OralExpression"/>
+        <Class IRI="#PopularAnonymSong"/>
+        <Class IRI="#Toponym"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#DistrictHeritage"/>
+        <Class IRI="#UrbanLandmarkHeritage"/>
+        <Class IRI="#UrbanLayoutHeritage"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#EngineeringWorks"/>
+        <Class IRI="#ModernArchitecture"/>
+        <Class IRI="#TehcnologicalCenter"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#FloraAndFauna"/>
+        <Class IRI="#NaturalMonument"/>
+        <Class IRI="#NaturalPhenomenon"/>
+        <Class IRI="#NaturalSite"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#FunctionalElements"/>
+        <Class IRI="#OrnamentalElements"/>
+        <Class IRI="#RemainsOfStructures"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Geopark"/>
+        <Class IRI="#Naturalpark"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Heritage"/>
+        <Class IRI="#TouristType"/>
+        <Class IRI="#UNESCOType"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#HistoricPlacesHeritage"/>
+        <Class IRI="#IndustrialHeritage"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#InmovableHeritage"/>
+        <Class IRI="#MovableHeritage"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Instruments"/>
+        <Class IRI="#Machines"/>
+        <Class IRI="#TechnologicalEquipment"/>
+        <Class IRI="#Utensils"/>
+        <Class IRI="#Vehicles"/>
+        <Class IRI="#WorkTools"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#KnowledgeOfIndigenousPeople"/>
+        <Class IRI="#TraditionalEcologicalKnowledge"/>
+        <Class IRI="#TraditionalMedicinePractices"/>
+        <Class IRI="#TraditionalScientificAndHumanisticKnowledge"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#MineralsAndGemstones"/>
+        <Class IRI="#Paleontological"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#MusicEvent"/>
+        <Class IRI="#ReligionEvent"/>
+        <Class IRI="#SportEvent"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#SettlementPatternTechnique"/>
+        <Class IRI="#TraditionalCraftsmanshipTechnique"/>
+        <Class IRI="#TraditionalOccupation"/>
+        <Class IRI="#TraditionalProductiveTechnique"/>
+    </DisjointClasses>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasPreferenceFor"/>
+        <ObjectProperty IRI="#isAppropriateFor"/>
+    </InverseObjectProperties>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasPreferenceFor"/>
+        <Class IRI="#TouristType"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasUNEType"/>
+        <Class IRI="#Heritage"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isAppropriateFor"/>
+        <Class IRI="#Heritage"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasPreferenceFor"/>
+        <Class IRI="#Heritage"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasUNEType"/>
+        <Class IRI="#UNESCOType"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isAppropriateFor"/>
+        <Class IRI="#TouristType"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#about"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#addressCountry"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#addressLocality"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#description"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#extras"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#image"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#latitude"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#longitude"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#name"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#url"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <DataPropertyDomain>
+        <DataProperty IRI="#about"/>
+        <Class IRI="#Heritage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#addressCountry"/>
+        <Class IRI="#Heritage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#addressLocality"/>
+        <Class IRI="#Heritage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#description"/>
+        <Class IRI="#Heritage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#extras"/>
+        <Class IRI="#Heritage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#id"/>
+        <Class IRI="#Heritage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#image"/>
+        <Class IRI="#Heritage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#latitude"/>
+        <Class IRI="#Heritage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#longitude"/>
+        <Class IRI="#Heritage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#name"/>
+        <Class IRI="#Heritage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#url"/>
+        <Class IRI="#Heritage"/>
+    </DataPropertyDomain>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+

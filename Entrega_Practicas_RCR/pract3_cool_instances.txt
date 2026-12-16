@@ -1,0 +1,436 @@
+([family_tourism] of TIPO_TURISMO
+   (nombre "family_tourism"))
+
+([cultural_tourism] of TIPO_TURISMO
+   (nombre "cultural_tourism"))
+
+([heritage_tourism] of TIPO_TURISMO
+   (nombre "heritage_tourism"))
+
+([urban_tourism] of TIPO_TURISMO
+   (nombre "urban_tourism"))
+
+([memorial_tourism] of TIPO_TURISMO
+   (nombre "memorial_tourism"))
+
+([religious_tourism] of TIPO_TURISMO
+   (nombre "religious_tourism"))
+
+([events_and_festivals_tourism] of TIPO_TURISMO
+   (nombre "events_and_festivals_tourism"))
+
+([sports_tourism] of TIPO_TURISMO
+   (nombre "sports_tourism"))
+
+([lugar-513] of LUGAR
+   (identificador "513")
+   (nombre "La Lonja de la Seda")
+   (clases LandmarksOrHistoricalBuildings)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4743880349997)
+   (longitud -0.37832121443329)
+   (descripcion "La Lonja es uno de los edificios característicos de la ciudad, además de ser uno de los más famosos monumentos del gótico civil que puede ofrecer Europa. Goza de la alta distinción de Monumento Histórico Artístico de carácter nacional y fue declarada por la UNESCO como Patrimonio de la Humanidad. 
+
+La Lonja consta de tres cuerpos claramente diferenciados y un jardín o \"patio de naranjos\". El Salón Columnario o Sala de Contratación está dividido en tres naves longitudinales y cinco transversales, en función de las ocho columnas exentas que soportan las bóvedas. En esta Sala se instaló la Taula de Canvis, que obtuvo gran prestigio por su solvencia y volumen de operaciones bancarias. 
+
+ En la planta baja se ubicaba la capilla dedicada a la Inmaculada Concepción, mientras que los dos pisos altos se destinaban a cárcel de mercaderes morosos en el pago.  " "The Lonja is an emblematic building of the city and one of the most famous civil gothic monuments in Europe. It was declared a National Historic and Artistic Monument and was made a World Heritage Site by UNESCO.  
+
+There are three clearly defined sections and a garden or “orange patio”. The Columnario or Sala de Contratación is divided into three longitudinal and five transversal naves with eight columns that support the domed ceiling. The Taula de Canvis, was located in this room by the municipal council and gained great prestige for its solvency and banking operations.  On the ground floor there is a small chapel dedicated to the Immaculate Conception. The two upper floors were used as a prison for those who reneged on their debts. 
+
+ ")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/la-lonja-de-la-seda" "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/monumentos-en-valencia/lonja-seda" "https://cultural.valencia.es/es/monument/la-lonja-y-consulado-del-mar/")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism]))
+
+([lugar-514] of LUGAR
+   (identificador "514")
+   (nombre "Museo del Colegio Arte Mayor de la Seda")
+   (clases LandmarksOrHistoricalBuildings)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4708392431477)
+   (longitud -0.380971236940004)
+   (descripcion "El Museo de la Seda de València ocupa la que fue la sede del Colegio del Arte Mayor de la Seda desde el siglo XV, en un edificio que entremezcla los estilos gótico y barroco. La visita al museo permite conocer cómo la seda llegó a València, la importancia de este comercio durante más de tres siglos y la herencia que todavía hoy en día puede verse en los trajes típicos de las fiestas valencianas. Telares antiguos en funcionamiento, la típica andana donde se criaban los gusanos de seda, herramientas de trabajo, muestras de tejidos de seda, trajes antiguos, documentos históricos…un valioso patrimonio que adentra al visitante a la rica historia sedera que vivió València durante tres siglos. 
+" "The València Silk Museum is housed in the former headquarters of the Colegio del Arte Mayor de la Seda (Higher Art College of Silk), which dates back to the 15th century. 
+
+A visit to the museum also allows us to find out how silk came to València and the importance of this trade during more than three centuries. This cultural heritage can still be seen today in the traditional dress worn at València's festivals. You can see examples of antique working looms, the typical rows of shelves, or andana, where the silk worms were bred, the tools of the trade, silk cloth, antique garments, historical documents and so on. This valuable heritage gives the visitor an in-depth and fascinating explanation of València's three centuries of silk history.   
+
+
+ ")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/museo-del-colegio-arte-mayor-de-la-seda" "https://www.museodelasedavalencia.com/museo/" "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/museos-en-valencia/museo-seda" "https://cultural.valencia.es/es/museu/museo-del-colegio-arte-mayor-de-la-seda/")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism]))
+
+([lugar-516] of LUGAR
+   (identificador "516")
+   (nombre "Palacio de Tamarit")
+   (clases CivilBuilding LandmarksOrHistoricalBuildings)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4716674488043)
+   (longitud -0.380847855325319)
+   (descripcion "Antigua fábrica de terciopelo donde residió una de las dinastías más importantes de maestros sederos y empresarios del S. XVIII, que exportaban seda a las colonias españolas.  Esta familia llegó a emplear a más de 500 personas en sus telares. Hoy en día este edificio construido en el S. XVIII, el único que se conserva de la industria de la seda valenciana, está rehabilitado como espacio social y cultural. 
+
+Autor de la Imagen: Palacio Tamarit" "Old velvet factory where one of the most important dynasties of silk masters and businessmen of the 18th century resided, who exported silk to the Spanish colonies. This family came to employ more than 500 people in their looms. Today this building built in the 18th century, the only one that remains from the Valencian silk industry, is rehabilitated as a social and cultural space. 
+
+Image author: Palacio Tamarit")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/palacio-de-tamarit" "https://www.visitvalencia.com/que-hacer-valencia/rutas-por-la-ciudad/ruta-de-la-seda" "https://cultural.valencia.es/es/ruta/ruta-de-la-seda/")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [urban_tourism] [memorial_tourism]))
+
+([lugar-517] of LUGAR
+   (identificador "517")
+   (nombre "Centro de Artesanía de la Comunidad Valenciana")
+   (clases CivilBuilding)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4704375598541)
+   (longitud -0.381014152284243)
+   (descripcion "Centro de Artesanía de la Comunitat Valenciana, destinado principalmente, a difundir y potenciar la artesanía de la Comunitat, así como a promover la consolidación y la competitividad de las empresas de los distintos sectores artesanales que la integran, mediante el desarrollo de políticas promocionales, informativas, formativas, de análisis, de asistencia y de coordinación. 
+Nace en mayo de 1987 con el propósito de desarrollar el potencial del colectivo artesano como parte importante del tejido productivo valenciano y como garantía de pervivencia de nuestras raíces artísticas y culturales" "Valencian Community Handicraft Center, designed mainly to disseminate and promote the Community's handicrafts, as well as to promote the consolidation and competitiveness of the companies of the different handicraft sectors that comprise it, through the development of promotional and informative policies , training, analysis, assistance and coordination. 
+
+It was born in May 1987 with the purpose of developing the potential of the artisan collective as an important part of the Valencian productive fabric and as a guarantee of survival of our artistic and cultural roots.")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/centro-de-artesania-de-la-comunidad-valenciana" "https://www.centroartesaniacv.com/" "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/museos-en-valencia/centro-artesania-comunidad-valenciana")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [urban_tourism]))
+
+([lugar-518] of LUGAR
+   (identificador "518")
+   (nombre "Museo Nacional de Cerámica y Artes Suntuarias ubicado en el Palacio del Marqués de Dos Aguas")
+   (clases LandmarksOrHistoricalBuildings)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4726509302167)
+   (longitud -0.374649270291902)
+   (descripcion "En honor a la industria de la cerámica Valenciana, el Museo Nacional de Cerámica-González Martí se ubica en el que es considerado el mejor ejemplo de Barroco en España, el Palacio del Marqués de Dos Aguas. El museo alberga la mayor colección nacional de cerámica desde el siglo VIII hasta la época contemporánea con piezas de Picasso. 
+
+Autor de la imagen: Turisme Comunitat Valenciana" "In honour of the Valencian ceramics industry, the González Martí National Museum of Ceramics is located in what is considered to be the best example of Baroque architecture in Spain, the Palacio del Marqués de Dos Aguas. The museum houses the largest national collection of ceramics, dating from the 18th century to the contemporary period, and includes pieces by Picasso. 
+  
+Image author: Turisme Comunitat Valenciana
+
+ ")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/ museo-nacional-de-ceramica-y-artes-suntuarias-ubicado-en-el-palacio-del-marques-de-dos-aguas" "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/museos-en-valencia/museo-nacional-ceramica-artes-suntuarias-gonzalez-marti-palacio-marques-dos-aguas")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism]))
+
+([lugar-521] of LUGAR
+   (identificador "521")
+   (nombre "Museo L'Iber de  soldaditos de plomo")
+   (clases CivilBuilding)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4767855410346)
+   (longitud -0.37815357636986)
+   (descripcion "El mayor museo de miniaturas históricas del mundo, con más de 95.000 piezas expuestas. Ubicado en el Palacio de Malferit, uno de los mejores ejemplos del estilo gótico mediterráneo. 
+Muestra la historia en tres dimensiones desde los dinosaurios hasta los cascos azules pasando por Egipto, Roma, la Ruta de la Seda, la historia de España etcétera. El museo ha mantenido la decoración de las salas como eran en un edificio señorial valenciano a principios del siglo XX. Se realizan además micro muestras y exposiciones temporales. Por otra parte, es un centro cultural que organiza numerosas actividades como conferencias, conciertos, presentaciones de libros, cursos, teatro y viajes, entre otras. 
+
+ " "The biggest museum of historical miniatures in the world, with more than 95,000 pieces on display. Located in the Palacio de Malferit, one of the best examples of the Mediterranean Gothic style.  
+It shows history in three dimensions, from the dinosaurs to the Blue Helmets, passing through Egypt, Rome, the Silk Route, the history of Spain etc. The museum has maintained the decoration of the rooms as they were in a stately Valencian building from the beginning of the 20th century. There are also mini displays and temporary exhibitions. Moreover, it is also a cultural centre that organises numerous activities such as conferences, concerts, book launches, courses, theatre and excursions, among others. 
+
+ ")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/museo-liber-de-soldaditos-de-plomo" "https://www.museoliber.org/inicio/inicio/" "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/museos-en-valencia/liber-museo-soldaditos-plomo" "https://cultural.valencia.es/es/museu/liber-museo-de-los-soldaditos-de-plomo/")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [urban_tourism]))
+
+([lugar-525] of LUGAR
+   (identificador "525")
+   (nombre "Museo de Bellas Artes de Valencia")
+   (clases CivilBuilding LandmarksOrHistoricalBuildings)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4793154621165)
+   (longitud -0.370709105249025)
+   (descripcion "El Museo de las Bellas Artes de Valencia es la segunda mayor pinacoteca de España con obra de los siglos XV al XIX, donde destacan las salas dedicadas a Sorolla, así como la destinada a Francisco de Goya. Son impactantes las salas de obra Gótica y muy representativas de la escuela valenciana las de los pintores y escultores Pinazo y Benlliure. El museo sobresale además por la colección pictórica artísticas de este estilo en España. No hay que perderse tampoco el Patio del Embajador Vich y la obra inédita de Velázquez.
+
+El edificio histórico que aloja el museo fue en origen el Colegio Seminario San Pío V, fundado en 1683 por el arzobispo de València fray Juan Tomás de Rocabertí. Sus trazas se deben al arquitecto Juan Bautista Pérez Castiel, maestro de obras de la Catedral. La construcción se realizó entre 1683 y 1744, aunque su iglesia fue demolida en parte en 1925. El edificio ha tenido diferentes usos: Academia Militar de Cadetes, Casa de Beneficencia, almacén de provisiones del ejército, Hospital Militar, hasta que en 1946 fue elegido para ser la sede del Museo de Bellas Artes.
+
+El recorrido artístico se inicia con la selección de los llamados Primitivos Valencianos, que abarca desde finales del siglo XIV hasta principios del XVI, con artistas tan representativos como Alcanyís, Nicolau, Jacomart y Reixach, entre otros. También es de señalar la escuela valenciana con Joanes, los Ribalta, Espinosa, Vicente López, Sorolla, Pinazo y otros. Asimismo hay obras de Pintoricchio, Andrea del Sarto, Van Dyck, Murillo, Velázquez, El Greco y Goya. Cuenta además con un amplio fondo de dibujos y grabados, además de esculturas, piezas arqueológicas, fragmentos arquitectónicos y algunos ejemplos de arte mobiliar" "The Fine Arts Museum of Valencia is the second largest art gallery in Spain with works from the 15th to the 19th centuries, where the rooms dedicated to Sorolla and the one dedicated to Francisco de Goya stand out. The rooms of Gothic works are impressive and those of the painters and sculptors Pinazo and Benlliure are very representative of the Valencian school. The museum is also outstanding for its collection of paintings of this style in Spain. Also not to be missed is the Patio del Embajador Vich and the unpublished work of Velázquez.
+
+The historic building that houses the museum was originally the San Pío V Seminary School, founded in 1683 by the archbishop of Valencia, Friar Juan Tomás de Rocabertí. It was designed by the architect Juan Bautista Pérez Castiel, master builder of the Cathedral. It was built between 1683 and 1744, although part of the church was demolished in 1925. The building has had different uses: Military Academy of Cadets, Charity House, army supply store, Military Hospital, until 1946, when it was chosen to house the Museum of Fine Arts.
+
+The artistic tour begins with the selection of the so-called Valencian Primitives, which spans from the end of the 14th century to the beginning of the 16th century, with such representative artists as Alcanyís, Nicolau, Jacomart and Reixach, among others. Also worthy of note is the Valencian school with Joanes, the Ribalta family, Espinosa, Vicente López, Sorolla, Pinazo and others. There are also works by Pintoricchio, Andrea del Sarto, Van Dyck, Murillo, Velázquez, El Greco and Goya. It also has a large collection of drawings and engravings, as well as sculptures, archaeological pieces, architectural fragments and some examples of movable art.")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/museo-de-bellas-artes-de-valencia" "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/museos-en-valencia/museo-bellas-artes-valencia-san-pio-v" "https://museobellasartesvalencia.gva.es/es")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [urban_tourism]))
+
+([lugar-526] of LUGAR
+   (identificador "526")
+   (nombre "El Patriarca y Real Colegio del Corpus Christi")
+   (clases PlaceOfWorship LandmarksOrHistoricalBuildings)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4726157321745)
+   (longitud -0.373053355928041)
+   (descripcion "El conjunto del Patriarca, Real Colegio del Seminario del Corpus Christi, está compuesto por colegio, seminario e iglesia. Esta gran obra se inició en 1586, concluyéndose en 1610.  
+El Patriarca, Monumento Nacional desde 1962 y Bien de Interés Cultural en 2007, es uno de los mejores ejemplos de arquitectura renacentista. En el Museo del Colegio destacan las pinturas de Caravaggio, El Greco, Van Der Weyden, Benlliure, Ribalta o Pinazo entre otros, así como el manuscrito original de la obra póstuma de Sir Thomas More. " "The Patriarca, Real Colegio and the Seminario del Corpus Christi are a church, a seminary and a college respectively. Work on the buildings began in 1586 and finished in 1610. 
+The Patriarca, which has been a National Monument since 1962 and a Monument of Cultural Interest in 2007, is one of the best examples of Renaissance architecture. Of special note in the Patriarca Museum are paintings by Caravaggio, El Greco, Van Der teyden, Benlliure, Ribalta and Pinazo, and also the original manuscript of the posthumous work of Sir Thomas More. ")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/el-patriarca-y-real-colegio-del-corpus-christi" "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/museos-en-valencia/patriarca-monumento-nacional" "https://patriarcavalencia.es/")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [religious_tourism]))
+
+([lugar-528] of LUGAR
+   (identificador "528")
+   (nombre "Museo Catedralicio Diocesano")
+   (clases LandmarksOrHistoricalBuildings)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4754563639571)
+   (longitud -0.37507574152527)
+   (descripcion "Ubicado en la Catedral se encuentra el Museo Catedralicio, que exhibe hasta 90 obras de diferentes estilos, góticas, renacentistas, manieristas… Entre ellas destacan los lienzos de Maella y Goya o las pinturas sobre tabla de Juan de Juanes. En el Museo se conservan obras de arte que no están dedicadas al culto, entre las que se encuentran, tablas, óleos, esculturas y piezas de orfebrería además de albergar un subterráneo con restos arqueológicos. " "Located in the Cathedral is the Cathedral Museum, which exhibits up to 90 works of different styles, Gothic, Renaissance, Mannerist... Among them are the canvases of Maella and Goya or the panel paintings of Juan de Juanes. The Museum conserves works of art that are not dedicated to worship, including panels, oil paintings, sculptures and pieces of goldsmith's work, as well as housing a basement with archaeological remains. 
+")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/museo-catedralicio-diocesano" "https://catedraldevalencia.es/arte/museo-catedralicio-diocesano/" "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/monumentos-en-valencia/catedral-valencia")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism]))
+
+([lugar-529] of LUGAR
+   (identificador "529")
+   (nombre "Les Falles")
+   (clases Event)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4701062729185)
+   (longitud -0.377275152917482)
+   (descripcion "Fiesta declarada Patrimonio Inmaterial de la Humanidad por la Unesco que se celebra del 1 al 19 de marzo, en la que València se vuelca en la celebración de las Fallas, una fiesta que combina tradición, sátira y arte y que no deberías perderte por nada del mundo. El origen de las Fallas se encuentra en una antigua costumbre de los carpinteros que, celebrando la llegada de la primavera, la noche del 19 quemaban frente a sus talleres las piezas de madera (parots) que usaban para elevar los candiles que les iluminaban durante el invierno. 
+Poco a poco, fueron añadiendo a este fuego purificador trastos viejos y harapos, que humanizaron a los parots hasta convertirlos en ninots. El humor de los valencianos pronto otorgó a esos ninots el sentido crítico e irónico que mantienen en la actualidad.  
+A día de hoy, las fallas han evolucionado hasta convertirse en obras de arte efímeras que, en algunos casos, tienen presupuestos millonarios. " "Festival declared Intangible Heritage of Humanity. Celebrated from the 1st to 19th March, València is overturned by Fallas celebrations, a festivity that combines tradition, satire and art which shouldn’t be missed for anything in the world.   
+
+The origin of las Fallas comes from the old carpenter’s tradition who, when celebrating the arrival of spring on 19th March, used to burn pieces of wood (parots) that were used to prop up their lights during the winter. 
+ 
+To this bonfire they gradually started to add old belongings and rags, which gave the wooden structure a human-looking aspect, until they became the ninots that we know today. The Valencian sense of humour soon gave the irony shown in the ninots which is maintained at present.   
+ 
+The Fallas celebrations have evolved into temporary works of art which, in some cases, cost millions of euros")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/les-falles" "https://www.visitvalencia.com/agenda-valencia/fiestas/las-fallas-de-valencia")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [events_and_festivals_tourism]))
+
+([lugar-562] of LUGAR
+   (identificador "562")
+   (nombre "Parque Central")
+   (clases City)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.457317391695)
+   (longitud -0.378991766687014)
+   (descripcion "El parque diseñado por la paisajista Kathryn Gustafson usa como referencias para su diseño el agua, la luz y el verde como elementos principales. En el espacio se combinan praderas, jardines de flores, arbustos y arbolado y espacios recreativos infantiles. El resultado final es un parque contemporáneo que tiene la intención convertirse en un espacio público urbano sostenible. Entre la vegetación encontramos una amplia representación de la flora mediterránea que se ven en más de un millar de árboles y casi cien mil plantas arbustivas y de flor que aportan múltiples colores y aromas a todo el jardín. Los diferentes estanques y recorridos del agua conectan cada una de estas zonas, formando agradables paseos con múltiples áreas de descanso y disfrute para todo tipo de personas, de adultos a niños. 
+" "The park designed by landscaper Kathryn Gustafson uses water, light and green as its main elements as references for its design. The space combines meadows, flower gardens, shrubs and trees and children's recreational spaces. The end result is a contemporary park that is intended to become a sustainable urban public space. Among the vegetation we find a wide representation of the Mediterranean flora that can be seen in more than a thousand trees and almost a hundred thousand shrub and flower plants that provide multiple colors and aromas to the entire garden. The different ponds and water courses connect each of these areas, forming pleasant walks with multiple rest and enjoyment areas for all types of people, from adults to children.")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/parque-central" "https://www.visitvalencia.com/que-hacer-valencia/naturaleza-en-valencia/parques-y-jardines/parque-central" "http://jardins.valencia.es/es/jardin/parc-central")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [urban_tourism]))
+
+([lugar-899] of LUGAR
+   (identificador "899")
+   (nombre "Ciudad de las Artes y las Ciencias")
+   (clases CivilBuilding)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4552547160531)
+   (longitud -0.350710554833986)
+   (descripcion "La Ciutat de les Arts i les Ciències es una visita imprescindible si vienes a Valencia. Obra del arquitecto valenciano Santiago Calatrava, tiene varios edificios, presentados a continuación, que se han convertido en iconos de la ciudad. Se trata de un complejo de ocio científico. 
+
+El Oceanogràfic se compone de diferentes edificios, que albergan representaciones de los ecosistemas más importantes de cada uno de los mares y océanos del planeta. Se trata del mayor acuario de Europa, con capacidad para albergar a 45.000 seres vivos de 500 especies diferentes. En él, se representan los principales ecosistemas marinos del planeta. Su arquitectura vanguardista, la distribución de los diferentes acuarios y su vocación científica, lúdica y educativa consiguen acercar el mundo marino a toda la población y sensibilizarla sobre la protección de su fauna y flora, sirviendo, además, como plataforma para la investigación científica.
+
+El Hemisfèric es un singular y espectacular edificio, diseñado por Santiago Calatrava, que representa un gran ojo humano, el ojo de la sabiduría. Este elemento simboliza la mirada y observación del mundo que los visitantes descubren a través de sorprendentes proyecciones audiovisuales. Inaugurado en 1998, el Hemisfèric fue el primer edificio de la Ciutat de les Arts i les Ciències que abrió sus puertas al público. Es la sala más grande de España que alberga tres sistemas de proyección en una pantalla cóncava de 900 metros cuadrados.
+
+
+El Museo de las Ciencias es el gran museo del siglo XXI para dar a conocer de forma didáctica, interactiva y amena todo lo relacionado con la evolución de la vida, la ciencia y la tecnología. Un edificio de proporciones grandiosas, que alberga multitud de actividades e iniciativas relacionadas con la evolución de la vida y la divulgación científica y tecnológica. Está rodeado de una superficie de 13.500 metros cuadrados de láminas de agua.
+
+El Palacio de las Artes Reina Sofía se trata del último y más espectacular de los edificios de la Ciudad de las Artes y las Ciencias. Ha sido concebido como un centro cultural global, capaz de acoger ópera, danza, conciertos al aire libre, etc. Cuenta con un escenario de más de 1.500 m2, incorporando la tecnología más avanzada para albergar cualquier espectáculo operístico, musical y escénico como plataformas móviles, escenarios intercambiables y traducciones simultáneas a través de pantallas en las propias butacas.
+
+Por su parte, el Umbracle es un enorme de jardín de acceso libre con más de 17.000 m2 por el que puedes pasearte contemplando plantas típicas mediterráneas o esculturas contemporáneas.
+
+El Ágora es el más reciente de los edificios que componen la Ciutat de les Arts i les Ciències, un espacio versátil que suele albergar eventos de todo tipo. Aunque normalmente no está abierto al público y no se puede visitar.
+
+Por último está el Puente de L’Assut d’Or que atraviesa el antiguo cauce del río Turia, entre el Museu de les Ciències y el Ágora. Cuenta con diversos carriles para el tráfico en ambos sentidos y en el centro hay una pasarela peatonal que une las dos orillas del Jardín del Turia. 
+" "The City of Arts and Sciences is an essential visit if you come to Valencia. Designed by the Valencian architect Santiago Calatrava, it has several buildings, presented below, which have become icons of the city. It is a scientific leisure complex. 
+
+The Oceanogràfic is made up of different buildings, which house representations of the most important ecosystems of each of the planet's seas and oceans. It is the largest aquarium in Europe, with a capacity to house 45,000 living creatures of 500 different species. The main marine ecosystems of the planet are represented in it. Its avant-garde architecture, the distribution of the different aquariums and its scientific, recreational and educational vocation bring the marine world closer to the entire population and raise awareness of the protection of its fauna and flora, as well as serving as a platform for scientific research.
+
+The Hemisfèric is a unique and spectacular building, designed by Santiago Calatrava, which represents a great human eye, the eye of wisdom. This element symbolises the gaze and observation of the world that visitors discover through surprising audiovisual projections. Inaugurated in 1998, the Hemisfèric was the first building in the Ciutat de les Arts i les Ciències to open its doors to the public. It is the largest hall in Spain that houses three projection systems on a concave screen of 900 square metres.
+
+The Science Museum is the great museum of the 21st century to show, in an educational, interactive and entertaining way, everything related to the evolution of life, science and technology. A building of grandiose proportions, it houses a multitude of activities and initiatives related to the evolution of life and the dissemination of science and technology. It is surrounded by 13,500 square metres of water.
+
+The Reina Sofía Palace of the Arts is the last and most spectacular of the buildings in the City of Arts and Sciences. It has been conceived as a global cultural centre, capable of hosting opera, dance, open-air concerts, etc. It has a stage of more than 1,500 m2, incorporating the most advanced technology to host any operatic, musical or stage show, such as mobile platforms, interchangeable stages and simultaneous translations through screens in the seats themselves.
+
+Meanwhile, the Umbracle is a huge free-access garden of more than 17,000 m2 where you can stroll around contemplating typical Mediterranean plants or contemporary sculptures.
+
+The Agora is the most recent of the buildings that make up the City of Arts and Sciences, a versatile space that usually hosts events of all kinds. However, it is not normally open to the public and cannot be visited.
+
+Finally, there is the L'Assut d'Or Bridge that crosses the old Turia riverbed, between the Sciences Museum and the Agora. It has several lanes for traffic in both directions and in the centre there is a pedestrian walkway linking the two banks of the Turia Garden. ")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/ciudad-de-las-artes-y-las-ciencias" "https://www.cac.es/es/home.html" "https://www.visitvalencia.com/que-ver-valencia/ciudad-de-las-artes-y-de-las-ciencias-y-pla-del-real/cuidad-de-las-artes-y-de-las-ciencias" "https://cultural.valencia.es/es/espais/ciudad-de-las-artes-y-las-ciencias/")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [urban_tourism]))
+
+([lugar-900] of LUGAR
+   (identificador "900")
+   (nombre "Torres de Quart")
+   (clases MilitaryBuildings)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4756468394898)
+   (longitud -0.383862658258058)
+   (descripcion "Las Torres de Quart son una de las dos puertas de la muralla bajomedieval que conserva Valencia, además de las Torres de los Serranos. Si el Portal de los Serranos era el acceso desde Aragón y Cataluña, el portal de Quart era, por excelencia, la entrada desde el Reino de Castilla.
+
+Levantadas por Pere Bonfill, según modelo de las torres de Castell Nuovo de Nápoles; son un ejemplo de construcción militar del gótico tardío. Proyectadas como puertas defensoras de la ciudad, recibieron, hasta 1874, el nombre de Torres de la Cal, debido a que en el siglo XVIII se exigía que la cal que entrara en València pasara por allí. La fachada posterior se descubrió de manera que pudiera verse el interior, destinado, durante cierto tiempo, a cárcel de mujeres.
+
+Las Torres de Quart fueron clave para parar las tropas napoleónicas durante la Guerra de la Independencia contras los franceses en 1808. Aún hoy se pueden ver las marcas de los cañonazos en sus torreones. Son declaradas como Bien de Interés Cultural (BIC)." "The Quart Towers are one of the two gates of the late medieval wall that Valencia preserves, in addition to the Serranos Towers. If the Serranos Gateway was the access from Aragon and Catalonia, the Quart Gateway was, par excellence, the entrance from the Kingdom of Castile.
+
+Built by Pere Bonfill on the model of the towers of Castell Nuovo in Naples, they are an example of late Gothic military construction. Designed as defensive gates for the city, they were called Torres de la Cal (Lime Towers) until 1874, due to the fact that in the 18th century lime entering Valencia was required to pass through them. The rear façade was uncovered so that the interior could be seen, which for a time was used as a women's prison. 
+
+The Quart Towers were key to stopping the Napoleonic troops during the War of Independence against the French in 1808. The marks of cannon fire can still be seen today on the towers. They have been declared as Good of Cultural Interest.")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/torres-de-quart" "https://cultural.valencia.es/es/monument/torres-de-quart/" "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/monumentos-en-valencia/torres-quart")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism]))
+
+([lugar-901] of LUGAR
+   (identificador "901")
+   (nombre "Torres de Serranos")
+   (clases MilitaryBuildings)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.479178823885)
+   (longitud -0.376009150262453)
+   (descripcion "Comenzadas a construir en 1392 por Pere Balaguer, Las Torres nacen como defensoras de uno de los accesos más usados de la València antigua. En 1865 se derriban las murallas y quedan exentas. Desde 1586 hasta 1887 son utilizadas como cárcel de nobles. Posteriormente, la parte trasera de las Torres fue descubierta y desde la Plaza de los Fueros se pueden observar cinco salas, con arcos de ojiva y bóvedas nervadas. Las Torres son un magnífico exponente de la arquitectura gótica.
+
+Las Torres de Serranos fueron utilizadas tanto con carácter defensivo como también como arco del triunfo. En la actualidad, el acto más destacado que tienen lugar a sus pies es la Crida, una llamada que realiza la Fallera Mayor de València el último domingo del mes de febrero para invitar a valencianos y visitantes, dando la bienvenida a la fiesta de las Fallas.
+
+La elección de este emblemático lugar no es otro que simbolizar la llegada de foráneos a València siglos atrás, por el camino de los Serranos. Son declaradas como Bien de Interés Cultural (BIC)." "Begun in 1392 by Pere Balaguer, the Towers were built to defend one of the most used accesses to old Valencia. In 1865, the walls were demolished and they were left free-standing. From 1586 to 1887 they were used as a prison for nobles. Later, the back part of the Towers was uncovered and from the Plaza de los Fueros you can see five rooms, with pointed arches and ribbed vaults. The Towers are a magnificent example of Gothic architecture.
+
+The Serranos Towers were used both for defensive purposes and as a triumphal arch. Nowadays, the most important event that takes place at its foot is the Crida, a call made by the Fallera Mayor de València on the last Sunday in February to invite Valencians and visitors, welcoming them to the Fallas festival.
+
+The choice of this emblematic place is none other than to symbolise the arrival of foreigners to València centuries ago, along the path of the Serranos. They have been declared as Good of Cultural Interest.
+")
+   (urls "https://ocityplatform.webs.upv.es/dashboard/map/heritage/torres-de-serranos" "https://cultural.valencia.es/es/monument/torres-de-serrans/" "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/monumentos-en-valencia/torres-serranos")
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism]))
+
+([lugar-1001] of LUGAR
+   (identificador "1001")
+   (nombre "Catedral de Valencia")
+   (clases PlaceOfWorship LandmarksOrHistoricalBuildings)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4763873)
+   (longitud -0.3752809)
+   (descripcion "Catedral gótica (siglos XIII-XV) construida sobre la antigua mezquita. Guarda el Santo Cáliz y tiene el campanario del Micalet." "Gothic cathedral (13th-15th c.) built on the site of the old mosque. It houses the Holy Chalice and the Micalet bell tower.")
+   (urls "https://es.wikipedia.org/wiki/Catedral_de_Valencia")
+   (turismos [cultural_tourism] [heritage_tourism] [urban_tourism]))
+
+([lugar-1002] of LUGAR
+   (identificador "1002")
+   (nombre "Mercado Central")
+   (clases CivilBuilding LandmarksOrHistoricalBuildings)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4734917)
+   (longitud -0.3789053)
+   (descripcion "Mercado modernista inaugurado en 1928, uno de los mercados de abastos más grandes de Europa." "Art Nouveau market opened in 1928, one of the largest fresh-food markets in Europe.")
+   (urls "https://es.wikipedia.org/wiki/Mercado_Central_de_Valencia")
+   (turismos [cultural_tourism] [heritage_tourism] [urban_tourism]))
+
+([lugar-1003] of LUGAR
+   (identificador "1003")
+   (nombre "Estación del Norte")
+   (clases CivilBuilding)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4669126)
+   (longitud -0.3771908)
+   (descripcion "Estación de tren modernista inaugurada en 1917, obra de Demetrio Ribes, decorada con naranjas y azahar." "Art Nouveau railway station opened in 1917, designed by Demetrio Ribes and decorated with oranges and orange blossom.")
+   (urls "https://es.wikipedia.org/wiki/Estación_del_Norte_(Valencia)")
+   (turismos [cultural_tourism] [heritage_tourism] [urban_tourism]))
+
+([lugar-1004] of LUGAR
+   (identificador "1004")
+   (nombre "Mercado de Colón")
+   (clases CivilBuilding)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4689513)
+   (longitud -0.3683554)
+   (descripcion "Antiguo mercado modernista de 1916, obra de Francisco Mora. Hoy alberga cafeterías y restaurantes." "Former Art Nouveau market from 1916 by Francisco Mora, now home to cafés and restaurants.")
+   (urls "https://es.wikipedia.org/wiki/Mercado_de_Colón")
+   (turismos [cultural_tourism] [heritage_tourism] [urban_tourism]))
+
+([lugar-1005] of LUGAR
+   (identificador "1005")
+   (nombre "Jardín del Turia")
+   (clases City)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4770122)
+   (longitud -0.3935704)
+   (descripcion "Parque de unos 9 km construido en el antiguo cauce del río Turia, desviado tras la riada de 1957." "Park about 9 km long built in the old Turia riverbed, diverted after the 1957 flood.")
+   (urls "https://es.wikipedia.org/wiki/Jardín_del_Turia")
+   (turismos [cultural_tourism] [heritage_tourism] [urban_tourism]))
+
+([lugar-2001] of LUGAR
+   (identificador "2001")
+   (nombre "Estadio Ciutat de València")
+   (clases CivilBuilding)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4952565)
+   (longitud -0.3645338)
+   (descripcion "Estadio del Levante UD, inaugurado en 1969.")
+   (urls)
+   (turismos [sports_tourism]))
+
+([lugar-2002] of LUGAR
+   (identificador "2002")
+   (nombre "Estadio de Mestalla")
+   (clases CivilBuilding)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4762902)
+   (longitud -0.3584783)
+   (descripcion "Estadio del Valencia CF, inaugurado en 1923.")
+   (urls)
+   (turismos [sports_tourism]))
+
+([lugar-2003] of LUGAR
+   (identificador "2003")
+   (nombre "Pabellón Fuente de San Luis")
+   (clases CivilBuilding)
+   (pais "ES")
+   (localidad "Valencia")
+   (latitud 39.4527466)
+   (longitud -0.3654164)
+   (descripcion "Pabellón municipal de baloncesto conocido como la Fonteta.")
+   (urls)
+   (turismos [sports_tourism]))
+
+([ruta_oeste_1] of RUTA
+   (nombre "10000 pasos desde Jardín del Turia")
+   (distancia 7205.47)
+   (lugares [lugar-1005] [lugar-900] [lugar-513] [lugar-1002] [lugar-516] [lugar-514] [lugar-517] [lugar-529] [lugar-1003] [lugar-518] [lugar-526] [lugar-528] [lugar-1001] [lugar-901] [lugar-521] [lugar-525])
+   (turismos [cultural_tourism] [heritage_tourism] [urban_tourism] [family_tourism] [memorial_tourism] [events_and_festivals_tourism] [religious_tourism]))
+
+([ruta_oeste_2] of RUTA
+   (nombre "10000 pasos desde Torres de Quart")
+   (distancia 7427.16)
+   (lugares [lugar-900] [lugar-513] [lugar-1002] [lugar-516] [lugar-514] [lugar-517] [lugar-529] [lugar-1003] [lugar-518] [lugar-526] [lugar-528] [lugar-1001] [lugar-901] [lugar-521] [lugar-525] [lugar-1004])
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [urban_tourism] [memorial_tourism] [events_and_festivals_tourism] [religious_tourism]))
+
+([ruta_oeste_3] of RUTA
+   (nombre "10000 pasos desde Centro de Artesanía de la Comunidad Valenciana")
+   (distancia 7610.06)
+   (lugares [lugar-517] [lugar-514] [lugar-516] [lugar-1002] [lugar-513] [lugar-518] [lugar-526] [lugar-528] [lugar-1001] [lugar-901] [lugar-521] [lugar-900] [lugar-529] [lugar-1003] [lugar-1004] [lugar-525])
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [urban_tourism] [memorial_tourism] [religious_tourism] [events_and_festivals_tourism]))
+
+([ruta_oeste_4] of RUTA
+   (nombre "10000 pasos desde Museo del Colegio Arte Mayor de la Seda")
+   (distancia 6453.3)
+   (lugares [lugar-514] [lugar-516] [lugar-517] [lugar-529] [lugar-1003] [lugar-518] [lugar-526] [lugar-528] [lugar-1001] [lugar-901] [lugar-521] [lugar-513] [lugar-1002] [lugar-900] [lugar-1005])
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [urban_tourism] [memorial_tourism] [events_and_festivals_tourism] [religious_tourism]))
+
+([ruta_oeste_5] of RUTA
+   (nombre "10000 pasos desde Palacio de Tamarit")
+   (distancia 6354.86)
+   (lugares [lugar-516] [lugar-514] [lugar-517] [lugar-529] [lugar-1003] [lugar-518] [lugar-526] [lugar-528] [lugar-1001] [lugar-901] [lugar-521] [lugar-513] [lugar-1002] [lugar-900] [lugar-1005])
+   (turismos [family_tourism] [cultural_tourism] [heritage_tourism] [urban_tourism] [memorial_tourism] [events_and_festivals_tourism] [religious_tourism]))
+
+([ruta_deportiva] of RUTA
+   (nombre "Ruta deportiva")
+   (distancia 6122.8)
+   (lugares [lugar-2001] [lugar-2002] [lugar-2003])
+   (turismos [sports_tourism]))
+
+([Pepe] of USUARIO
+   (nombre "")
+   (apellidos)
+   (intereses)
+   (valoraciones))
+
+([mario] of USUARIO
+   (nombre "Mario")
+   (apellidos "Álvarez Martínez")
+   (intereses [cultural_tourism] [heritage_tourism])
+   (valoraciones))
+

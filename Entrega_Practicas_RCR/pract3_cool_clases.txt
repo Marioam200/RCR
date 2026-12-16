@@ -1,0 +1,55 @@
+(defclass MAIN::TIPO_TURISMO
+   (is-a USER)
+   (slot nombre
+      (type STRING)))
+
+(defclass MAIN::LUGAR
+   (is-a USER)
+   (slot identificador
+      (type STRING))
+   (slot nombre
+      (type STRING))
+   (multislot clases
+      (type SYMBOL))
+   (slot pais
+      (type STRING))
+   (slot localidad
+      (type STRING))
+   (slot latitud
+      (type FLOAT))
+   (slot longitud
+      (type FLOAT))
+   (multislot descripcion
+      (type STRING))
+   (multislot urls
+      (type STRING))
+   (multislot turismos
+      (type INSTANCE-NAME)
+      (allowed-classes TIPO_TURISMO)))
+
+(defclass MAIN::RUTA
+   (is-a USER)
+   (slot nombre
+      (type STRING))
+   (slot distancia
+      (type FLOAT))
+   (multislot lugares
+      (type INSTANCE-NAME)
+      (allowed-classes LUGAR))
+   (multislot turismos
+      (type INSTANCE-NAME)
+      (allowed-classes TIPO_TURISMO)))
+
+(defclass MAIN::USUARIO
+   (is-a USER)
+   (slot nombre
+      (type STRING))
+   (multislot apellidos
+      (type STRING))
+   (multislot intereses
+      (type INSTANCE-NAME)
+      (allowed-classes TIPO_TURISMO))
+   (multislot valoraciones
+      (type INSTANCE-NAME INTEGER)
+      (range 0 10)))
+
